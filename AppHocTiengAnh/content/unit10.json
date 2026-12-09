@@ -1,0 +1,4890 @@
+{
+ "id": 10,
+ "vol": 2,
+ "title": "Our Houses in the Future",
+ "titleVi": "Ngôi nhà của chúng ta trong tương lai",
+ "introVi": "Ngôi nhà tương lai của em sẽ trông như thế nào? Có thể là một chiếc UFO trên núi, một cung điện trên Mặt Trăng hay một biệt thự trên đảo với robot giúp việc! Trong unit này em học tên các kiểu nhà, thiết bị trong nhà và cách nói về tương lai với will và might.",
+ "goalsVi": [
+  "Từ vựng: các kiểu nhà (palace, cottage, UFO...) và thiết bị trong nhà (dishwasher, fridge, robot...)",
+  "Phát âm: trọng âm của từ hai âm tiết",
+  "Ngữ pháp: thì tương lai đơn (will / won't) và might để nói điều có thể xảy ra",
+  "Giao tiếp: bày tỏ sự ngạc nhiên (Wow! Is that your computer? It looks great.)",
+  "Kỹ năng: đọc, nói, nghe và viết về ngôi nhà mơ ước trong tương lai"
+ ],
+ "mindmap": {
+  "center": "OUR HOUSES IN THE FUTURE",
+  "branches": [
+   {
+    "label": "Types of house",
+    "labelVi": "Các kiểu nhà",
+    "emoji": "🏠",
+    "items": [
+     "palace",
+     "cottage",
+     "villa",
+     "apartment / flat",
+     "UFO",
+     "hi-tech house"
+    ]
+   },
+   {
+    "label": "Locations",
+    "labelVi": "Vị trí",
+    "emoji": "📍",
+    "items": [
+     "in the mountains",
+     "in the city",
+     "in the countryside",
+     "on an island",
+     "in the sea",
+     "on the Moon",
+     "in space"
+    ]
+   },
+   {
+    "label": "Appliances",
+    "labelVi": "Thiết bị trong nhà",
+    "emoji": "🔌",
+    "items": [
+     "electric cooker",
+     "dishwasher",
+     "fridge",
+     "washing machine",
+     "wireless TV",
+     "computer",
+     "smart clock",
+     "robot"
+    ]
+   },
+   {
+    "label": "Things appliances do",
+    "labelVi": "Thiết bị giúp ta làm gì",
+    "emoji": "🤖",
+    "items": [
+     "cook rice",
+     "wash and dry dishes",
+     "keep food fresh",
+     "wash and dry clothes",
+     "receive and send emails",
+     "look after children"
+    ]
+   },
+   {
+    "label": "Grammar: will / might",
+    "labelVi": "Tương lai đơn & might",
+    "emoji": "🔮",
+    "items": [
+     "S + will / won't + V",
+     "Will + S + V?",
+     "S + might / might not + V"
+    ]
+   },
+   {
+    "label": "Everyday English: Surprise",
+    "labelVi": "Bày tỏ ngạc nhiên",
+    "emoji": "😮",
+    "items": [
+     "Wow!",
+     "Is that your computer?",
+     "It looks great.",
+     "Really?",
+     "Fantastic!"
+    ]
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "w": "appliance",
+   "ipa": "/əˈplaɪəns/",
+   "pos": "n",
+   "vi": "thiết bị (đồ dùng điện trong nhà)",
+   "emoji": "🔌",
+   "topic": "Appliances",
+   "mem": "'apply' = áp dụng → 'appliance' = đồ được áp dụng vào việc nhà: tủ lạnh, máy giặt...",
+   "ex": [
+    {
+     "en": "What appliances might the house have?",
+     "vi": "Ngôi nhà có thể có những thiết bị gì?"
+    },
+    {
+     "en": "A fridge is a useful appliance.",
+     "vi": "Tủ lạnh là một thiết bị hữu ích."
+    },
+    {
+     "en": "There are many appliances in our kitchen.",
+     "vi": "Có nhiều thiết bị trong bếp nhà mình."
+    }
+   ],
+   "col": [
+    "home appliances",
+    "kitchen appliances"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "electric cooker",
+   "ipa": "/ɪˈlektrɪk ˈkʊkə/",
+   "pos": "n",
+   "vi": "bếp điện, nồi cơm điện",
+   "emoji": "🍚",
+   "topic": "Appliances",
+   "mem": "'electric' = chạy bằng điện + 'cooker' = đồ để nấu (cook). Chú ý: cooker là cái bếp, cook là đầu bếp!",
+   "ex": [
+    {
+     "en": "What can an electric cooker help us to do?",
+     "vi": "Bếp điện có thể giúp chúng ta làm gì?"
+    },
+    {
+     "en": "It can help us to cook rice.",
+     "vi": "Nó có thể giúp chúng ta nấu cơm."
+    },
+    {
+     "en": "My mum bought a new electric cooker.",
+     "vi": "Mẹ mình mua một cái nồi cơm điện mới."
+    }
+   ],
+   "col": [
+    "use an electric cooker"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "dishwasher",
+   "ipa": "/ˈdɪʃwɒʃə/",
+   "pos": "n",
+   "vi": "máy rửa bát",
+   "emoji": "🍽️",
+   "topic": "Appliances",
+   "mem": "'dish' (bát đĩa) + 'washer' (máy rửa) = máy rửa bát.",
+   "ex": [
+    {
+     "en": "A dishwasher can wash and dry dishes.",
+     "vi": "Máy rửa bát có thể rửa và làm khô bát đĩa."
+    },
+    {
+     "en": "We don't have a dishwasher at home.",
+     "vi": "Nhà mình không có máy rửa bát."
+    },
+    {
+     "en": "She will have a dishwasher that cleans dishes without water.",
+     "vi": "Cô ấy sẽ có một máy rửa bát làm sạch bát đĩa mà không cần nước."
+    }
+   ],
+   "col": [
+    "load the dishwasher"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "fridge",
+   "ipa": "/frɪdʒ/",
+   "pos": "n",
+   "vi": "tủ lạnh",
+   "emoji": "🧊",
+   "topic": "Appliances",
+   "mem": "Đọc 'frít-chờ' – giữ đồ ăn tươi lạnh.",
+   "ex": [
+    {
+     "en": "A fridge keeps food fresh.",
+     "vi": "Tủ lạnh giữ đồ ăn tươi."
+    },
+    {
+     "en": "Put the milk in the fridge, please.",
+     "vi": "Hãy cất sữa vào tủ lạnh nhé."
+    },
+    {
+     "en": "Will you have a fridge that can cook your meals?",
+     "vi": "Bạn sẽ có một chiếc tủ lạnh biết nấu ăn chứ?"
+    }
+   ],
+   "col": [
+    "in the fridge",
+    "keep food fresh"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "washing machine",
+   "ipa": "/ˈwɒʃɪŋ məʃiːn/",
+   "pos": "n",
+   "vi": "máy giặt",
+   "emoji": "🧺",
+   "topic": "Appliances",
+   "mem": "'washing' (giặt) + 'machine' (máy) = máy giặt.",
+   "ex": [
+    {
+     "en": "A washing machine can wash and dry clothes.",
+     "vi": "Máy giặt có thể giặt và sấy khô quần áo."
+    },
+    {
+     "en": "They will have a washing machine to wash and iron our clothes.",
+     "vi": "Họ sẽ có một máy giặt để giặt và là quần áo."
+    },
+    {
+     "en": "Our washing machine is broken.",
+     "vi": "Máy giặt nhà mình bị hỏng rồi."
+    }
+   ],
+   "col": [
+    "use the washing machine"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "wireless TV",
+   "ipa": "/ˈwaɪələs ˌtiː ˈviː/",
+   "pos": "n",
+   "vi": "TV không dây",
+   "emoji": "📺",
+   "topic": "Appliances",
+   "mem": "'wire' (dây) + 'less' (không có) = không dây.",
+   "ex": [
+    {
+     "en": "The children will have a wireless TV in their future house.",
+     "vi": "Bọn trẻ sẽ có một chiếc TV không dây trong ngôi nhà tương lai."
+    },
+    {
+     "en": "A wireless TV can connect to the internet.",
+     "vi": "TV không dây có thể kết nối internet."
+    },
+    {
+     "en": "We watch cartoons on our wireless TV.",
+     "vi": "Chúng mình xem phim hoạt hình trên TV không dây."
+    }
+   ],
+   "col": [
+    "a wireless TV"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "wireless",
+   "ipa": "/ˈwaɪələs/",
+   "pos": "adj",
+   "vi": "không dây",
+   "emoji": "📶",
+   "topic": "Appliances",
+   "mem": "'wire' (dây điện) + 'less' (không) → không dây, như wifi!",
+   "ex": [
+    {
+     "en": "I have wireless headphones.",
+     "vi": "Mình có tai nghe không dây."
+    },
+    {
+     "en": "Wireless phones are very useful.",
+     "vi": "Điện thoại không dây rất tiện lợi."
+    },
+    {
+     "en": "Our house will have wireless internet.",
+     "vi": "Nhà mình sẽ có internet không dây."
+    }
+   ],
+   "col": [
+    "wireless internet",
+    "wireless phone"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "electric fan",
+   "ipa": "/ɪˌlektrɪk ˈfæn/",
+   "pos": "n",
+   "vi": "quạt điện",
+   "emoji": "🌀",
+   "topic": "Appliances",
+   "mem": "'electric' (điện) + 'fan' (quạt) = quạt điện.",
+   "ex": [
+    {
+     "en": "There is an electric fan in my bedroom.",
+     "vi": "Có một cái quạt điện trong phòng ngủ của mình."
+    },
+    {
+     "en": "Please turn on the electric fan. It's hot.",
+     "vi": "Bật quạt điện lên đi. Nóng quá."
+    },
+    {
+     "en": "An electric fan keeps us cool in summer.",
+     "vi": "Quạt điện giúp chúng ta mát mẻ vào mùa hè."
+    }
+   ],
+   "col": [
+    "turn on the fan"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "computer",
+   "ipa": "/kəmˈpjuːtə/",
+   "pos": "n",
+   "vi": "máy tính",
+   "emoji": "💻",
+   "topic": "Appliances",
+   "mem": "Trọng âm ở giữa 'cơm-PIU-tơ'.",
+   "ex": [
+    {
+     "en": "A computer can help us to receive and send emails.",
+     "vi": "Máy tính có thể giúp chúng ta nhận và gửi thư điện tử."
+    },
+    {
+     "en": "Wow! Is that your computer? It looks great.",
+     "vi": "Ồ! Đó là máy tính của bạn à? Trông tuyệt quá."
+    },
+    {
+     "en": "I have a computer to surf the internet.",
+     "vi": "Mình có một cái máy tính để lướt mạng."
+    }
+   ],
+   "col": [
+    "use a computer",
+    "a new computer"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "smart clock",
+   "ipa": "/ˌsmɑːt ˈklɒk/",
+   "pos": "n",
+   "vi": "đồng hồ thông minh (để bàn)",
+   "emoji": "⏰",
+   "topic": "Appliances",
+   "mem": "'smart' = thông minh + 'clock' = đồng hồ để bàn/treo tường.",
+   "ex": [
+    {
+     "en": "I have a smart clock in my bedroom.",
+     "vi": "Mình có một chiếc đồng hồ thông minh trong phòng ngủ."
+    },
+    {
+     "en": "My smart clock can play music and wake me up.",
+     "vi": "Đồng hồ thông minh của mình có thể phát nhạc và đánh thức mình."
+    },
+    {
+     "en": "Smart clocks will tell us the weather.",
+     "vi": "Đồng hồ thông minh sẽ cho chúng ta biết thời tiết."
+    }
+   ],
+   "col": [
+    "a smart clock"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "smart TV",
+   "ipa": "/ˌsmɑːt ˌtiː ˈviː/",
+   "pos": "n",
+   "vi": "TV thông minh",
+   "emoji": "📺",
+   "topic": "Appliances",
+   "mem": "'smart' = thông minh. TV thông minh có thể vào mạng, xem YouTube.",
+   "ex": [
+    {
+     "en": "My house might have some smart TVs and ten robots.",
+     "vi": "Nhà mình có thể có vài chiếc TV thông minh và mười con robot."
+    },
+    {
+     "en": "There will be a super smart TV in the house.",
+     "vi": "Sẽ có một chiếc TV siêu thông minh trong nhà."
+    },
+    {
+     "en": "We can watch films on our smart TV.",
+     "vi": "Chúng mình có thể xem phim trên TV thông minh."
+    }
+   ],
+   "col": [
+    "a super smart TV"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "robot",
+   "ipa": "/ˈrəʊbɒt/",
+   "pos": "n",
+   "vi": "người máy, rô-bốt",
+   "emoji": "🤖",
+   "topic": "Appliances",
+   "mem": "Đọc 'RÂU-bót', trọng âm ở âm đầu (khác cách đọc 'rô-bốt' tiếng Việt).",
+   "ex": [
+    {
+     "en": "The robot helps me to do the housework.",
+     "vi": "Con robot giúp mình làm việc nhà."
+    },
+    {
+     "en": "There will be some robots in the house.",
+     "vi": "Sẽ có vài con robot trong nhà."
+    },
+    {
+     "en": "I'll have a robot. It'll help me to water the flowers in the garden.",
+     "vi": "Mình sẽ có một con robot. Nó sẽ giúp mình tưới hoa trong vườn."
+    }
+   ],
+   "col": [
+    "a home robot",
+    "robots help us"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "smartphone",
+   "ipa": "/ˈsmɑːtfəʊn/",
+   "pos": "n",
+   "vi": "điện thoại thông minh",
+   "emoji": "📱",
+   "topic": "Appliances",
+   "mem": "'smart' (thông minh) + 'phone' (điện thoại).",
+   "ex": [
+    {
+     "en": "I might have a smartphone to surf the internet.",
+     "vi": "Mình có thể sẽ có một chiếc điện thoại thông minh để lướt mạng."
+    },
+    {
+     "en": "My dad uses his smartphone to read news.",
+     "vi": "Bố mình dùng điện thoại thông minh để đọc tin tức."
+    },
+    {
+     "en": "Will a smartphone take care of children?",
+     "vi": "Điện thoại thông minh sẽ trông trẻ chứ?"
+    }
+   ],
+   "col": [
+    "use a smartphone"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "helicopter",
+   "ipa": "/ˈhelɪkɒptə/",
+   "pos": "n",
+   "vi": "máy bay lên thẳng, trực thăng",
+   "emoji": "🚁",
+   "topic": "Appliances",
+   "mem": "Đọc 'HE-li-cóp-tơ' – nghe giống 'trực thăng' cánh quạt 'cóp cóp'!",
+   "ex": [
+    {
+     "en": "There will be a helicopter on the roof.",
+     "vi": "Sẽ có một chiếc trực thăng trên mái nhà."
+    },
+    {
+     "en": "I can fly to school in it.",
+     "vi": "Mình có thể bay đến trường bằng nó."
+    },
+    {
+     "en": "The helicopter is flying over the city.",
+     "vi": "Chiếc trực thăng đang bay trên thành phố."
+    }
+   ],
+   "col": [
+    "fly in a helicopter"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "palace",
+   "ipa": "/ˈpæləs/",
+   "pos": "n",
+   "vi": "cung điện",
+   "emoji": "🏰",
+   "topic": "Types of house",
+   "mem": "Đọc 'PA-lợt' – nhà to như của vua!",
+   "ex": [
+    {
+     "en": "It'll be a palace.",
+     "vi": "Nó sẽ là một tòa cung điện."
+    },
+    {
+     "en": "My future house will be a palace on the Moon.",
+     "vi": "Ngôi nhà tương lai của mình sẽ là một cung điện trên Mặt Trăng."
+    },
+    {
+     "en": "There's a very big kitchen in the palace.",
+     "vi": "Có một gian bếp rất lớn trong cung điện."
+    }
+   ],
+   "col": [
+    "a big palace",
+    "live in a palace"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "cottage",
+   "ipa": "/ˈkɒtɪdʒ/",
+   "pos": "n",
+   "vi": "nhà tranh, nhà nhỏ ở nông thôn",
+   "emoji": "🛖",
+   "topic": "Types of house",
+   "mem": "Đọc 'CÓT-tịch' – ngôi nhà nhỏ xinh ở làng quê.",
+   "ex": [
+    {
+     "en": "We'll live in that cottage next year.",
+     "vi": "Năm sau chúng mình sẽ sống trong ngôi nhà nhỏ đó."
+    },
+    {
+     "en": "The girl lives in a pretty cottage in the village.",
+     "vi": "Cô bé sống trong một ngôi nhà nhỏ xinh ở làng."
+    },
+    {
+     "en": "My dream house is a cottage in the mountains.",
+     "vi": "Ngôi nhà mơ ước của mình là một căn nhà nhỏ trên núi."
+    }
+   ],
+   "col": [
+    "a small cottage",
+    "a pretty cottage"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "villa",
+   "ipa": "/ˈvɪlə/",
+   "pos": "n",
+   "vi": "biệt thự",
+   "emoji": "🏡",
+   "topic": "Types of house",
+   "mem": "Đọc 'VI-lơ' – biệt thự có vườn rộng.",
+   "ex": [
+    {
+     "en": "There is a garden in front of the villa.",
+     "vi": "Có một khu vườn phía trước biệt thự."
+    },
+    {
+     "en": "They live in a big villa by the sea.",
+     "vi": "Họ sống trong một biệt thự lớn cạnh biển."
+    },
+    {
+     "en": "My uncle has a villa in Da Lat.",
+     "vi": "Chú mình có một biệt thự ở Đà Lạt."
+    }
+   ],
+   "col": [
+    "a big villa"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "apartment",
+   "ipa": "/əˈpɑːtmənt/",
+   "pos": "n",
+   "vi": "căn hộ",
+   "emoji": "🏢",
+   "topic": "Types of house",
+   "mem": "Trọng âm 'ơ-PÁT-mần'. Nghĩa giống 'flat'.",
+   "ex": [
+    {
+     "en": "We live in an apartment in the centre of Ha Noi.",
+     "vi": "Chúng mình sống trong một căn hộ ở trung tâm Hà Nội."
+    },
+    {
+     "en": "Our apartment is on the tenth floor.",
+     "vi": "Căn hộ của chúng mình ở tầng mười."
+    },
+    {
+     "en": "Will you live in an apartment in the future?",
+     "vi": "Trong tương lai bạn sẽ sống ở căn hộ chứ?"
+    }
+   ],
+   "col": [
+    "live in an apartment"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "flat",
+   "ipa": "/flæt/",
+   "pos": "n",
+   "vi": "căn hộ",
+   "emoji": "🏬",
+   "topic": "Types of house",
+   "mem": "'flat' = căn hộ (kiểu Anh), giống 'apartment'.",
+   "ex": [
+    {
+     "en": "I have a dream of having my own flat.",
+     "vi": "Mình mơ ước có một căn hộ của riêng mình."
+    },
+    {
+     "en": "There will be two bedrooms and one kitchen in the flat.",
+     "vi": "Căn hộ sẽ có hai phòng ngủ và một bếp."
+    },
+    {
+     "en": "My flat will be on the top floor.",
+     "vi": "Căn hộ của mình sẽ ở tầng trên cùng."
+    }
+   ],
+   "col": [
+    "a small flat",
+    "on the top floor"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "UFO",
+   "ipa": "/ˌjuː ef ˈəʊ/",
+   "pos": "n",
+   "vi": "vật thể bay không xác định, đĩa bay",
+   "emoji": "🛸",
+   "topic": "Types of house",
+   "mem": "Viết tắt của Unidentified Flying Object – đọc từng chữ 'diu-ép-âu'.",
+   "ex": [
+    {
+     "en": "Your house! That's a UFO.",
+     "vi": "Nhà của bạn á! Đó là một chiếc đĩa bay mà."
+    },
+    {
+     "en": "It looks like a UFO but it's my house in the future.",
+     "vi": "Nó trông giống đĩa bay nhưng đó là ngôi nhà tương lai của mình."
+    },
+    {
+     "en": "We might live in a UFO.",
+     "vi": "Chúng ta có thể sống trong một chiếc đĩa bay."
+    }
+   ],
+   "col": [
+    "look like a UFO",
+    "live in a UFO"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "hi-tech",
+   "ipa": "/ˌhaɪ ˈtek/",
+   "pos": "adj",
+   "vi": "công nghệ cao",
+   "emoji": "🔬",
+   "topic": "Types of house",
+   "mem": "'hi' = high (cao) + 'tech' = technology (công nghệ).",
+   "ex": [
+    {
+     "en": "Will you live in a hi-tech house?",
+     "vi": "Bạn sẽ sống trong một ngôi nhà công nghệ cao chứ?"
+    },
+    {
+     "en": "In the future, Nam will live in a hi-tech house.",
+     "vi": "Trong tương lai, Nam sẽ sống trong một ngôi nhà công nghệ cao."
+    },
+    {
+     "en": "This phone is very hi-tech.",
+     "vi": "Chiếc điện thoại này rất hiện đại."
+    }
+   ],
+   "col": [
+    "a hi-tech house"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "location",
+   "ipa": "/ləʊˈkeɪʃn/",
+   "pos": "n",
+   "vi": "địa điểm, vị trí",
+   "emoji": "📍",
+   "topic": "Locations",
+   "mem": "'locate' = đặt ở → 'location' = vị trí. Trọng âm 'lâu-KÊ-sần'.",
+   "ex": [
+    {
+     "en": "Location: in the mountains.",
+     "vi": "Vị trí: trên núi."
+    },
+    {
+     "en": "The location of my house is near the sea.",
+     "vi": "Vị trí nhà mình ở gần biển."
+    },
+    {
+     "en": "This is a good location for a hotel.",
+     "vi": "Đây là một vị trí tốt để xây khách sạn."
+    }
+   ],
+   "col": [
+    "a good location"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "mountain",
+   "ipa": "/ˈmaʊntən/",
+   "pos": "n",
+   "vi": "núi",
+   "emoji": "⛰️",
+   "topic": "Locations",
+   "mem": "Âm /aʊ/ – 'MAO-tần'. 'in the mountains' = trên núi, vùng núi.",
+   "ex": [
+    {
+     "en": "It'll be in the mountains.",
+     "vi": "Nó sẽ ở trên núi."
+    },
+    {
+     "en": "Their village is in the mountains.",
+     "vi": "Làng của họ ở trên núi."
+    },
+    {
+     "en": "Her dream house will be a pretty palace in the mountains.",
+     "vi": "Ngôi nhà mơ ước của cô ấy sẽ là một cung điện xinh đẹp trên núi."
+    }
+   ],
+   "col": [
+    "in the mountains",
+    "climb a mountain"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "countryside",
+   "ipa": "/ˈkʌntrisaɪd/",
+   "pos": "n",
+   "vi": "nông thôn, miền quê",
+   "emoji": "🌾",
+   "topic": "Locations",
+   "mem": "'country' (quê) + 'side' (vùng) = vùng quê. Nói 'in the countryside'.",
+   "ex": [
+    {
+     "en": "My grandparents live in the countryside.",
+     "vi": "Ông bà mình sống ở nông thôn."
+    },
+    {
+     "en": "I'd like a cottage in the countryside.",
+     "vi": "Mình thích một ngôi nhà nhỏ ở nông thôn."
+    },
+    {
+     "en": "The air in the countryside is fresh.",
+     "vi": "Không khí ở nông thôn trong lành."
+    }
+   ],
+   "col": [
+    "in the countryside"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "island",
+   "ipa": "/ˈaɪlənd/",
+   "pos": "n",
+   "vi": "hòn đảo",
+   "emoji": "🏝️",
+   "topic": "Locations",
+   "mem": "Chữ 's' câm! Đọc 'AI-lần'.",
+   "ex": [
+    {
+     "en": "My future house will be on an island.",
+     "vi": "Ngôi nhà tương lai của mình sẽ ở trên một hòn đảo."
+    },
+    {
+     "en": "He's painting a picture of the island.",
+     "vi": "Cậu ấy đang vẽ một bức tranh về hòn đảo."
+    },
+    {
+     "en": "Phu Quoc is a big island in Viet Nam.",
+     "vi": "Phú Quốc là một hòn đảo lớn ở Việt Nam."
+    }
+   ],
+   "col": [
+    "on an island"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "ocean",
+   "ipa": "/ˈəʊʃn/",
+   "pos": "n",
+   "vi": "đại dương",
+   "emoji": "🌊",
+   "topic": "Locations",
+   "mem": "Đọc 'ÂU-sần' – rộng hơn 'sea'.",
+   "ex": [
+    {
+     "en": "It'll be on the ocean.",
+     "vi": "Nó sẽ ở trên đại dương."
+    },
+    {
+     "en": "They will live under the ocean.",
+     "vi": "Họ sẽ sống dưới đại dương."
+    },
+    {
+     "en": "Whales live in the ocean.",
+     "vi": "Cá voi sống ở đại dương."
+    }
+   ],
+   "col": [
+    "in the ocean",
+    "under the ocean"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "the Moon",
+   "ipa": "/ðə muːn/",
+   "pos": "n",
+   "vi": "Mặt Trăng",
+   "emoji": "🌕",
+   "topic": "Locations",
+   "mem": "'Moon' đọc 'mun' kéo dài. Nói 'on the Moon' (trên Mặt Trăng).",
+   "ex": [
+    {
+     "en": "My father will travel on the Moon in a super car in the future.",
+     "vi": "Trong tương lai bố mình sẽ du hành trên Mặt Trăng bằng một chiếc siêu xe."
+    },
+    {
+     "en": "We might go on holiday to the Moon.",
+     "vi": "Chúng ta có thể đi nghỉ trên Mặt Trăng."
+    },
+    {
+     "en": "It'll be on the Moon.",
+     "vi": "Nó sẽ ở trên Mặt Trăng."
+    }
+   ],
+   "col": [
+    "on the Moon",
+    "travel to the Moon"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "space",
+   "ipa": "/speɪs/",
+   "pos": "n",
+   "vi": "không gian vũ trụ",
+   "emoji": "🌌",
+   "topic": "Locations",
+   "mem": "'space' = vũ trụ; 'spaceship' = tàu vũ trụ.",
+   "ex": [
+    {
+     "en": "Will your house be in space?",
+     "vi": "Nhà bạn sẽ ở ngoài vũ trụ chứ?"
+    },
+    {
+     "en": "It won't be in space.",
+     "vi": "Nó sẽ không ở ngoài vũ trụ."
+    },
+    {
+     "en": "I want to travel into space.",
+     "vi": "Mình muốn du hành vào vũ trụ."
+    }
+   ],
+   "col": [
+    "in space",
+    "travel into space"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "outside",
+   "ipa": "/ˌaʊtˈsaɪd/",
+   "pos": "adv",
+   "vi": "bên ngoài",
+   "emoji": "🪟",
+   "topic": "Locations",
+   "mem": "'out' (ra ngoài) + 'side' (phía) = phía bên ngoài.",
+   "ex": [
+    {
+     "en": "Outside my window I can see the beach and the water.",
+     "vi": "Bên ngoài cửa sổ mình có thể nhìn thấy bãi biển và mặt nước."
+    },
+    {
+     "en": "Let's play outside.",
+     "vi": "Mình ra ngoài chơi đi."
+    },
+    {
+     "en": "It's cold outside.",
+     "vi": "Bên ngoài trời lạnh."
+    }
+   ],
+   "col": [
+    "outside the window",
+    "play outside"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "surrounded by",
+   "ipa": "/səˈraʊndɪd baɪ/",
+   "pos": "phr",
+   "vi": "được bao quanh bởi",
+   "emoji": "🌳",
+   "topic": "Locations",
+   "mem": "'round' (vòng tròn) nằm trong 'surround' – vây quanh một vòng.",
+   "ex": [
+    {
+     "en": "It will be surrounded by tall trees and the blue sea.",
+     "vi": "Nó sẽ được bao quanh bởi những hàng cây cao và biển xanh."
+    },
+    {
+     "en": "Our school is surrounded by trees.",
+     "vi": "Trường mình được bao quanh bởi cây xanh."
+    },
+    {
+     "en": "The village is surrounded by mountains.",
+     "vi": "Ngôi làng được bao quanh bởi núi."
+    }
+   ],
+   "col": [
+    "be surrounded by"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "solar energy",
+   "ipa": "/ˌsəʊlər ˈenədʒi/",
+   "pos": "n",
+   "vi": "năng lượng mặt trời",
+   "emoji": "☀️",
+   "topic": "Things appliances do",
+   "mem": "'solar' = thuộc về mặt trời (solar system = hệ mặt trời) + 'energy' = năng lượng.",
+   "ex": [
+    {
+     "en": "Yes, and it'll have solar energy.",
+     "vi": "Đúng vậy, và nó sẽ dùng năng lượng mặt trời."
+    },
+    {
+     "en": "Solar energy is clean energy.",
+     "vi": "Năng lượng mặt trời là năng lượng sạch."
+    },
+    {
+     "en": "Our houses will use solar energy.",
+     "vi": "Nhà của chúng ta sẽ dùng năng lượng mặt trời."
+    }
+   ],
+   "col": [
+    "use solar energy"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "housework",
+   "ipa": "/ˈhaʊswɜːk/",
+   "pos": "n",
+   "vi": "việc nhà",
+   "emoji": "🧹",
+   "topic": "Things appliances do",
+   "mem": "'house' (nhà) + 'work' (việc) = việc nhà. Nói 'do the housework'.",
+   "ex": [
+    {
+     "en": "The robot helps me to do the housework.",
+     "vi": "Con robot giúp mình làm việc nhà."
+    },
+    {
+     "en": "I help my mum with the housework.",
+     "vi": "Mình giúp mẹ làm việc nhà."
+    },
+    {
+     "en": "Robots will do all the housework.",
+     "vi": "Robot sẽ làm hết việc nhà."
+    }
+   ],
+   "col": [
+    "do the housework"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "look after",
+   "ipa": "/lʊk ˈɑːftə/",
+   "pos": "v",
+   "vi": "trông nom, chăm sóc",
+   "emoji": "👶",
+   "topic": "Things appliances do",
+   "mem": "'look' (nhìn) + 'after' (theo sau) = luôn dõi theo = chăm sóc.",
+   "ex": [
+    {
+     "en": "Will you have a robot that can look after your children?",
+     "vi": "Bạn sẽ có một con robot biết trông con cho bạn chứ?"
+    },
+    {
+     "en": "Robots will look after the house.",
+     "vi": "Robot sẽ trông nhà."
+    },
+    {
+     "en": "My grandma looks after my little brother.",
+     "vi": "Bà mình trông em trai mình."
+    }
+   ],
+   "col": [
+    "look after children",
+    "look after the house"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "dry",
+   "ipa": "/draɪ/",
+   "pos": "v",
+   "vi": "làm khô, sấy khô",
+   "emoji": "💨",
+   "topic": "Things appliances do",
+   "mem": "'dry' vừa là tính từ (khô) vừa là động từ (làm khô).",
+   "ex": [
+    {
+     "en": "A dishwasher can wash and dry dishes.",
+     "vi": "Máy rửa bát có thể rửa và làm khô bát đĩa."
+    },
+    {
+     "en": "A washing machine can wash and dry clothes.",
+     "vi": "Máy giặt có thể giặt và sấy khô quần áo."
+    },
+    {
+     "en": "Dry your hair before you go out.",
+     "vi": "Hãy làm khô tóc trước khi ra ngoài."
+    }
+   ],
+   "col": [
+    "wash and dry",
+    "dry clothes"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "keep food fresh",
+   "ipa": "/kiːp fuːd freʃ/",
+   "pos": "phr",
+   "vi": "giữ thức ăn tươi",
+   "emoji": "🥬",
+   "topic": "Things appliances do",
+   "mem": "'keep' (giữ) + 'fresh' (tươi) – việc của tủ lạnh!",
+   "ex": [
+    {
+     "en": "A fridge can keep food fresh.",
+     "vi": "Tủ lạnh có thể giữ thức ăn tươi."
+    },
+    {
+     "en": "Salt can keep food fresh for a long time.",
+     "vi": "Muối có thể giữ thức ăn tươi lâu."
+    },
+    {
+     "en": "We need a fridge to keep food fresh.",
+     "vi": "Chúng ta cần tủ lạnh để giữ đồ ăn tươi."
+    }
+   ],
+   "col": [
+    "keep ... fresh"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "receive",
+   "ipa": "/rɪˈsiːv/",
+   "pos": "v",
+   "vi": "nhận",
+   "emoji": "📥",
+   "topic": "Things appliances do",
+   "mem": "Trọng âm 'ri-XIV'. receive ↔ send (gửi).",
+   "ex": [
+    {
+     "en": "A computer can help us to receive and send emails.",
+     "vi": "Máy tính có thể giúp chúng ta nhận và gửi thư điện tử."
+    },
+    {
+     "en": "I received a postcard from my friend.",
+     "vi": "Mình nhận được một tấm bưu thiếp từ bạn."
+    },
+    {
+     "en": "Did you receive my email?",
+     "vi": "Bạn đã nhận được thư của mình chưa?"
+    }
+   ],
+   "col": [
+    "receive and send emails",
+    "receive a letter"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "water",
+   "ipa": "/ˈwɔːtə/",
+   "pos": "v",
+   "vi": "tưới (cây, hoa)",
+   "emoji": "🌷",
+   "topic": "Things appliances do",
+   "mem": "'water' là nước, nhưng làm động từ thì nghĩa là tưới nước!",
+   "ex": [
+    {
+     "en": "The robots will help her mother water the flowers.",
+     "vi": "Robot sẽ giúp mẹ cô ấy tưới hoa."
+    },
+    {
+     "en": "I water the plants every morning.",
+     "vi": "Mình tưới cây mỗi sáng."
+    },
+    {
+     "en": "They will help me to clean the floors, cook meals, wash clothes and water the flowers.",
+     "vi": "Chúng sẽ giúp mình lau sàn, nấu ăn, giặt quần áo và tưới hoa."
+    }
+   ],
+   "col": [
+    "water the flowers",
+    "water the plants"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "feed",
+   "ipa": "/fiːd/",
+   "pos": "v",
+   "vi": "cho ăn",
+   "emoji": "🐕",
+   "topic": "Things appliances do",
+   "mem": "'food' (đồ ăn) → 'feed' (cho ăn).",
+   "ex": [
+    {
+     "en": "They will also help me to feed the dogs and cats.",
+     "vi": "Chúng cũng sẽ giúp mình cho chó mèo ăn."
+    },
+    {
+     "en": "Don't feed the animals at the zoo.",
+     "vi": "Đừng cho thú ăn ở sở thú."
+    },
+    {
+     "en": "I feed my fish twice a day.",
+     "vi": "Mình cho cá ăn hai lần một ngày."
+    }
+   ],
+   "col": [
+    "feed the dogs",
+    "feed the cat"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "planet",
+   "ipa": "/ˈplænɪt/",
+   "pos": "n",
+   "vi": "hành tinh",
+   "emoji": "🪐",
+   "topic": "Locations",
+   "mem": "Trọng âm đầu 'PLA-nít'. Trái Đất là một hành tinh.",
+   "ex": [
+    {
+     "en": "It'll help me to talk to my friends on other planets.",
+     "vi": "Nó sẽ giúp mình nói chuyện với bạn bè ở các hành tinh khác."
+    },
+    {
+     "en": "The Earth is our planet.",
+     "vi": "Trái Đất là hành tinh của chúng ta."
+    },
+    {
+     "en": "They will have a TV to watch programmes from other planets.",
+     "vi": "Họ sẽ có một chiếc TV để xem chương trình từ các hành tinh khác."
+    }
+   ],
+   "col": [
+    "other planets",
+    "on another planet"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "super",
+   "ipa": "/ˈsuːpə/",
+   "pos": "adj",
+   "vi": "siêu, siêu đẳng",
+   "emoji": "🦸",
+   "topic": "Things appliances do",
+   "mem": "Như 'Superman' – siêu nhân!",
+   "ex": [
+    {
+     "en": "There will be a super smart TV.",
+     "vi": "Sẽ có một chiếc TV siêu thông minh."
+    },
+    {
+     "en": "My father will travel on the Moon in a super car.",
+     "vi": "Bố mình sẽ du hành trên Mặt Trăng bằng một chiếc siêu xe."
+    },
+    {
+     "en": "This robot is super fast.",
+     "vi": "Con robot này siêu nhanh."
+    }
+   ],
+   "col": [
+    "a super car",
+    "super smart"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "type",
+   "ipa": "/taɪp/",
+   "pos": "n",
+   "vi": "kiểu, loại",
+   "emoji": "🔖",
+   "topic": "Types of house",
+   "mem": "'type of house' = kiểu nhà. Câu hỏi: What type of house ...?",
+   "ex": [
+    {
+     "en": "What type of future house do you think it will be?",
+     "vi": "Bạn nghĩ ngôi nhà tương lai sẽ là kiểu nhà gì?"
+    },
+    {
+     "en": "Type of house: palace.",
+     "vi": "Kiểu nhà: cung điện."
+    },
+    {
+     "en": "What type of music do you like?",
+     "vi": "Bạn thích thể loại nhạc nào?"
+    }
+   ],
+   "col": [
+    "type of house",
+    "what type of"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "future",
+   "ipa": "/ˈfjuːtʃə/",
+   "pos": "n",
+   "vi": "tương lai",
+   "emoji": "🔮",
+   "topic": "Types of house",
+   "mem": "Đọc 'PHIU-chờ'. 'in the future' = trong tương lai.",
+   "ex": [
+    {
+     "en": "It's my house in the future.",
+     "vi": "Đó là ngôi nhà của mình trong tương lai."
+    },
+    {
+     "en": "What might you do in the future?",
+     "vi": "Trong tương lai bạn có thể sẽ làm gì?"
+    },
+    {
+     "en": "My future house will be on an island.",
+     "vi": "Ngôi nhà tương lai của mình sẽ ở trên một hòn đảo."
+    }
+   ],
+   "col": [
+    "in the future",
+    "a future house"
+   ],
+   "src": "SGK"
+  }
+ ],
+ "phrases": [
+  {
+   "en": "Wow! Is that your computer? It looks great.",
+   "vi": "Ồ! Đó là máy tính của bạn à? Trông tuyệt quá.",
+   "noteVi": "bày tỏ sự ngạc nhiên khi thấy đồ mới của bạn"
+  },
+  {
+   "en": "Where will it be?",
+   "vi": "Nó sẽ ở đâu?",
+   "noteVi": "hỏi vị trí ngôi nhà tương lai"
+  },
+  {
+   "en": "What will it be like?",
+   "vi": "Nó sẽ như thế nào?",
+   "noteVi": "hỏi để người khác mô tả"
+  },
+  {
+   "en": "Which room will you like best?",
+   "vi": "Bạn sẽ thích phòng nào nhất?",
+   "noteVi": "hỏi sở thích"
+  },
+  {
+   "en": "Sounds great!",
+   "vi": "Nghe tuyệt đấy!",
+   "noteVi": "đáp lại khi nghe điều thú vị"
+  },
+  {
+   "en": "Fantastic!",
+   "vi": "Tuyệt quá!",
+   "noteVi": "bày tỏ sự thích thú"
+  },
+  {
+   "en": "It looks like a UFO.",
+   "vi": "Nó trông giống một chiếc đĩa bay.",
+   "noteVi": "look like + N = trông giống"
+  },
+  {
+   "en": "What type of house will you live in?",
+   "vi": "Bạn sẽ sống trong kiểu nhà nào?",
+   "noteVi": "hỏi về kiểu nhà"
+  },
+  {
+   "en": "I'm not sure. It might be by the sea.",
+   "vi": "Mình không chắc. Nó có thể ở cạnh biển.",
+   "noteVi": "dùng might khi không chắc chắn"
+  },
+  {
+   "en": "Let me tell you about my dream house.",
+   "vi": "Để mình kể cho bạn nghe về ngôi nhà mơ ước của mình.",
+   "noteVi": "mở đầu bài nói/viết"
+  }
+ ],
+ "pron": {
+  "sounds": [
+   {
+    "ipa": "/ˈ●●/ (Oo)",
+    "tipVi": "Hầu hết danh từ và tính từ có hai âm tiết được nhấn trọng âm ở âm tiết THỨ NHẤT: đọc âm đầu to hơn, dài hơn, cao hơn: PIC-ture, RO-bot, KIT-chen.",
+    "spellVi": "Dấu trọng âm (ˈ) đặt TRƯỚC âm tiết được nhấn: 'picture, 'robot, 'bedroom",
+    "words": [
+     "picture",
+     "robot",
+     "bedroom",
+     "kitchen",
+     "housework",
+     "palace",
+     "village",
+     "mountains",
+     "cottage",
+     "garden",
+     "island",
+     "pretty"
+    ]
+   },
+   {
+    "ipa": "/●ˈ●/ (oO)",
+    "tipVi": "Một số từ hai âm tiết (thường là động từ hoặc từ mượn) được nhấn ở âm tiết THỨ HAI: re-CEIVE, out-SIDE, ma-CHINE. Học thuộc dần nhé!",
+    "spellVi": "Ví dụ: receive /rɪˈsiːv/, machine /məˈʃiːn/, hotel /həʊˈtel/",
+    "words": [
+     "receive",
+     "outside",
+     "machine",
+     "hotel",
+     "prepare",
+     "relax"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The picture is on the wall of the bedroom.",
+    "vi": "Bức tranh treo trên tường phòng ngủ."
+   },
+   {
+    "en": "The robot helps me to do the housework.",
+    "vi": "Con robot giúp mình làm việc nhà."
+   },
+   {
+    "en": "There's a very big kitchen in the palace.",
+    "vi": "Có một gian bếp rất lớn trong cung điện."
+   },
+   {
+    "en": "Their village is in the mountains.",
+    "vi": "Làng của họ ở trên núi."
+   }
+  ],
+  "tongueTwister": {
+   "en": "A pretty robot in the palace kitchen paints a picture of the village mountains.",
+   "vi": "Một con robot xinh xắn trong bếp cung điện vẽ bức tranh về núi non của ngôi làng."
+  }
+ },
+ "grammar": [
+  {
+   "id": "future-simple",
+   "title": "Future simple",
+   "titleVi": "Thì tương lai đơn (will)",
+   "emoji": "🚀",
+   "explainVi": "Thì tương lai đơn dùng để nói về **việc sẽ xảy ra trong tương lai**. Cấu trúc rất dễ: **will + động từ nguyên mẫu** cho MỌI chủ ngữ (I, you, he, she, it, we, they). Dạng rút gọn: **'ll** = will, **won't** = will not.",
+   "forms": [
+    {
+     "label": "Khẳng định (+)",
+     "pattern": "S + will ('ll) + V (nguyên mẫu)",
+     "ex": {
+      "en": "My father will travel on the Moon in a super car in the future.",
+      "vi": "Trong tương lai bố mình sẽ du hành trên Mặt Trăng bằng một chiếc siêu xe."
+     }
+    },
+    {
+     "label": "Phủ định (−)",
+     "pattern": "S + will not (won't) + V",
+     "ex": {
+      "en": "We won't live in that cottage anytime soon.",
+      "vi": "Chúng mình sẽ không sống ở ngôi nhà nhỏ đó trong thời gian tới."
+     }
+    },
+    {
+     "label": "Nghi vấn (?)",
+     "pattern": "Will + S + V?\n→ Yes, S + will. / No, S + won't.",
+     "ex": {
+      "en": "Will they live on the Moon? – Yes, they will. / No, they won't.",
+      "vi": "Họ sẽ sống trên Mặt Trăng chứ? – Có. / Không."
+     }
+    },
+    {
+     "label": "Câu hỏi Wh-",
+     "pattern": "Wh- + will + S + V?",
+     "ex": {
+      "en": "Where will it be? – It'll be in the mountains.",
+      "vi": "Nó sẽ ở đâu? – Nó sẽ ở trên núi."
+     }
+    }
+   ],
+   "uses": [
+    {
+     "vi": "Nói về một việc sẽ xảy ra trong tương lai",
+     "ex": {
+      "en": "We'll live in that cottage next year.",
+      "vi": "Năm sau chúng mình sẽ sống trong ngôi nhà nhỏ đó."
+     }
+    },
+    {
+     "vi": "Dự đoán điều mình tin chắc sẽ xảy ra (thường đi với I think, I'm sure)",
+     "ex": {
+      "en": "I'm sure he will come back tomorrow.",
+      "vi": "Mình chắc chắn ngày mai nó sẽ quay về."
+     }
+    },
+    {
+     "vi": "Quyết định, đề nghị, hứa ngay lúc nói",
+     "ex": {
+      "en": "I'll get you some medicines.",
+      "vi": "Mình sẽ đi lấy thuốc cho bạn."
+     }
+    }
+   ],
+   "signals": [
+    "tomorrow",
+    "next week / next year",
+    "in the future",
+    "soon",
+    "one day",
+    "I think",
+    "I'm sure"
+   ],
+   "notesVi": [
+    "Sau will luôn là động từ NGUYÊN MẪU, không chia, không thêm -s, -ed, -ing: She will go (KHÔNG: will goes).",
+    "I'll = I will, it'll = it will, there'll = there will; won't = will not.",
+    "There will be + danh từ = sẽ có ...: There will be a swimming pool."
+   ],
+   "mistakes": [
+    {
+     "wrong": "My house will has twenty rooms.",
+     "right": "My house will have twenty rooms.",
+     "whyVi": "Sau will dùng động từ nguyên mẫu have."
+    },
+    {
+     "wrong": "Robots will to do the housework.",
+     "right": "Robots will do the housework.",
+     "whyVi": "Không có 'to' sau will."
+    },
+    {
+     "wrong": "Will you live in a hi-tech house? – Yes, I'll.",
+     "right": "Will you live in a hi-tech house? – Yes, I will.",
+     "whyVi": "Câu trả lời ngắn khẳng định không rút gọn: Yes, I will."
+    }
+   ],
+   "tipVi": "WILL như chiếc 'cỗ máy thời gian': gắn vào trước động từ nguyên mẫu là bay tới tương lai! Không đuôi, không 'to' – will + V là xong.",
+   "table": {
+    "head": [
+     "",
+     "+",
+     "−",
+     "?"
+    ],
+    "rows": [
+     [
+      "I / You / We / They",
+      "will ('ll) live",
+      "won't live",
+      "Will ... live?"
+     ],
+     [
+      "He / She / It",
+      "will ('ll) live",
+      "won't live",
+      "Will ... live?"
+     ]
+    ]
+   },
+   "practice": [
+    {
+     "src": "Thêm",
+     "sec": "Luyện ngữ pháp",
+     "skill": "grammar",
+     "title": "Choose the correct answer.",
+     "titleVi": "Chọn đáp án đúng.",
+     "type": "mcq",
+     "items": [
+      {
+       "q": "In the future, robots ___ the housework.",
+       "opts": [
+        "do",
+        "will do",
+        "will doing"
+       ],
+       "a": 1,
+       "exp": "will + V nguyên mẫu."
+      },
+      {
+       "q": "My house ___ a big garden.",
+       "opts": [
+        "will have",
+        "will has",
+        "will having"
+       ],
+       "a": 0,
+       "exp": "Sau will là V nguyên mẫu: have."
+      },
+      {
+       "q": "___ you live on the Moon? – No, I won't.",
+       "opts": [
+        "Do",
+        "Will",
+        "Are"
+       ],
+       "a": 1,
+       "exp": "Trả lời 'won't' → hỏi bằng Will."
+      },
+      {
+       "q": "Will your house be in space? – Yes, it ___.",
+       "opts": [
+        "will",
+        "is",
+        "'ll"
+       ],
+       "a": 0,
+       "exp": "Trả lời ngắn: Yes, it will (không rút gọn)."
+      },
+      {
+       "q": "We ___ use cars in the future. We'll use flying bikes.",
+       "opts": [
+        "will",
+        "won't",
+        "don't will"
+       ],
+       "a": 1,
+       "exp": "Nghĩa phủ định → won't."
+      },
+      {
+       "q": "There ___ a swimming pool in front of the house.",
+       "opts": [
+        "will be",
+        "will",
+        "be will"
+       ],
+       "a": 0,
+       "exp": "There will be + N = sẽ có."
+      },
+      {
+       "q": "Where ___ your future house be?",
+       "opts": [
+        "does",
+        "will",
+        "is"
+       ],
+       "a": 1,
+       "exp": "Wh- + will + S + V?"
+      },
+      {
+       "q": "I think it ___ rain tomorrow.",
+       "opts": [
+        "will",
+        "wills",
+        "is will"
+       ],
+       "a": 0,
+       "exp": "will không đổi theo chủ ngữ."
+      }
+     ]
+    },
+    {
+     "src": "Thêm",
+     "sec": "Luyện ngữ pháp",
+     "skill": "grammar",
+     "title": "Complete the sentences with will or won't and the verb in brackets.",
+     "titleVi": "Hoàn thành câu với will/won't và động từ trong ngoặc.",
+     "type": "fill",
+     "items": [
+      {
+       "q": "In 2050, people ___ on Mars. (live)",
+       "a": [
+        "will live",
+        "'ll live"
+       ],
+       "hint": "will + live",
+       "exp": "Dự đoán tương lai: will live."
+      },
+      {
+       "q": "Don't worry. I ___ your secret. (not tell)",
+       "a": [
+        "won't tell",
+        "will not tell"
+       ],
+       "hint": "won't + V",
+       "exp": "Lời hứa phủ định: won't tell."
+      },
+      {
+       "q": "My robot ___ the flowers every day. (water)",
+       "a": [
+        "will water",
+        "'ll water"
+       ],
+       "exp": "will water."
+      },
+      {
+       "q": "___ your house have solar energy? (it)",
+       "a": [
+        "Will"
+       ],
+       "hint": "Từ để hỏi",
+       "exp": "Câu hỏi tương lai bắt đầu bằng Will."
+      },
+      {
+       "q": "Smart TVs ___ meals. They can't cook! (not cook)",
+       "a": [
+        "won't cook",
+        "will not cook"
+       ],
+       "exp": "Phủ định: won't cook."
+      },
+      {
+       "q": "Next year, we ___ to a new flat. (move)",
+       "a": [
+        "will move",
+        "'ll move"
+       ],
+       "exp": "next year → will move."
+      },
+      {
+       "q": "My future house ___ twenty rooms. (have)",
+       "a": [
+        "will have",
+        "'ll have"
+       ],
+       "exp": "will have."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "might",
+   "title": "Might for future possibility",
+   "titleVi": "Might – điều có thể xảy ra trong tương lai",
+   "emoji": "🤔",
+   "explainVi": "Dùng **might + động từ nguyên mẫu** để nói về việc **có thể** xảy ra trong tương lai, nhưng **mình không chắc** nó có xảy ra hay không. Phủ định: **might not + V**. So sánh: **will** = chắc chắn hơn; **might** = chỉ là 'có lẽ, có thể'.",
+   "forms": [
+    {
+     "label": "Khẳng định (+)",
+     "pattern": "S + might + V (nguyên mẫu)",
+     "ex": {
+      "en": "We might live in a UFO.",
+      "vi": "Chúng ta có thể sẽ sống trong một chiếc đĩa bay."
+     }
+    },
+    {
+     "label": "Phủ định (−)",
+     "pattern": "S + might not + V",
+     "ex": {
+      "en": "They might not travel in cars.",
+      "vi": "Họ có thể sẽ không đi lại bằng ô tô."
+     }
+    },
+    {
+     "label": "Câu hỏi Wh- với might",
+     "pattern": "What + might + S + V?",
+     "ex": {
+      "en": "What appliances might the house have?",
+      "vi": "Ngôi nhà có thể sẽ có những thiết bị gì?"
+     }
+    }
+   ],
+   "uses": [
+    {
+     "vi": "Nói về khả năng có thể xảy ra trong tương lai (không chắc chắn)",
+     "ex": {
+      "en": "My house might have some smart TVs and ten robots.",
+      "vi": "Nhà mình có thể sẽ có vài chiếc TV thông minh và mười con robot."
+     }
+    },
+    {
+     "vi": "Trả lời khi chưa chắc chắn (thường đi với I'm not sure)",
+     "ex": {
+      "en": "I'm not sure. It might be by the sea.",
+      "vi": "Mình không chắc. Nó có thể ở cạnh biển."
+     }
+    },
+    {
+     "vi": "Đưa ra hai khả năng",
+     "ex": {
+      "en": "He might go to a judo club, or he might stay at home and study English.",
+      "vi": "Cậu ấy có thể đi câu lạc bộ judo, hoặc có thể ở nhà học tiếng Anh."
+     }
+    }
+   ],
+   "signals": [
+    "I'm not sure",
+    "maybe",
+    "perhaps",
+    "I guess",
+    "or ..."
+   ],
+   "notesVi": [
+    "might không đổi theo chủ ngữ: She might come (KHÔNG: She mights come).",
+    "Sau might là V nguyên mẫu, không có 'to'.",
+    "might not thường không rút gọn trong sách giáo khoa lớp 6."
+   ],
+   "mistakes": [
+    {
+     "wrong": "It might rains this afternoon.",
+     "right": "It might rain this afternoon.",
+     "whyVi": "Sau might dùng động từ nguyên mẫu."
+    },
+    {
+     "wrong": "We might to go to Da Lat.",
+     "right": "We might go to Da Lat.",
+     "whyVi": "Không có 'to' sau might."
+    },
+    {
+     "wrong": "I'm not sure, but I will go to Da Lat.",
+     "right": "I'm not sure, but I might go to Da Lat.",
+     "whyVi": "Không chắc chắn → dùng might."
+    }
+   ],
+   "tipVi": "Chắc chắn thì WILL, phân vân thì MIGHT! (Will = 90%, might = 50% thôi nhé.)",
+   "table": {
+    "head": [
+     "",
+     "+",
+     "−"
+    ],
+    "rows": [
+     [
+      "I / You / He / She / It / We / They",
+      "might live",
+      "might not live"
+     ]
+    ]
+   },
+   "practice": [
+    {
+     "src": "Thêm",
+     "sec": "Luyện ngữ pháp",
+     "skill": "grammar",
+     "title": "Choose might or might not.",
+     "titleVi": "Chọn might hoặc might not.",
+     "type": "mcq",
+     "items": [
+      {
+       "q": "Take an umbrella. It ___ rain later.",
+       "opts": [
+        "might",
+        "might not"
+       ],
+       "a": 0,
+       "exp": "Có thể mưa → mang ô."
+      },
+      {
+       "q": "Lan is ill. She ___ come to school tomorrow.",
+       "opts": [
+        "might",
+        "might not"
+       ],
+       "a": 1,
+       "exp": "Bị ốm → có thể không đến."
+      },
+      {
+       "q": "I'm not sure where to go. I ___ visit my grandparents.",
+       "opts": [
+        "might",
+        "might not"
+       ],
+       "a": 0
+      },
+      {
+       "q": "The test is very hard. Some students ___ pass it.",
+       "opts": [
+        "might",
+        "might not"
+       ],
+       "a": 1,
+       "exp": "Bài khó → có thể không qua."
+      },
+      {
+       "q": "Robots ___ talk to us. We don't know.",
+       "opts": [
+        "might",
+        "might not"
+       ],
+       "a": 1,
+       "exp": "Theo bài thơ của Jenny: They might not talk to us."
+      },
+      {
+       "q": "We ___ go on holiday to the Moon.",
+       "opts": [
+        "might",
+        "might not"
+       ],
+       "a": 0,
+       "exp": "Theo bài thơ của Henry: We might go on holiday to the Moon."
+      }
+     ]
+    },
+    {
+     "src": "Thêm",
+     "sec": "Luyện ngữ pháp",
+     "skill": "grammar",
+     "title": "Will or might? Choose the best answer.",
+     "titleVi": "Chắc chắn (will) hay không chắc (might)? Chọn đáp án đúng nhất.",
+     "type": "mcq",
+     "items": [
+      {
+       "q": "I'm sure you ___ like this film.",
+       "opts": [
+        "will",
+        "might"
+       ],
+       "a": 0,
+       "exp": "I'm sure → will."
+      },
+      {
+       "q": "I'm not sure. I ___ go to the cinema tonight.",
+       "opts": [
+        "will",
+        "might"
+       ],
+       "a": 1,
+       "exp": "I'm not sure → might."
+      },
+      {
+       "q": "Tomorrow is my birthday. I ___ be twelve.",
+       "opts": [
+        "will",
+        "might"
+       ],
+       "a": 0,
+       "exp": "Chắc chắn → will."
+      },
+      {
+       "q": "Maybe we ___ live under the sea one day.",
+       "opts": [
+        "will",
+        "might"
+       ],
+       "a": 1,
+       "exp": "maybe → might."
+      },
+      {
+       "q": "Perhaps my uncle ___ buy a robot next year.",
+       "opts": [
+        "will",
+        "might"
+       ],
+       "a": 1,
+       "exp": "perhaps → might."
+      },
+      {
+       "q": "Don't worry. I ___ help you with your homework. I promise!",
+       "opts": [
+        "will",
+        "might"
+       ],
+       "a": 0,
+       "exp": "Lời hứa → will."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "sec": "Getting Started",
+   "title": "My future house",
+   "page": 38,
+   "summaryVi": "Phong vẽ ngôi nhà tương lai trông như chiếc UFO và kể cho Nick nghe. Em làm quen với will, might và từ chỉ vị trí.",
+   "blocks": [
+    {
+     "kind": "dialogue",
+     "track": 23,
+     "label": "1. Listen and read.",
+     "lines": [
+      {
+       "sp": "Nick",
+       "en": "What are you doing, Phong?",
+       "vi": "Bạn đang làm gì thế, Phong?"
+      },
+      {
+       "sp": "Phong",
+       "en": "I'm painting a picture of my house.",
+       "vi": "Mình đang vẽ tranh ngôi nhà của mình."
+      },
+      {
+       "sp": "Nick",
+       "en": "Your house! That's a UFO.",
+       "vi": "Nhà của bạn á! Đó là một chiếc đĩa bay mà."
+      },
+      {
+       "sp": "Phong",
+       "en": "It looks like a UFO but it's my house in the future.",
+       "vi": "Nó trông giống đĩa bay nhưng đó là ngôi nhà của mình trong tương lai."
+      },
+      {
+       "sp": "Nick",
+       "en": "Where will it be?",
+       "vi": "Nó sẽ ở đâu?"
+      },
+      {
+       "sp": "Phong",
+       "en": "It'll be in the mountains.",
+       "vi": "Nó sẽ ở trên núi."
+      },
+      {
+       "sp": "Nick",
+       "en": "What will it be like?",
+       "vi": "Nó sẽ như thế nào?"
+      },
+      {
+       "sp": "Phong",
+       "en": "It'll be a large house. It'll have twenty rooms.",
+       "vi": "Nó sẽ là một ngôi nhà rộng. Nó sẽ có hai mươi phòng."
+      },
+      {
+       "sp": "Nick",
+       "en": "Twenty rooms!",
+       "vi": "Hai mươi phòng!"
+      },
+      {
+       "sp": "Phong",
+       "en": "Yes, and it'll have solar energy.",
+       "vi": "Ừ, và nó sẽ dùng năng lượng mặt trời."
+      },
+      {
+       "sp": "Nick",
+       "en": "Fantastic! Which room will you like best?",
+       "vi": "Tuyệt quá! Bạn sẽ thích phòng nào nhất?"
+      },
+      {
+       "sp": "Phong",
+       "en": "My bedroom, of course.",
+       "vi": "Tất nhiên là phòng ngủ của mình rồi."
+      },
+      {
+       "sp": "Nick",
+       "en": "What appliances might the house have?",
+       "vi": "Ngôi nhà có thể có những thiết bị gì?"
+      },
+      {
+       "sp": "Phong",
+       "en": "My house might have some smart TVs and ten robots.",
+       "vi": "Nhà mình có thể có vài chiếc TV thông minh và mười con robot."
+      },
+      {
+       "sp": "Nick",
+       "en": "Sounds great! And how much will ...",
+       "vi": "Nghe tuyệt đấy! Thế nó sẽ tốn bao nhiêu ..."
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "label": "2. Find and write down the words or phrases that show:",
+     "items": [
+      {
+       "en": "Type of house: a large house (it looks like a UFO)",
+       "vi": "Kiểu nhà: một ngôi nhà rộng (trông giống đĩa bay)"
+      },
+      {
+       "en": "Location: in the mountains",
+       "vi": "Vị trí: trên núi"
+      },
+      {
+       "en": "Appliances in the house: smart TVs, robots",
+       "vi": "Thiết bị trong nhà: TV thông minh, robot"
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "label": "4. Order the words to make a phrase about a place (answers).",
+     "items": [
+      {
+       "en": "in the ocean (example)",
+       "vi": "dưới đại dương"
+      },
+      {
+       "en": "in the sea",
+       "vi": "ở biển"
+      },
+      {
+       "en": "in the city",
+       "vi": "ở thành phố"
+      },
+      {
+       "en": "in the town",
+       "vi": "ở thị trấn"
+      },
+      {
+       "en": "in the mountains",
+       "vi": "trên núi"
+      },
+      {
+       "en": "in the countryside",
+       "vi": "ở nông thôn"
+      },
+      {
+       "en": "on the Moon",
+       "vi": "trên Mặt Trăng"
+      },
+      {
+       "en": "in the sky",
+       "vi": "trên bầu trời"
+      }
+     ]
+    },
+    {
+     "kind": "dialogue",
+     "label": "5. Describe what you can see outside the window of your future house. (Example)",
+     "lines": [
+      {
+       "sp": "A",
+       "en": "Outside my window I can see the beach and the water. Where's my house?",
+       "vi": "Bên ngoài cửa sổ mình có thể thấy bãi biển và mặt nước. Nhà mình ở đâu?"
+      },
+      {
+       "sp": "B",
+       "en": "It's in the sea.",
+       "vi": "Nó ở dưới biển."
+      },
+      {
+       "sp": "A",
+       "en": "Correct!",
+       "vi": "Đúng rồi!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "A Closer Look 1",
+   "title": "Vocabulary & Pronunciation",
+   "page": 40,
+   "summaryVi": "Học tên các thiết bị trong nhà và chúng giúp ta làm gì; luyện trọng âm của từ hai âm tiết.",
+   "blocks": [
+    {
+     "kind": "list",
+     "track": 24,
+     "label": "1. Listen and repeat the words / phrases in the box. Then put them in the appropriate columns.",
+     "items": [
+      {
+       "en": "electric cooker",
+       "vi": "bếp điện / nồi cơm điện"
+      },
+      {
+       "en": "dishwasher",
+       "vi": "máy rửa bát"
+      },
+      {
+       "en": "washing machine",
+       "vi": "máy giặt"
+      },
+      {
+       "en": "wireless TV",
+       "vi": "TV không dây"
+      },
+      {
+       "en": "fridge",
+       "vi": "tủ lạnh"
+      },
+      {
+       "en": "electric fan",
+       "vi": "quạt điện"
+      },
+      {
+       "en": "computer",
+       "vi": "máy tính"
+      },
+      {
+       "en": "smart clock",
+       "vi": "đồng hồ thông minh"
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "Gợi ý xếp cột (Living room / Bedroom / Kitchen)",
+     "en": "living room: wireless TV, electric fan, computer, smart clock\nbedroom: computer, smart clock, electric fan, wireless TV\nkitchen: electric cooker, dishwasher, fridge, washing machine",
+     "vi": "Đây là gợi ý – một số thiết bị có thể đặt ở nhiều phòng (đề bài cho phép dùng một từ nhiều lần)."
+    },
+    {
+     "kind": "list",
+     "label": "2. Match the appliances in A with what they can help us to do in B.",
+     "items": [
+      {
+       "en": "electric cooker – cook rice",
+       "vi": "bếp điện – nấu cơm"
+      },
+      {
+       "en": "dishwasher – wash and dry dishes",
+       "vi": "máy rửa bát – rửa và làm khô bát đĩa"
+      },
+      {
+       "en": "fridge – keep food fresh",
+       "vi": "tủ lạnh – giữ thức ăn tươi"
+      },
+      {
+       "en": "washing machine – wash and dry clothes",
+       "vi": "máy giặt – giặt và sấy khô quần áo"
+      },
+      {
+       "en": "computer – receive and send emails",
+       "vi": "máy tính – nhận và gửi thư điện tử"
+      }
+     ]
+    },
+    {
+     "kind": "dialogue",
+     "label": "3. Ask and answer questions about appliances. (Example)",
+     "lines": [
+      {
+       "sp": "A",
+       "en": "What can an electric cooker help us to do?",
+       "vi": "Bếp điện có thể giúp chúng ta làm gì?"
+      },
+      {
+       "sp": "B",
+       "en": "It can help us to cook rice.",
+       "vi": "Nó có thể giúp chúng ta nấu cơm."
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "track": 25,
+     "label": "4. Listen and repeat the words. (Stress in two-syllable words)",
+     "items": [
+      {
+       "en": "'picture",
+       "vi": "bức tranh"
+      },
+      {
+       "en": "'robot",
+       "vi": "người máy"
+      },
+      {
+       "en": "'bedroom",
+       "vi": "phòng ngủ"
+      },
+      {
+       "en": "'kitchen",
+       "vi": "nhà bếp"
+      },
+      {
+       "en": "'housework",
+       "vi": "việc nhà"
+      },
+      {
+       "en": "'palace",
+       "vi": "cung điện"
+      },
+      {
+       "en": "'village",
+       "vi": "ngôi làng"
+      },
+      {
+       "en": "'mountains",
+       "vi": "núi"
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "track": 26,
+     "label": "5. Listen and repeat the sentences. Pay attention to the stress of the underlined words.",
+     "items": [
+      {
+       "en": "The picture is on the wall of the bedroom.",
+       "vi": "Bức tranh treo trên tường phòng ngủ."
+      },
+      {
+       "en": "The robot helps me to do the housework.",
+       "vi": "Con robot giúp mình làm việc nhà."
+      },
+      {
+       "en": "There's a very big kitchen in the palace.",
+       "vi": "Có một gian bếp rất lớn trong cung điện."
+      },
+      {
+       "en": "Their village is in the mountains.",
+       "vi": "Làng của họ ở trên núi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "A Closer Look 2",
+   "title": "Future simple & Might",
+   "page": 41,
+   "summaryVi": "Học thì tương lai đơn (will / won't) và might để nói điều có thể xảy ra; đọc hai bài thơ về tương lai.",
+   "blocks": [
+    {
+     "kind": "box",
+     "label": "Remember! Future simple",
+     "en": "We use the future simple to talk about an action that happens in the future.\nExamples:\n– My father will travel on the Moon in a super car in the future.\n– We'll live in that cottage next year. ('ll is the short form of will)\n– We won't live in that cottage anytime soon. (won't is the short form of will not)\n– Will they live on the Moon? Yes, they will. No, they won't.",
+     "vi": "Chúng ta dùng thì tương lai đơn để nói về một hành động xảy ra trong tương lai.\nVí dụ:\n– Trong tương lai bố mình sẽ du hành trên Mặt Trăng bằng một chiếc siêu xe.\n– Năm sau chúng mình sẽ sống ở ngôi nhà nhỏ đó. ('ll là dạng rút gọn của will)\n– Chúng mình sẽ không sống ở ngôi nhà đó trong thời gian tới. (won't là dạng rút gọn của will not)\n– Họ sẽ sống trên Mặt Trăng chứ? Có. / Không."
+    },
+    {
+     "kind": "dialogue",
+     "label": "2. Complete the conversation with will ('ll) or won't. (Answers)",
+     "lines": [
+      {
+       "sp": "A",
+       "en": "Oh, no. The dog ran away again!",
+       "vi": "Ôi không. Con chó lại chạy mất rồi!"
+      },
+      {
+       "sp": "B",
+       "en": "Don't worry – he will come back.",
+       "vi": "Đừng lo – nó sẽ quay về thôi."
+      },
+      {
+       "sp": "A",
+       "en": "Are you sure he will?",
+       "vi": "Bạn có chắc nó sẽ về không?"
+      },
+      {
+       "sp": "B",
+       "en": "OK, he might not come back today. But I'm sure he will come back tomorrow.",
+       "vi": "Thôi được, hôm nay có thể nó chưa về. Nhưng mình chắc chắn ngày mai nó sẽ về."
+      },
+      {
+       "sp": "A",
+       "en": "I don't believe you! He won't come back. We will never see him again. I'm sure.",
+       "vi": "Mình không tin bạn đâu! Nó sẽ không về nữa. Chúng ta sẽ không bao giờ gặp lại nó. Mình chắc vậy."
+      },
+      {
+       "sp": "B",
+       "en": "Oh, look ... Here he is!",
+       "vi": "Ồ, nhìn kìa ... Nó đây rồi!"
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "Remember! Might for future possibility",
+     "en": "We use might + V to talk about actions that are possible in the future (we are not sure if they will happen or not).\nExamples:\n– We might live in a UFO.\n– They might not travel in cars.",
+     "vi": "Chúng ta dùng might + động từ để nói về những hành động có thể xảy ra trong tương lai (chúng ta không chắc chúng có xảy ra hay không).\nVí dụ:\n– Chúng ta có thể sẽ sống trong một chiếc đĩa bay.\n– Họ có thể sẽ không đi lại bằng ô tô."
+    },
+    {
+     "kind": "text",
+     "label": "4. Read the two poems.",
+     "paras": [
+      {
+       "en": "In the future (Henry, aged 11)\nWe might go on holiday to the Moon.\nWe might stay there for a long time.\nWe might have a great time.\nWe might come home soon.",
+       "vi": "Trong tương lai (Henry, 11 tuổi)\nChúng ta có thể sẽ đi nghỉ trên Mặt Trăng.\nChúng ta có thể ở lại đó thật lâu.\nChúng ta có thể có khoảng thời gian tuyệt vời.\nChúng ta có thể sẽ sớm trở về nhà."
+      },
+      {
+       "en": "In the future (Jenny, aged 12)\nWe might live with robots.\nThey might clean our houses.\nThey might wash our clothes.\nThey might not talk to us.",
+       "vi": "Trong tương lai (Jenny, 12 tuổi)\nChúng ta có thể sẽ sống cùng robot.\nChúng có thể lau dọn nhà cửa của chúng ta.\nChúng có thể giặt quần áo cho chúng ta.\nChúng có thể sẽ không nói chuyện với chúng ta."
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "5. Think about what you might do or have in the future. (Example)",
+     "en": "I might have a smartphone to surf the internet.",
+     "vi": "Mình có thể sẽ có một chiếc điện thoại thông minh để lướt mạng."
+    }
+   ]
+  },
+  {
+   "sec": "Communication",
+   "title": "Everyday English: Expressing surprise – Houses and appliances in the future",
+   "page": 43,
+   "summaryVi": "Học cách bày tỏ sự ngạc nhiên và làm khảo sát về ngôi nhà, thiết bị trong tương lai.",
+   "blocks": [
+    {
+     "kind": "dialogue",
+     "track": 27,
+     "label": "1. Listen and read the conversation. Pay attention to the highlighted sentences.",
+     "lines": [
+      {
+       "sp": "David",
+       "en": "John! Hello!",
+       "vi": "John! Chào bạn!"
+      },
+      {
+       "sp": "John",
+       "en": "Oh, hi, David. Wow! Is that your computer? It looks great.",
+       "vi": "Ồ, chào David. Ồ! Đó là máy tính của bạn à? Trông tuyệt quá."
+      },
+      {
+       "sp": "David",
+       "en": "Yes, it's my new computer. My parents gave it to me for my birthday.",
+       "vi": "Ừ, đó là máy tính mới của mình. Bố mẹ tặng mình nhân dịp sinh nhật."
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "Everyday English: Expressing surprise",
+     "en": "Wow! Is that your ...? It looks great.\nWow! What a nice watch!\nReally? That's amazing!",
+     "vi": "Dùng 'Wow!' + câu hỏi xác nhận + lời khen để bày tỏ sự ngạc nhiên khi thấy đồ mới của bạn (đồng hồ, TV, điện thoại...)."
+    },
+    {
+     "kind": "list",
+     "label": "3. Read the questions in the class survey below. Tick (✓) Y (Yes) or N (No).",
+     "items": [
+      {
+       "en": "Will you live in a hi-tech house?",
+       "vi": "Bạn sẽ sống trong một ngôi nhà công nghệ cao chứ?"
+      },
+      {
+       "en": "Will your house be in space?",
+       "vi": "Nhà bạn sẽ ở ngoài vũ trụ chứ?"
+      },
+      {
+       "en": "Will you have a lot of trees and flowers around your house?",
+       "vi": "Quanh nhà bạn sẽ có nhiều cây và hoa chứ?"
+      },
+      {
+       "en": "Will you have a fridge that can cook your meals?",
+       "vi": "Bạn sẽ có một chiếc tủ lạnh biết nấu ăn chứ?"
+      },
+      {
+       "en": "Will you have a robot that can look after your children?",
+       "vi": "Bạn sẽ có một con robot biết trông con cho bạn chứ?"
+      },
+      {
+       "en": "Will you have a car that can fly?",
+       "vi": "Bạn sẽ có một chiếc ô tô biết bay chứ?"
+      }
+     ]
+    },
+    {
+     "kind": "dialogue",
+     "label": "4. Use the questions in 3 to interview your partner. (Example)",
+     "lines": [
+      {
+       "sp": "You",
+       "en": "Hi, Nam. Will you live in a hi-tech house in the future?",
+       "vi": "Chào Nam. Trong tương lai bạn sẽ sống trong một ngôi nhà công nghệ cao chứ?"
+      },
+      {
+       "sp": "Nam",
+       "en": "Yes, I will.",
+       "vi": "Có chứ."
+      },
+      {
+       "sp": "You",
+       "en": "Will your house be in space?",
+       "vi": "Nhà bạn sẽ ở ngoài vũ trụ chứ?"
+      },
+      {
+       "sp": "Nam",
+       "en": "Oh, no. It won't.",
+       "vi": "Ồ, không. Nó sẽ không ở đó đâu."
+      },
+      {
+       "sp": "You",
+       "en": "So where will it be?",
+       "vi": "Vậy nó sẽ ở đâu?"
+      },
+      {
+       "sp": "Nam",
+       "en": "I'm not sure. It might be by the sea.",
+       "vi": "Mình không chắc. Nó có thể ở cạnh biển."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "5. Tell the class about your interview. (Example)",
+     "paras": [
+      {
+       "en": "In the future, Nam will live in a hi-tech house. It won't be in space. It might be by the sea. He might have a robot to help him with his home.",
+       "vi": "Trong tương lai, Nam sẽ sống trong một ngôi nhà công nghệ cao. Nó sẽ không ở ngoài vũ trụ. Nó có thể ở cạnh biển. Bạn ấy có thể có một con robot giúp việc nhà."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "Skills 1",
+   "title": "Reading: My future house",
+   "page": 44,
+   "summaryVi": "Đọc bài miêu tả ngôi nhà tương lai trên một hòn đảo với robot và TV siêu thông minh, rồi hỏi đáp về ngôi nhà tương lai.",
+   "blocks": [
+    {
+     "kind": "list",
+     "label": "1. Look at the picture and discuss it with a partner.",
+     "items": [
+      {
+       "en": "What type of house do you think it is?",
+       "vi": "Em nghĩ đó là kiểu nhà gì? (Gợi ý: một biệt thự/ngôi nhà hiện đại)"
+      },
+      {
+       "en": "Where do you think the house is?",
+       "vi": "Em nghĩ ngôi nhà ở đâu? (Gợi ý: trên một hòn đảo)"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "2. Read the text.",
+     "paras": [
+      {
+       "en": "My future house will be on an island. It will be surrounded by tall trees and the blue sea. There will be a swimming pool in front of the house. There will be a helicopter on the roof. I can fly to school in it.",
+       "vi": "Ngôi nhà tương lai của mình sẽ ở trên một hòn đảo. Nó sẽ được bao quanh bởi những hàng cây cao và biển xanh. Sẽ có một bể bơi ở phía trước ngôi nhà. Sẽ có một chiếc trực thăng trên mái nhà. Mình có thể bay đến trường bằng nó."
+      },
+      {
+       "en": "There will be some robots in the house. They will help me to clean the floors, cook meals, wash clothes and water the flowers. They will also help me to feed the dogs and cats.",
+       "vi": "Sẽ có vài con robot trong nhà. Chúng sẽ giúp mình lau sàn, nấu ăn, giặt quần áo và tưới hoa. Chúng cũng sẽ giúp mình cho chó mèo ăn."
+      },
+      {
+       "en": "There will be a super smart TV. It will help me to send and receive emails, and contact my friends on other planets. It will also help me to buy food from the supermarket.",
+       "vi": "Sẽ có một chiếc TV siêu thông minh. Nó sẽ giúp mình gửi và nhận thư điện tử, và liên lạc với bạn bè ở các hành tinh khác. Nó cũng sẽ giúp mình mua đồ ăn từ siêu thị."
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "label": "4. Speaking: Ask your partner about his / her future house.",
+     "items": [
+      {
+       "en": "What type of future house do you think it will be?",
+       "vi": "Bạn nghĩ ngôi nhà tương lai sẽ là kiểu nhà gì?"
+      },
+      {
+       "en": "Where will it be?",
+       "vi": "Nó sẽ ở đâu?"
+      },
+      {
+       "en": "What will it look like?",
+       "vi": "Nó sẽ trông như thế nào?"
+      },
+      {
+       "en": "How many rooms will it have?",
+       "vi": "Nó sẽ có bao nhiêu phòng?"
+      },
+      {
+       "en": "What appliances will it have and what will they help you to do?",
+       "vi": "Nó sẽ có những thiết bị gì và chúng sẽ giúp bạn làm gì?"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "5. Tell your partners about your future house. (Example)",
+     "paras": [
+      {
+       "en": "My future house will be a palace. It'll be on the Moon. There'll be a super smart TV in the house. It'll help me to talk to my friends on other planets.",
+       "vi": "Ngôi nhà tương lai của mình sẽ là một cung điện. Nó sẽ ở trên Mặt Trăng. Sẽ có một chiếc TV siêu thông minh trong nhà. Nó sẽ giúp mình nói chuyện với bạn bè ở các hành tinh khác."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "Skills 2",
+   "title": "Listening & Writing: Dream houses",
+   "page": 45,
+   "summaryVi": "Nghe Nick và Linda nói về ngôi nhà mơ ước, rồi viết đoạn văn khoảng 50 từ về ngôi nhà mơ ước của em.",
+   "blocks": [
+    {
+     "kind": "audio",
+     "track": 28,
+     "label": "1. Listen to Nick and Linda talking about their dream houses. Which house would each prefer? Write their names under the correct pictures.",
+     "noteVi": "Ba bức ảnh: a. phòng khách hiện đại trong căn hộ thành phố; b. ngôi nhà nông thôn dưới chân núi; c. biệt thự có bể bơi nhìn ra biển. Nghe và viết tên Nick hoặc Linda dưới bức ảnh đúng."
+    },
+    {
+     "kind": "audio",
+     "track": 29,
+     "label": "2. Listen to the conversation again. What is important to Linda? What is important to Nick? Tick (✓) the columns.",
+     "noteVi": "Các yếu tố: 1. park view (cảnh công viên), 2. city view (cảnh thành phố), 3. sea view (cảnh biển), 4. swimming pool (bể bơi), 5. garden (khu vườn)."
+    },
+    {
+     "kind": "audio",
+     "track": 30,
+     "label": "3. Listen again and answer the questions about their dream houses.",
+     "noteVi": "Câu hỏi: 1. What type of house does Linda have? 2. Where is her house? 3. What is around her house? 4. What type of house does Nick have? 5. Where is it?"
+    },
+    {
+     "kind": "dialogue",
+     "label": "4. Discuss your dream house, and fill the table. (Example)",
+     "lines": [
+      {
+       "sp": "A",
+       "en": "What type of dream house is it?",
+       "vi": "Ngôi nhà mơ ước là kiểu nhà gì?"
+      },
+      {
+       "sp": "B",
+       "en": "It's a palace.",
+       "vi": "Đó là một cung điện."
+      },
+      {
+       "sp": "A",
+       "en": "Where is it?",
+       "vi": "Nó ở đâu?"
+      },
+      {
+       "sp": "B",
+       "en": "It's in the mountains.",
+       "vi": "Nó ở trên núi."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "5. Write a paragraph of about 50 words about your dream house. (Sample)",
+     "paras": [
+      {
+       "en": "My dream house is a big palace. It is in the mountains. It has fifteen rooms. There is a big garden with a lot of flowers around it. There will be a super smart TV and two robots in the house. The robots will help me to do the housework and water the flowers. I love my dream house!",
+       "vi": "Ngôi nhà mơ ước của mình là một cung điện lớn. Nó ở trên núi. Nó có mười lăm phòng. Xung quanh có một khu vườn lớn với nhiều hoa. Trong nhà sẽ có một chiếc TV siêu thông minh và hai con robot. Robot sẽ giúp mình làm việc nhà và tưới hoa. Mình rất yêu ngôi nhà mơ ước của mình!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "Looking Back",
+   "title": "Vocabulary & Grammar review",
+   "page": 46,
+   "summaryVi": "Ôn tập từ vựng về thiết bị trong nhà, will / won't và might / might not.",
+   "blocks": [
+    {
+     "kind": "list",
+     "label": "2. Think about what the appliances will do in the future. (Suggested answers)",
+     "items": [
+      {
+       "en": "robots: look after the house",
+       "vi": "robot: trông nhà"
+      },
+      {
+       "en": "washing machines: wash, dry and iron clothes",
+       "vi": "máy giặt: giặt, sấy và là quần áo"
+      },
+      {
+       "en": "wireless TVs: help us to send and receive emails",
+       "vi": "TV không dây: giúp gửi và nhận thư điện tử"
+      },
+      {
+       "en": "super cars: fly in the sky",
+       "vi": "siêu xe: bay trên trời"
+      },
+      {
+       "en": "smart clocks: wake us up and tell us the weather",
+       "vi": "đồng hồ thông minh: đánh thức và báo thời tiết"
+      },
+      {
+       "en": "dishwashers: wash and dry dishes without water",
+       "vi": "máy rửa bát: rửa và làm khô bát đĩa không cần nước"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "Project",
+   "title": "My future appliance",
+   "page": 47,
+   "summaryVi": "Nghĩ về một thiết bị em muốn có trong tương lai, làm áp phích, viết thông tin về nó và chia sẻ với cả lớp.",
+   "blocks": [
+    {
+     "kind": "list",
+     "label": "Project steps",
+     "items": [
+      {
+       "en": "1. Think about an appliance you would like to have in the future.",
+       "vi": "1. Nghĩ về một thiết bị em muốn có trong tương lai."
+      },
+      {
+       "en": "2. Make a poster for your future appliance.",
+       "vi": "2. Làm một tấm áp phích về thiết bị tương lai của em."
+      },
+      {
+       "en": "3. Write details about the appliance on the poster.",
+       "vi": "3. Viết thông tin chi tiết về thiết bị trên áp phích."
+      },
+      {
+       "en": "4. Share your poster with your class.",
+       "vi": "4. Chia sẻ áp phích với cả lớp."
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "Example",
+     "en": "I'll have a robot. It'll help me to water the flowers in the garden.",
+     "vi": "Mình sẽ có một con robot. Nó sẽ giúp mình tưới hoa trong vườn."
+    },
+    {
+     "kind": "text",
+     "label": "Sample ideas for the poster",
+     "paras": [
+      {
+       "en": "I'll have a smartwatch. It'll tell me the time and the weather. It'll help me to call my parents.",
+       "vi": "Mình sẽ có một chiếc đồng hồ thông minh. Nó sẽ cho mình biết giờ và thời tiết. Nó sẽ giúp mình gọi cho bố mẹ."
+      },
+      {
+       "en": "I'll have a robot teacher. It'll help me with my English homework.",
+       "vi": "Mình sẽ có một con robot giáo viên. Nó sẽ giúp mình làm bài tập tiếng Anh."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "src": "SGK",
+   "sec": "Getting Started – Bài 2",
+   "skill": "reading",
+   "title": "Read the conversation again. Find and write down the words or phrases that show:",
+   "titleVi": "Đọc lại hội thoại, chọn cụm từ chỉ kiểu nhà, vị trí và thiết bị.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Type of house:",
+     "opts": [
+      "a large house (like a UFO)",
+      "a small cottage",
+      "a flat in the city"
+     ],
+     "a": 0,
+     "exp": "It'll be a large house. It looks like a UFO."
+    },
+    {
+     "q": "Location:",
+     "opts": [
+      "by the sea",
+      "in the mountains",
+      "on the Moon"
+     ],
+     "a": 1,
+     "exp": "It'll be in the mountains."
+    },
+    {
+     "q": "Appliances in the house:",
+     "opts": [
+      "smart TVs and robots",
+      "a fridge and a dishwasher",
+      "a computer and a fan"
+     ],
+     "a": 0,
+     "exp": "My house might have some smart TVs and ten robots."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Getting Started – Bài 3",
+   "skill": "reading",
+   "title": "Read the conversation again. Tick (✓) T (True) or F (False).",
+   "titleVi": "Đọc lại hội thoại, chọn Đúng (T) hoặc Sai (F).",
+   "type": "tf",
+   "items": [
+    {
+     "q": "Phong's house will be in the mountains.",
+     "a": true,
+     "exp": ""
+    },
+    {
+     "q": "His house will be large.",
+     "a": true,
+     "exp": ""
+    },
+    {
+     "q": "There'll be a lot of rooms in his house.",
+     "a": true,
+     "exp": "Twenty rooms."
+    },
+    {
+     "q": "He might have a smart TV and five robots.",
+     "a": false,
+     "exp": "Some smart TVs and ten robots."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Getting Started – Bài 4",
+   "skill": "vocab",
+   "title": "Order the words to make a phrase about a place. Each group has one extra word.",
+   "titleVi": "Sắp xếp từ thành cụm chỉ nơi chốn (mỗi nhóm thừa một từ).",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "sea / a / in / the",
+     "opts": [
+      "in the sea",
+      "in a sea",
+      "the a sea"
+     ],
+     "a": 0,
+     "exp": "Từ thừa: a."
+    },
+    {
+     "q": "on / in / the / city",
+     "opts": [
+      "on the city",
+      "in the city",
+      "the in city"
+     ],
+     "a": 1,
+     "exp": "Từ thừa: on."
+    },
+    {
+     "q": "the / in / at / town",
+     "opts": [
+      "at the town",
+      "in the town",
+      "the at town"
+     ],
+     "a": 1,
+     "exp": "Từ thừa: at."
+    },
+    {
+     "q": "the / on / in / mountains",
+     "opts": [
+      "in the mountains",
+      "on the mountains",
+      "the on mountains"
+     ],
+     "a": 0,
+     "exp": "Từ thừa: on."
+    },
+    {
+     "q": "countryside / a / the / in",
+     "opts": [
+      "in a countryside",
+      "in the countryside",
+      "a the countryside"
+     ],
+     "a": 1,
+     "exp": "Từ thừa: a."
+    },
+    {
+     "q": "Moon / in / the / on",
+     "opts": [
+      "in the Moon",
+      "on the Moon",
+      "the on Moon"
+     ],
+     "a": 1,
+     "exp": "Từ thừa: in."
+    },
+    {
+     "q": "in / at / the / sky",
+     "opts": [
+      "at the sky",
+      "in the sky",
+      "the at sky"
+     ],
+     "a": 1,
+     "exp": "Từ thừa: at."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 1 – Bài 2",
+   "skill": "vocab",
+   "title": "Match the appliances in A with what they can help us to do in B.",
+   "titleVi": "Nối thiết bị ở cột A với việc nó giúp chúng ta làm ở cột B.",
+   "type": "match",
+   "pairs": [
+    [
+     "electric cooker",
+     "cook rice"
+    ],
+    [
+     "dishwasher",
+     "wash and dry dishes"
+    ],
+    [
+     "fridge",
+     "keep food fresh"
+    ],
+    [
+     "washing machine",
+     "wash and dry clothes"
+    ],
+    [
+     "computer",
+     "receive and send emails"
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 1 – Bài 4",
+   "skill": "pron",
+   "title": "Listen and repeat the words. Which syllable is stressed?",
+   "titleVi": "Nghe và nhắc lại. Trọng âm rơi vào âm tiết nào?",
+   "type": "mcq",
+   "track": 25,
+   "items": [
+    {
+     "q": "picture",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'picture"
+    },
+    {
+     "q": "robot",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'robot"
+    },
+    {
+     "q": "bedroom",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'bedroom"
+    },
+    {
+     "q": "kitchen",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'kitchen"
+    },
+    {
+     "q": "housework",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'housework"
+    },
+    {
+     "q": "palace",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'palace"
+    },
+    {
+     "q": "village",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'village"
+    },
+    {
+     "q": "mountains",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'mountains"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 1",
+   "skill": "grammar",
+   "title": "Fill the blanks with will ('ll) or won't to make the sentences true for you.",
+   "titleVi": "Điền will ('ll) hoặc won't để câu đúng với bản thân em.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "Complete: 1. I think I ___ stay at home tonight. 2. My friends ___ go to the library this afternoon. 3. My mum ___ make a cake today. 4. I ___ have an English test tomorrow. 5. Our family ___ move to the new house next week.",
+     "model": [
+      {
+       "en": "I think I'll listen to music in the afternoon. (example)",
+       "vi": "Mình nghĩ buổi chiều mình sẽ nghe nhạc. (ví dụ)"
+      },
+      {
+       "en": "I think I'll stay at home tonight.",
+       "vi": "Mình nghĩ tối nay mình sẽ ở nhà."
+      },
+      {
+       "en": "My friends won't go to the library this afternoon.",
+       "vi": "Chiều nay các bạn mình sẽ không đến thư viện."
+      },
+      {
+       "en": "My mum will make a cake today.",
+       "vi": "Hôm nay mẹ mình sẽ làm bánh."
+      },
+      {
+       "en": "I won't have an English test tomorrow.",
+       "vi": "Ngày mai mình sẽ không có bài kiểm tra tiếng Anh."
+      },
+      {
+       "en": "Our family won't move to the new house next week.",
+       "vi": "Tuần sau gia đình mình sẽ không chuyển đến nhà mới."
+      }
+     ],
+     "tipVi": "Không có đáp án duy nhất – chọn will hoặc won't sao cho đúng với em."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 2",
+   "skill": "grammar",
+   "title": "Complete the conversation with will ('ll) or won't.",
+   "titleVi": "Hoàn thành hội thoại với will ('ll) hoặc won't.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "B: Don't worry – he (1) ___ come back.",
+     "a": [
+      "will",
+      "'ll"
+     ],
+     "exp": "Đừng lo – nó sẽ về."
+    },
+    {
+     "q": "A: Are you sure he (2) ___?",
+     "a": [
+      "will"
+     ],
+     "exp": "Câu hỏi lại: Are you sure he will (come back)?"
+    },
+    {
+     "q": "B: OK, he might not come back today. But I'm sure he (3) ___ come back tomorrow.",
+     "a": [
+      "will",
+      "'ll"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "A: I don't believe you! He (4) ___ come back.",
+     "a": [
+      "won't",
+      "will not"
+     ],
+     "exp": "A không tin → won't."
+    },
+    {
+     "q": "A: We (5) ___ never see him again. I'm sure.",
+     "a": [
+      "will",
+      "'ll"
+     ],
+     "exp": "Đã có 'never' → dùng will (không dùng won't)."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 3",
+   "skill": "writing",
+   "title": "Write sentences, using will ('ll) or won't and the words given.",
+   "titleVi": "Viết câu với will ('ll) hoặc won't và từ cho sẵn.",
+   "type": "rewrite",
+   "items": [
+    {
+     "q": "computer / do / housework",
+     "cue": "Computers ...",
+     "a": [
+      "Computers won't do the housework.",
+      "Computers will do the housework.",
+      "Computers will not do the housework."
+     ],
+     "exp": "Gợi ý: Computers won't do the housework."
+    },
+    {
+     "q": "robot / water / flowers",
+     "cue": "Robots ...",
+     "a": [
+      "Robots will water the flowers.",
+      "Robots won't water the flowers.",
+      "Robots will not water the flowers."
+     ],
+     "exp": "Gợi ý: Robots will water the flowers."
+    },
+    {
+     "q": "smart TV / cook / meals",
+     "cue": "Smart TVs ...",
+     "a": [
+      "Smart TVs won't cook meals.",
+      "Smart TVs will cook meals.",
+      "Smart TVs will not cook meals."
+     ],
+     "exp": "Gợi ý: Smart TVs won't cook meals."
+    },
+    {
+     "q": "washing machine / iron / clothes",
+     "cue": "Washing machines ...",
+     "a": [
+      "Washing machines will iron clothes.",
+      "Washing machines won't iron clothes.",
+      "Washing machines will not iron clothes."
+     ],
+     "exp": "Gợi ý: Washing machines will iron clothes."
+    },
+    {
+     "q": "smartphone / take care / children",
+     "cue": "Smartphones ...",
+     "a": [
+      "Smartphones won't take care of children.",
+      "Smartphones will take care of children.",
+      "Smartphones will not take care of children."
+     ],
+     "exp": "Gợi ý: Smartphones won't take care of children. (take care of + N)"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 4",
+   "skill": "reading",
+   "title": "Read the two poems. Tick (✓) T (True) or F (False).",
+   "titleVi": "Đọc hai bài thơ, chọn Đúng (T) hoặc Sai (F).",
+   "type": "tf",
+   "passage": {
+    "title": "In the future",
+    "en": "Henry, aged 11: We might go on holiday to the Moon. We might stay there for a long time. We might have a great time. We might come home soon.\nJenny, aged 12: We might live with robots. They might clean our houses. They might wash our clothes. They might not talk to us.",
+    "vi": "Henry, 11 tuổi: Chúng ta có thể đi nghỉ trên Mặt Trăng, ở lại đó lâu, có khoảng thời gian tuyệt vời và sớm về nhà.\nJenny, 12 tuổi: Chúng ta có thể sống cùng robot. Chúng có thể lau nhà, giặt quần áo, nhưng có thể không nói chuyện với chúng ta."
+   },
+   "items": [
+    {
+     "q": "Jenny thinks we might live with robots.",
+     "a": true,
+     "exp": ""
+    },
+    {
+     "q": "Henry thinks we might travel to the Moon.",
+     "a": true,
+     "exp": ""
+    },
+    {
+     "q": "Jenny thinks robots might not clean our houses.",
+     "a": false,
+     "exp": "They might clean our houses."
+    },
+    {
+     "q": "Henry thinks we will stay on the Moon for a short time.",
+     "a": false,
+     "exp": "We might stay there for a long time."
+    },
+    {
+     "q": "Jenny thinks robots might help us to do the housework.",
+     "a": true,
+     "exp": "clean our houses, wash our clothes."
+    },
+    {
+     "q": "Henry thinks we might not have a great time on the Moon.",
+     "a": false,
+     "exp": "We might have a great time."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Skills 1 – Bài 2",
+   "skill": "reading",
+   "title": "Read the text and match the beginnings in A with the endings in B.",
+   "titleVi": "Đọc bài và xếp mỗi việc vào đúng thiết bị: robot hay TV siêu thông minh.",
+   "type": "sort",
+   "groups": [
+    "The house will have robots to ...",
+    "The house will have a super smart TV to ..."
+   ],
+   "items": [
+    [
+     "clean the floors",
+     "The house will have robots to ..."
+    ],
+    [
+     "cook meals",
+     "The house will have robots to ..."
+    ],
+    [
+     "wash clothes",
+     "The house will have robots to ..."
+    ],
+    [
+     "feed the dogs and cats",
+     "The house will have robots to ..."
+    ],
+    [
+     "water the flowers",
+     "The house will have robots to ..."
+    ],
+    [
+     "contact my friends",
+     "The house will have a super smart TV to ..."
+    ],
+    [
+     "buy food from the supermarket",
+     "The house will have a super smart TV to ..."
+    ],
+    [
+     "send and receive emails",
+     "The house will have a super smart TV to ..."
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Skills 1 – Bài 3",
+   "skill": "reading",
+   "title": "Read the text again and circle the option (A, B, or C) to complete the sentences.",
+   "titleVi": "Đọc lại bài và chọn đáp án đúng.",
+   "type": "mcq",
+   "passage": {
+    "title": "My future house",
+    "en": "My future house will be on an island. It will be surrounded by tall trees and the blue sea. There will be a swimming pool in front of the house. There will be a helicopter on the roof. I can fly to school in it.\nThere will be some robots in the house. They will help me to clean the floors, cook meals, wash clothes and water the flowers. They will also help me to feed the dogs and cats.\nThere will be a super smart TV. It will help me to send and receive emails, and contact my friends on other planets. It will also help me to buy food from the supermarket.",
+    "vi": "Ngôi nhà tương lai ở trên đảo, quanh là cây cao và biển xanh, có bể bơi phía trước và trực thăng trên mái. Có vài robot giúp lau sàn, nấu ăn, giặt đồ, tưới hoa, cho chó mèo ăn. Có TV siêu thông minh giúp gửi nhận thư, liên lạc bạn bè ở hành tinh khác và mua đồ ăn."
+   },
+   "items": [
+    {
+     "q": "The house will be ___.",
+     "opts": [
+      "in the mountains",
+      "on an island",
+      "on the Moon"
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "There will be a ___ in front of the house.",
+     "opts": [
+      "garden",
+      "pond",
+      "swimming pool"
+     ],
+     "a": 2,
+     "exp": ""
+    },
+    {
+     "q": "The house will have ___ robots.",
+     "opts": [
+      "many",
+      "some",
+      "a lot of"
+     ],
+     "a": 1,
+     "exp": "There will be some robots."
+    },
+    {
+     "q": "The ___ will help me to feed the dogs and cats.",
+     "opts": [
+      "helicopter",
+      "robot",
+      "super smart TV"
+     ],
+     "a": 1,
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 1",
+   "skill": "vocab",
+   "title": "Write the words / phrases under the correct pictures.",
+   "titleVi": "Viết từ/cụm từ dưới bức ảnh đúng.",
+   "type": "match",
+   "pairs": [
+    [
+     "a. màn hình và bàn phím trên bàn",
+     "computer"
+    ],
+    [
+     "b. máy có giá để bát đĩa",
+     "dishwasher"
+    ],
+    [
+     "c. TV màn hình cong",
+     "wireless TV"
+    ],
+    [
+     "d. máy có cửa tròn để cho quần áo vào",
+     "washing machine"
+    ],
+    [
+     "e. tủ đựng đầy đồ ăn, rất lạnh",
+     "fridge"
+    ],
+    [
+     "f. đồng hồ tròn nhỏ có màn hình",
+     "smart clock"
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 3",
+   "skill": "grammar",
+   "title": "Complete the sentences with will ('ll) or won't.",
+   "titleVi": "Hoàn thành câu với will ('ll) hoặc won't.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "Tomorrow is Sunday, so I ___ have to get up early.",
+     "a": [
+      "won't",
+      "will not"
+     ],
+     "exp": "Chủ nhật → không phải dậy sớm."
+    },
+    {
+     "q": "When I see Tom tomorrow, I ___ invite him to our party.",
+     "a": [
+      "will",
+      "'ll"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "You must meet Anna. I am sure you ___ like her.",
+     "a": [
+      "will",
+      "'ll"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "We ___ start our dinner until Jack arrives.",
+     "a": [
+      "won't",
+      "will not"
+     ],
+     "exp": "won't ... until = sẽ không ... cho đến khi."
+    },
+    {
+     "q": "I ___ phone you when I get home from school.",
+     "a": [
+      "will",
+      "'ll"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Tony ___ pass his examination. He hasn't studied yet.",
+     "a": [
+      "won't",
+      "will not"
+     ],
+     "exp": "Chưa học → sẽ không đỗ."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 4",
+   "skill": "grammar",
+   "title": "Complete the sentences with might or might not.",
+   "titleVi": "Hoàn thành câu với might hoặc might not.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "I am still not sure where to go for my holiday. I ___ go to Da Lat.",
+     "a": [
+      "might"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "The weather is not very good. It ___ rain this afternoon.",
+     "a": [
+      "might"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "There ___ be a meeting on Friday because the teacher is ill.",
+     "a": [
+      "might not"
+     ],
+     "exp": "Cô giáo ốm → có thể không họp."
+    },
+    {
+     "q": "Ann ___ come to the party tonight because she is busy.",
+     "a": [
+      "might not"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Phong is thinking about what he will do on Sunday. He ___ go to a judo club, or he might stay at home and study English.",
+     "a": [
+      "might"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "He might go to a judo club, or he ___ stay at home and study English.",
+     "a": [
+      "might"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 2",
+   "skill": "writing",
+   "title": "Think about what the appliances will do in the future. Fill the table.",
+   "titleVi": "Nghĩ xem các thiết bị sẽ làm gì trong tương lai.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "robots / washing machines / wireless TVs / super cars / smart clocks / dishwashers",
+     "model": [
+      {
+       "en": "Robots will look after the house.",
+       "vi": "Robot sẽ trông nhà."
+      },
+      {
+       "en": "Washing machines will wash, dry and iron clothes.",
+       "vi": "Máy giặt sẽ giặt, sấy và là quần áo."
+      },
+      {
+       "en": "Wireless TVs will help us to send and receive emails.",
+       "vi": "TV không dây sẽ giúp ta gửi và nhận thư."
+      },
+      {
+       "en": "Super cars will fly.",
+       "vi": "Siêu xe sẽ biết bay."
+      },
+      {
+       "en": "Smart clocks will wake us up and tell us the weather.",
+       "vi": "Đồng hồ thông minh sẽ đánh thức ta và báo thời tiết."
+      },
+      {
+       "en": "Dishwashers will wash dishes without water.",
+       "vi": "Máy rửa bát sẽ rửa bát mà không cần nước."
+      }
+     ],
+     "tipVi": "Dùng: [thiết bị] + will + động từ + ..."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Skills 2 – Bài 5",
+   "skill": "writing",
+   "title": "Use the information in 4 to write a paragraph of about 50 words about your dream house.",
+   "titleVi": "Viết đoạn văn khoảng 50 từ về ngôi nhà mơ ước.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "My dream house is a big palace. It is in the mountains. ...",
+     "model": [
+      {
+       "en": "My dream house is a big palace. It is in the mountains. It has fifteen rooms. There is a big garden around it. There will be a super smart TV and two robots. The robots will help me to do the housework.",
+       "vi": "Ngôi nhà mơ ước của mình là một cung điện lớn trên núi. Nó có mười lăm phòng và một khu vườn lớn xung quanh. Sẽ có một TV siêu thông minh và hai robot giúp mình làm việc nhà."
+      }
+     ],
+     "tipVi": "Trả lời đủ 4 ý: kiểu nhà, vị trí, số phòng, thiết bị trong nhà."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT A – Bài 1",
+   "skill": "pron",
+   "title": "Mark the stress on the words. Then say the words aloud.",
+   "titleVi": "Đánh dấu trọng âm của từ, rồi đọc to.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "housework",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'housework"
+    },
+    {
+     "q": "farmer",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'farmer"
+    },
+    {
+     "q": "standard",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'standard"
+    },
+    {
+     "q": "object",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'object (danh từ)"
+    },
+    {
+     "q": "busy",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'busy"
+    },
+    {
+     "q": "homework",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'homework"
+    },
+    {
+     "q": "father",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'father"
+    },
+    {
+     "q": "mountains",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'mountains"
+    },
+    {
+     "q": "project",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'project (danh từ)"
+    },
+    {
+     "q": "pretty",
+     "opts": [
+      "1st syllable (âm tiết 1)",
+      "2nd syllable (âm tiết 2)"
+     ],
+     "a": 0,
+     "exp": "'pretty"
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT A – Bài 2",
+   "skill": "pron",
+   "title": "Read the sentences and underline the two-syllable words with the stress on the first syllable. Then mark (') the stress on the words.",
+   "titleVi": "Gạch chân các từ hai âm tiết có trọng âm ở âm tiết 1 và đánh dấu trọng âm, rồi đọc to.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "Read the sentences aloud. Stress the marked syllables.",
+     "model": [
+      {
+       "en": "The 'children will have a 'wireless TV in their 'future house.",
+       "vi": "Bọn trẻ sẽ có TV không dây trong ngôi nhà tương lai."
+      },
+      {
+       "en": "The 'robots will help her 'mother 'water the 'flowers.",
+       "vi": "Robot sẽ giúp mẹ cô ấy tưới hoa."
+      },
+      {
+       "en": "Her dream house will be a 'pretty 'palace in the 'mountains.",
+       "vi": "Ngôi nhà mơ ước của cô ấy sẽ là một cung điện xinh đẹp trên núi."
+      },
+      {
+       "en": "There is a 'garden in front of the 'villa and a 'garage at the back of it.",
+       "vi": "Có một khu vườn phía trước biệt thự và một nhà để xe phía sau."
+      },
+      {
+       "en": "There will be two 'bedrooms and one 'kitchen in the flat.",
+       "vi": "Căn hộ sẽ có hai phòng ngủ và một bếp."
+      },
+      {
+       "en": "He's 'painting a 'picture of the 'island.",
+       "vi": "Cậu ấy đang vẽ tranh hòn đảo."
+      },
+      {
+       "en": "The girl lives in a 'pretty 'cottage in the 'village.",
+       "vi": "Cô bé sống trong một ngôi nhà nhỏ xinh ở làng."
+      }
+     ],
+     "tipVi": "Dấu ' đặt trước âm tiết được nhấn – đọc âm đó to và dài hơn."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 1",
+   "skill": "vocab",
+   "title": "Circle one odd word A, B, C, or D.",
+   "titleVi": "Chọn từ khác loại.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Odd word (1):",
+     "opts": [
+      "apartment",
+      "house",
+      "cottage",
+      "factory"
+     ],
+     "a": 3,
+     "exp": "factory (nhà máy) không phải nơi để ở."
+    },
+    {
+     "q": "Odd word (2):",
+     "opts": [
+      "and",
+      "in",
+      "on",
+      "at"
+     ],
+     "a": 0,
+     "exp": "and là liên từ; còn lại là giới từ."
+    },
+    {
+     "q": "Odd word (3):",
+     "opts": [
+      "kitchen",
+      "window",
+      "bedroom",
+      "living room"
+     ],
+     "a": 1,
+     "exp": "window (cửa sổ) không phải là phòng."
+    },
+    {
+     "q": "Odd word (4):",
+     "opts": [
+      "computer",
+      "dishwasher",
+      "housework",
+      "washing machine"
+     ],
+     "a": 2,
+     "exp": "housework là việc nhà, không phải thiết bị."
+    },
+    {
+     "q": "Odd word (5):",
+     "opts": [
+      "city",
+      "building",
+      "village",
+      "countryside"
+     ],
+     "a": 1,
+     "exp": "building là tòa nhà; còn lại là nơi chốn rộng."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 2",
+   "skill": "vocab",
+   "title": "Complete the sentences using the words in 1. The first letter of the word is provided for you.",
+   "titleVi": "Hoàn thành câu với từ ở bài 1, chữ cái đầu đã cho.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "We live in an a___ in the centre of Ha Noi.",
+     "a": [
+      "apartment"
+     ],
+     "exp": "",
+     "hint": "a..."
+    },
+    {
+     "q": "There is a beautiful picture o___ the wall of my room.",
+     "a": [
+      "on"
+     ],
+     "exp": "",
+     "hint": "o..."
+    },
+    {
+     "q": "They cook and eat meals in their small k___.",
+     "a": [
+      "kitchen"
+     ],
+     "exp": "",
+     "hint": "k..."
+    },
+    {
+     "q": "I have a c___ to surf the internet.",
+     "a": [
+      "computer"
+     ],
+     "exp": "",
+     "hint": "c..."
+    },
+    {
+     "q": "My uncle lives in a cottage in the v___.",
+     "a": [
+      "village"
+     ],
+     "exp": "",
+     "hint": "v..."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 3",
+   "skill": "vocab",
+   "title": "Complete the crossword puzzle.",
+   "titleVi": "Giải ô chữ: điền từ chỉ thiết bị.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "Across 1: In the future, they will have a ___ to learn English.",
+     "a": [
+      "phone"
+     ],
+     "exp": "",
+     "hint": "p... (5 chữ cái)"
+    },
+    {
+     "q": "Across 2: They will have a ___ to surf the internet.",
+     "a": [
+      "watch"
+     ],
+     "exp": "",
+     "hint": "w... (5 chữ cái)"
+    },
+    {
+     "q": "Across 3: She will have a ___ that cleans dishes without water.",
+     "a": [
+      "dishwasher"
+     ],
+     "exp": "",
+     "hint": "d... (10 chữ cái)"
+    },
+    {
+     "q": "Across 4: They will have a ___ to look after the children.",
+     "a": [
+      "robot"
+     ],
+     "exp": "",
+     "hint": "r... (5 chữ cái)"
+    },
+    {
+     "q": "Down 5: Next century, we will have a ___ to buy food from the supermarket.",
+     "a": [
+      "computer"
+     ],
+     "exp": "",
+     "hint": "c... (8 chữ cái)"
+    },
+    {
+     "q": "Down 6: They will have a ___ to watch programmes from other planets.",
+     "a": [
+      "television"
+     ],
+     "exp": "",
+     "hint": "t... (10 chữ cái)"
+    },
+    {
+     "q": "Down 7: They will have a ___ to wash and iron our clothes.",
+     "a": [
+      "washing machine"
+     ],
+     "exp": "",
+     "hint": "w... (2 từ: 7 + 7 chữ cái)"
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 4",
+   "skill": "grammar",
+   "title": "Match the questions with the answers.",
+   "titleVi": "Nối câu hỏi với câu trả lời.",
+   "type": "match",
+   "pairs": [
+    [
+     "Will they live longer in the future?",
+     "Yes, they will."
+    ],
+    [
+     "When will they have computers in their school?",
+     "Next decade."
+    ],
+    [
+     "How will they travel to the Moon?",
+     "By spaceship."
+    ],
+    [
+     "What will help them to do the housework?",
+     "The robots will."
+    ],
+    [
+     "Where will they live?",
+     "Under the ocean."
+    ]
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 5",
+   "skill": "grammar",
+   "title": "Complete the dialogues with will or won't.",
+   "titleVi": "Hoàn thành hội thoại với will hoặc won't.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "A: What would you like to drink? B: I ___ have a lemonade, please.",
+     "a": [
+      "will",
+      "'ll"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "A: I'm afraid Linda can't see you until 4 o'clock. B: Oh, in that case I ___ wait.",
+     "a": [
+      "will",
+      "'ll",
+      "won't"
+     ],
+     "exp": "Đáp án SBT: will / won't (cả hai đều được tùy ý người nói)."
+    },
+    {
+     "q": "A: I'm very worried about my examination next week. B: Don't worry. You ___ pass.",
+     "a": [
+      "will",
+      "'ll"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "A: Look at that dog. It's dangerous. B: Don't worry. It ___ hurt you.",
+     "a": [
+      "won't",
+      "will not"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "A: It's cold in this room. B: Is it? I ___ turn on the heater.",
+     "a": [
+      "will",
+      "'ll"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 6",
+   "skill": "grammar",
+   "title": "Complete the dialogues using will ('ll) and the suggested cues in brackets.",
+   "titleVi": "Hoàn thành hội thoại với will ('ll) và gợi ý trong ngoặc.",
+   "type": "rewrite",
+   "items": [
+    {
+     "q": "A: I've got a terrible headache. (get some medicines)",
+     "cue": "B: I'll ...",
+     "a": [
+      "I'll get you some medicines.",
+      "I will get you some medicines.",
+      "I'll get some medicines for you."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "A: Wait! Don't go! (stay)",
+     "cue": "B: I'll ...",
+     "a": [
+      "I'll stay.",
+      "I will stay.",
+      "OK, I'll stay."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "A: I need a new camera. (buy)",
+     "cue": "B: I'll ...",
+     "a": [
+      "I'll buy you one.",
+      "I will buy you one.",
+      "I'll buy one for you."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "A: I don't know how to use this computer. (show)",
+     "cue": "B: I'll ...",
+     "a": [
+      "I'll show you.",
+      "I will show you."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "A: Please remember to turn off the lights before you leave. (not forget)",
+     "cue": "B: I won't ...",
+     "a": [
+      "I won't forget.",
+      "I will not forget."
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 7",
+   "skill": "grammar",
+   "title": "Choose the correct option in brackets to complete each sentence.",
+   "titleVi": "Chọn từ đúng trong ngoặc.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Linh ___ be there on time, I guess.",
+     "opts": [
+      "might",
+      "must"
+     ],
+     "a": 0,
+     "exp": "I guess (mình đoán) → might."
+    },
+    {
+     "q": "I ___ attend our English contest next Saturday, but I'll try my best.",
+     "opts": [
+      "might not",
+      "cannot"
+     ],
+     "a": 0,
+     "exp": "Không chắc tham gia được → might not."
+    },
+    {
+     "q": "He practises running every morning. I think he ___ become a professional runner one day.",
+     "opts": [
+      "has to",
+      "might"
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "Her family ___ move to the city, but I'm still not sure.",
+     "opts": [
+      "should",
+      "might"
+     ],
+     "a": 1,
+     "exp": "still not sure → might."
+    },
+    {
+     "q": "We ___ find aliens on Earth one day, but I'm sure they will not speak our language.",
+     "opts": [
+      "might",
+      "must"
+     ],
+     "a": 0,
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT C – Bài 1",
+   "skill": "speaking",
+   "title": "Choose A – D to complete the conversation.",
+   "titleVi": "Chọn A – D để hoàn thành hội thoại.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Phong: What type of house will you live in in the future? – Tom: ___",
+     "opts": [
+      "I'll have a robot to cook my meals.",
+      "I'll live in a floating house.",
+      "There will be gardens that float on the water.",
+      "It'll be on the ocean."
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "Phong: Where will the house be? – Tom: ___",
+     "opts": [
+      "I'll have a robot to cook my meals.",
+      "I'll live in a floating house.",
+      "There will be gardens that float on the water.",
+      "It'll be on the ocean."
+     ],
+     "a": 3,
+     "exp": ""
+    },
+    {
+     "q": "Phong: What will there be around the house? – Tom: ___",
+     "opts": [
+      "I'll have a robot to cook my meals.",
+      "I'll live in a floating house.",
+      "There will be gardens that float on the water.",
+      "It'll be on the ocean."
+     ],
+     "a": 2,
+     "exp": ""
+    },
+    {
+     "q": "Phong: What will you have in your house? – Tom: ___",
+     "opts": [
+      "I'll have a robot to cook my meals.",
+      "I'll live in a floating house.",
+      "There will be gardens that float on the water.",
+      "It'll be on the ocean."
+     ],
+     "a": 0,
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT D – Bài 1",
+   "skill": "reading",
+   "title": "Complete the paragraph with the appropriate words in the box.",
+   "titleVi": "Hoàn thành đoạn văn với từ trong khung.",
+   "type": "fill",
+   "bank": [
+    "have",
+    "contact",
+    "enjoy",
+    "won't",
+    "four"
+   ],
+   "passage": {
+    "title": "My dream flat",
+    "en": "I have a dream of having my own flat. It'll be in the centre of the city. There will be (1) ___ rooms in it – a living room, a bedroom, a bathroom and a kitchen. I'll (2) ___ a big TV and a DVD player in my bedroom. They'll help me to relax and (3) ___ life. I'll have a laptop to (4) ___ with my friends. My flat will be on the top floor and there (5) ___ be any neighbours, so it'll be OK to play loud music.",
+    "vi": "Mình mơ ước có một căn hộ của riêng mình. Nó sẽ ở trung tâm thành phố. Sẽ có bốn phòng – phòng khách, phòng ngủ, phòng tắm và bếp. Mình sẽ có một chiếc TV lớn và đầu DVD trong phòng ngủ. Chúng sẽ giúp mình thư giãn và tận hưởng cuộc sống. Mình sẽ có một máy tính xách tay để liên lạc với bạn bè. Căn hộ ở tầng trên cùng và sẽ không có hàng xóm, nên mở nhạc to cũng không sao."
+   },
+   "items": [
+    {
+     "q": "There will be (1) ___ rooms in it.",
+     "a": [
+      "four"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "I'll (2) ___ a big TV and a DVD player in my bedroom.",
+     "a": [
+      "have"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "They'll help me to relax and (3) ___ life.",
+     "a": [
+      "enjoy"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "I'll have a laptop to (4) ___ with my friends.",
+     "a": [
+      "contact"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "... and there (5) ___ be any neighbours.",
+     "a": [
+      "won't"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT D – Bài 2",
+   "skill": "reading",
+   "title": "Read the paragraph again and write the answers to the questions.",
+   "titleVi": "Đọc lại đoạn văn và trả lời câu hỏi.",
+   "type": "rewrite",
+   "items": [
+    {
+     "q": "What type of house will it be?",
+     "cue": "It'll be ...",
+     "a": [
+      "It'll be a flat.",
+      "It will be a flat."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Where will it be?",
+     "cue": "It'll be ...",
+     "a": [
+      "It'll be in the centre of the city.",
+      "It will be in the centre of the city."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "How many rooms will the flat have?",
+     "cue": "It'll have ...",
+     "a": [
+      "It'll have four rooms.",
+      "It will have four rooms."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "What will there be in the bedroom?",
+     "cue": "There will be ...",
+     "a": [
+      "There will be a big TV and a DVD player."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Why will it be OK to play loud music?",
+     "cue": "Because ...",
+     "a": [
+      "Because there won't be any neighbours.",
+      "Because there will not be any neighbours."
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT D – Bài 3",
+   "skill": "reading",
+   "title": "Read the passage and choose the option (A, B, C, or D) that is NOT TRUE.",
+   "titleVi": "Đọc đoạn văn và chọn đáp án KHÔNG ĐÚNG.",
+   "type": "mcq",
+   "passage": {
+    "title": "Houses in the future",
+    "en": "In the future, we will live in amazing new houses. Our houses will use the sun or the wind to make electricity. We won't use cookers, dishwashers or washing machines because robots will help us. We will have robots to cook our dinner and wash our clothes. We will have robots to look after our children. We won't use computers. We will have special remote control units. We can surf the internet, send and receive emails and order food from the markets without getting out of bed.\nWe won't have TVs or CD players because we will have watches that play music, take pictures and tell the time. Our cars won't use gas. They will use energy from air, water and plants. In the future the air won't be polluted. Our world will be a great place to live in.",
+    "vi": "Trong tương lai, chúng ta sẽ sống trong những ngôi nhà mới tuyệt vời dùng năng lượng mặt trời hoặc gió. Chúng ta sẽ không dùng bếp, máy rửa bát hay máy giặt vì robot sẽ giúp ta nấu ăn, giặt đồ, trông trẻ. Chúng ta sẽ không dùng máy tính mà dùng bộ điều khiển từ xa đặc biệt để lướt mạng, gửi nhận thư và đặt đồ ăn mà không cần ra khỏi giường. Sẽ không có TV hay đầu CD vì đồng hồ đeo tay sẽ phát nhạc, chụp ảnh và báo giờ. Ô tô sẽ dùng năng lượng từ không khí, nước và cây cối. Không khí sẽ không bị ô nhiễm."
+   },
+   "items": [
+    {
+     "q": "We won't have ___. (Which is NOT TRUE?)",
+     "opts": [
+      "cookers",
+      "robots",
+      "TVs",
+      "computers"
+     ],
+     "a": 1,
+     "exp": "Chúng ta SẼ có robot."
+    },
+    {
+     "q": "Robots will help us to ___. (Which is NOT TRUE?)",
+     "opts": [
+      "cook our dinner",
+      "surf the internet",
+      "wash our clothes",
+      "look after our children"
+     ],
+     "a": 1,
+     "exp": "Lướt mạng là nhờ remote control units."
+    },
+    {
+     "q": "We will have special remote control units to ___. (Which is NOT TRUE?)",
+     "opts": [
+      "surf the internet",
+      "send and receive emails",
+      "order food from the markets",
+      "look after our children"
+     ],
+     "a": 3,
+     "exp": "Trông trẻ là việc của robot."
+    },
+    {
+     "q": "Our watches will ___. (Which is NOT TRUE?)",
+     "opts": [
+      "make electricity",
+      "play music",
+      "take pictures",
+      "tell the time"
+     ],
+     "a": 0,
+     "exp": "Đồng hồ không tạo ra điện."
+    },
+    {
+     "q": "Cars will use energy from ___. (Which is NOT TRUE?)",
+     "opts": [
+      "water",
+      "air",
+      "wind",
+      "plants"
+     ],
+     "a": 2,
+     "exp": "Bài nói: air, water and plants – không có wind."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT E – Bài 1",
+   "skill": "writing",
+   "title": "Complete the table, using the appropriate words / phrases in the box.",
+   "titleVi": "Xếp các từ/cụm từ vào đúng cột trong bảng.",
+   "type": "sort",
+   "groups": [
+    "Types of house",
+    "Locations",
+    "Surroundings",
+    "Appliances in the house"
+   ],
+   "items": [
+    [
+     "brick house",
+     "Types of house"
+    ],
+    [
+     "apartment",
+     "Types of house"
+    ],
+    [
+     "cottage",
+     "Types of house"
+    ],
+    [
+     "in the city",
+     "Locations"
+    ],
+    [
+     "in the countryside",
+     "Locations"
+    ],
+    [
+     "in the mountains",
+     "Locations"
+    ],
+    [
+     "view of the city",
+     "Surroundings"
+    ],
+    [
+     "view of the trees",
+     "Surroundings"
+    ],
+    [
+     "view of the sea",
+     "Surroundings"
+    ],
+    [
+     "wireless TV",
+     "Appliances in the house"
+    ],
+    [
+     "smartphone",
+     "Appliances in the house"
+    ],
+    [
+     "modern DVD player",
+     "Appliances in the house"
+    ]
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT E – Bài 3",
+   "skill": "writing",
+   "title": "Write a paragraph of about 50 words about your dream house.",
+   "titleVi": "Viết đoạn văn khoảng 50 từ về ngôi nhà mơ ước.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "Let me tell you about my dream house. ...",
+     "model": [
+      {
+       "en": "Let me tell you about my dream house. It is a comfortable cottage in the mountains. It will be surrounded by trees and mountains. There will be ten rooms in it – a living room, a kitchen, four bedrooms and four bathrooms. There will be robots in the cottage. They'll help me to do all my housework. There will be modern DVD players. They'll help me to relax and enjoy life.",
+       "vi": "Để mình kể cho bạn về ngôi nhà mơ ước. Đó là một ngôi nhà nhỏ tiện nghi trên núi, được bao quanh bởi cây và núi. Nhà có mười phòng – phòng khách, bếp, bốn phòng ngủ và bốn phòng tắm. Sẽ có robot giúp mình làm hết việc nhà và đầu DVD hiện đại giúp mình thư giãn, tận hưởng cuộc sống."
+      }
+     ],
+     "tipVi": "Bài mẫu lấy từ phần Keys của SBT."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Nghĩa của từ",
+   "skill": "vocab",
+   "title": "Choose the correct meaning.",
+   "titleVi": "Chọn nghĩa tiếng Việt đúng của từ.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "appliance",
+     "opts": [
+      "thiết bị",
+      "căn hộ",
+      "vị trí"
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "dishwasher",
+     "opts": [
+      "máy giặt",
+      "máy rửa bát",
+      "tủ lạnh"
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "cottage",
+     "opts": [
+      "cung điện",
+      "biệt thự",
+      "nhà tranh, nhà nhỏ ở quê"
+     ],
+     "a": 2,
+     "exp": ""
+    },
+    {
+     "q": "housework",
+     "opts": [
+      "bài tập về nhà",
+      "việc nhà",
+      "ngôi nhà"
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "look after",
+     "opts": [
+      "trông nom, chăm sóc",
+      "nhìn theo",
+      "tìm kiếm"
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "wireless",
+     "opts": [
+      "có dây",
+      "không dây",
+      "thông minh"
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "helicopter",
+     "opts": [
+      "trực thăng",
+      "tàu vũ trụ",
+      "xe buýt"
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "solar energy",
+     "opts": [
+      "năng lượng gió",
+      "năng lượng mặt trời",
+      "điện nước"
+     ],
+     "a": 1,
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Chính tả",
+   "skill": "vocab",
+   "title": "Complete the words. The first letter is given.",
+   "titleVi": "Điền từ còn thiếu, chữ cái đầu đã cho sẵn.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "Put the milk in the f___ to keep it fresh.",
+     "a": [
+      "fridge"
+     ],
+     "exp": "",
+     "hint": "f..."
+    },
+    {
+     "q": "My mum uses the w___ machine to wash our clothes.",
+     "a": [
+      "washing"
+     ],
+     "exp": "",
+     "hint": "w..."
+    },
+    {
+     "q": "A r___ will help me to do the housework.",
+     "a": [
+      "robot"
+     ],
+     "exp": "",
+     "hint": "r..."
+    },
+    {
+     "q": "My future house will be on an i___ in the sea.",
+     "a": [
+      "island"
+     ],
+     "exp": "",
+     "hint": "i... (chữ s câm)"
+    },
+    {
+     "q": "Phong's house looks like a U___.",
+     "a": [
+      "UFO"
+     ],
+     "exp": "",
+     "hint": "U..."
+    },
+    {
+     "q": "My grandparents live in a small cottage in the c___.",
+     "a": [
+      "countryside"
+     ],
+     "exp": "",
+     "hint": "c..."
+    },
+    {
+     "q": "I use my c___ to send and receive emails.",
+     "a": [
+      "computer"
+     ],
+     "exp": "",
+     "hint": "c..."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Từ khác loại",
+   "skill": "vocab",
+   "title": "Choose the odd one out.",
+   "titleVi": "Chọn từ khác loại với các từ còn lại.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Which word is different? (appliances)",
+     "opts": [
+      "fridge",
+      "dishwasher",
+      "cottage",
+      "electric cooker"
+     ],
+     "a": 2,
+     "exp": "cottage là kiểu nhà; còn lại là thiết bị."
+    },
+    {
+     "q": "Which word is different? (types of house)",
+     "opts": [
+      "palace",
+      "villa",
+      "apartment",
+      "kitchen"
+     ],
+     "a": 3,
+     "exp": "kitchen là một phòng; còn lại là kiểu nhà."
+    },
+    {
+     "q": "Which word is different? (places)",
+     "opts": [
+      "mountains",
+      "ocean",
+      "island",
+      "robot"
+     ],
+     "a": 3,
+     "exp": "robot không phải nơi chốn."
+    },
+    {
+     "q": "Which word is different? (verbs)",
+     "opts": [
+      "water",
+      "feed",
+      "wireless",
+      "dry"
+     ],
+     "a": 2,
+     "exp": "wireless là tính từ; còn lại là động từ."
+    },
+    {
+     "q": "Which word is different? (grammar)",
+     "opts": [
+      "will",
+      "might",
+      "won't",
+      "mine"
+     ],
+     "a": 3,
+     "exp": "mine là đại từ sở hữu; còn lại là trợ động từ."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Nối thiết bị với công dụng",
+   "skill": "vocab",
+   "title": "Match the appliances with what they do.",
+   "titleVi": "Nối thiết bị với việc nó làm.",
+   "type": "match",
+   "pairs": [
+    [
+     "electric fan",
+     "keeps us cool"
+    ],
+    [
+     "smart clock",
+     "wakes us up"
+    ],
+    [
+     "helicopter",
+     "flies us to school"
+    ],
+    [
+     "wireless TV",
+     "shows films and cartoons"
+    ],
+    [
+     "robot",
+     "does the housework"
+    ],
+    [
+     "dishwasher",
+     "washes the dishes"
+    ]
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Trọng âm",
+   "skill": "pron",
+   "title": "Choose the word with a different stress pattern.",
+   "titleVi": "Chọn từ có trọng âm khác với các từ còn lại.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Which one is different?",
+     "opts": [
+      "kitchen",
+      "robot",
+      "receive",
+      "village"
+     ],
+     "a": 2,
+     "exp": "receive /rɪˈsiːv/ nhấn âm 2; còn lại nhấn âm 1."
+    },
+    {
+     "q": "Which one is different?",
+     "opts": [
+      "machine",
+      "palace",
+      "garden",
+      "picture"
+     ],
+     "a": 0,
+     "exp": "machine /məˈʃiːn/ nhấn âm 2."
+    },
+    {
+     "q": "Which one is different?",
+     "opts": [
+      "cottage",
+      "island",
+      "outside",
+      "housework"
+     ],
+     "a": 2,
+     "exp": "outside /ˌaʊtˈsaɪd/ nhấn âm 2."
+    },
+    {
+     "q": "Which one is different?",
+     "opts": [
+      "hotel",
+      "mountains",
+      "bedroom",
+      "pretty"
+     ],
+     "a": 0,
+     "exp": "hotel /həʊˈtel/ nhấn âm 2."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Sắp xếp câu",
+   "skill": "writing",
+   "title": "Put the words in the correct order.",
+   "titleVi": "Sắp xếp các từ thành câu đúng.",
+   "type": "order",
+   "items": [
+    {
+     "a": "My future house will be on an island.",
+     "vi": "Ngôi nhà tương lai của mình sẽ ở trên một hòn đảo."
+    },
+    {
+     "a": "Robots will help us to do the housework.",
+     "vi": "Robot sẽ giúp chúng ta làm việc nhà."
+    },
+    {
+     "a": "We might live on the Moon one day.",
+     "vi": "Một ngày nào đó chúng ta có thể sống trên Mặt Trăng."
+    },
+    {
+     "a": "There will be a swimming pool in front of the house.",
+     "vi": "Sẽ có một bể bơi phía trước ngôi nhà."
+    },
+    {
+     "a": "Will your house have solar energy?",
+     "vi": "Nhà bạn sẽ dùng năng lượng mặt trời chứ?"
+    },
+    {
+     "a": "It might not rain this afternoon.",
+     "vi": "Chiều nay có thể trời sẽ không mưa."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Tìm lỗi sai",
+   "skill": "grammar",
+   "title": "Which part is wrong?",
+   "titleVi": "Phần nào trong câu bị sai?",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "My house (A) will (B) has (C) twenty rooms.",
+     "opts": [
+      "will",
+      "has",
+      "twenty rooms"
+     ],
+     "a": 1,
+     "exp": "will + V nguyên mẫu → have."
+    },
+    {
+     "q": "Robots (A) will (B) to clean (C) our houses.",
+     "opts": [
+      "will",
+      "to clean",
+      "our houses"
+     ],
+     "a": 1,
+     "exp": "Không có to sau will → clean."
+    },
+    {
+     "q": "It (A) might (B) rains (C) this afternoon.",
+     "opts": [
+      "might",
+      "rains",
+      "this afternoon"
+     ],
+     "a": 1,
+     "exp": "might + V nguyên mẫu → rain."
+    },
+    {
+     "q": "(A) Will you live in a UFO? – Yes, (B) I'll. (C)",
+     "opts": [
+      "Will",
+      "I'll",
+      "live"
+     ],
+     "a": 1,
+     "exp": "Trả lời ngắn: Yes, I will."
+    },
+    {
+     "q": "I'm not sure. (A) I (B) will (C) go to Da Lat.",
+     "opts": [
+      "I'm not sure",
+      "will",
+      "go"
+     ],
+     "a": 1,
+     "exp": "Không chắc chắn → might."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Viết lại câu",
+   "skill": "grammar",
+   "title": "Rewrite the sentences as instructed.",
+   "titleVi": "Viết lại câu theo yêu cầu.",
+   "type": "rewrite",
+   "items": [
+    {
+     "q": "We will live in a big house. (negative)",
+     "cue": "We ...",
+     "a": [
+      "We won't live in a big house.",
+      "We will not live in a big house."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Robots will cook our meals. (question)",
+     "cue": "Will ...?",
+     "a": [
+      "Will robots cook our meals?"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Maybe we will travel to Mars. (use might)",
+     "cue": "We ...",
+     "a": [
+      "We might travel to Mars."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Perhaps they won't use cars. (use might not)",
+     "cue": "They ...",
+     "a": [
+      "They might not use cars."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "My house will be in the mountains. (question with Where)",
+     "cue": "Where ...?",
+     "a": [
+      "Where will your house be?"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "There will be a pool in front of the house. (negative)",
+     "cue": "There ...",
+     "a": [
+      "There won't be a pool in front of the house.",
+      "There will not be a pool in front of the house."
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Hoàn thành hội thoại",
+   "skill": "speaking",
+   "title": "Complete the dialogue. Choose the best answer.",
+   "titleVi": "Chọn câu đáp phù hợp.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "A: Wow! Is that your new smartphone? – B: ___",
+     "opts": [
+      "Yes, my dad gave it to me.",
+      "No, I don't.",
+      "It's in the kitchen."
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "A: Where will your future house be? – B: ___",
+     "opts": [
+      "It'll be by the sea.",
+      "It's a robot.",
+      "Yes, it will."
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "A: Will you have a robot? – B: ___",
+     "opts": [
+      "Yes, I do.",
+      "Yes, I will.",
+      "Yes, I'll."
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "A: What will a robot help you to do? – B: ___",
+     "opts": [
+      "It'll help me to water the flowers.",
+      "It's very big.",
+      "It might be on the Moon."
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "A: Will your house be in space? – B: I'm not sure. ___",
+     "opts": [
+      "It might be.",
+      "It is.",
+      "It wills."
+     ],
+     "a": 0,
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Đọc hiểu",
+   "skill": "reading",
+   "title": "Read the text and decide if the sentences are true (T) or false (F).",
+   "titleVi": "Đọc bài và chọn Đúng (T) hay Sai (F).",
+   "type": "tf",
+   "passage": {
+    "title": "Minh's dream house",
+    "en": "My name is Minh. In the future, I will live in a hi-tech house in the countryside. It will be surrounded by green fields and a small river. The house will have eight rooms and a big garden. It will use solar energy, so it won't need much electricity. There will be two robots. They will cook meals and look after my little sister. There might be a smart fridge too. It might tell me when the milk is old! I won't have a car. I might have a small helicopter to fly to the city.",
+    "vi": "Mình tên là Minh. Trong tương lai, mình sẽ sống trong một ngôi nhà công nghệ cao ở nông thôn. Nó sẽ được bao quanh bởi cánh đồng xanh và một con sông nhỏ. Ngôi nhà có tám phòng và một khu vườn lớn. Nó sẽ dùng năng lượng mặt trời nên không tốn nhiều điện. Sẽ có hai con robot. Chúng sẽ nấu ăn và trông em gái mình. Có thể cũng sẽ có một chiếc tủ lạnh thông minh. Nó có thể báo cho mình khi sữa bị cũ! Mình sẽ không có ô tô. Mình có thể có một chiếc trực thăng nhỏ để bay lên thành phố."
+   },
+   "items": [
+    {
+     "q": "Minh's future house will be in the city.",
+     "a": false,
+     "exp": "Nó ở nông thôn (in the countryside)."
+    },
+    {
+     "q": "The house will have eight rooms.",
+     "a": true,
+     "exp": ""
+    },
+    {
+     "q": "The robots will look after Minh's little sister.",
+     "a": true,
+     "exp": ""
+    },
+    {
+     "q": "Minh is sure he will have a smart fridge.",
+     "a": false,
+     "exp": "There might be – chưa chắc chắn."
+    },
+    {
+     "q": "Minh will have a car.",
+     "a": false,
+     "exp": "I won't have a car."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Điền vào đoạn văn",
+   "skill": "grammar",
+   "title": "Fill in the blanks with the words in the box.",
+   "titleVi": "Điền từ trong khung vào đoạn văn.",
+   "type": "fill",
+   "bank": [
+    "will",
+    "won't",
+    "might",
+    "robots",
+    "appliances",
+    "surrounded"
+   ],
+   "passage": {
+    "title": "Our future school",
+    "en": "In the future, our school (1) ___ be very modern. It will be (2) ___ by trees and flowers. There will be a lot of smart (3) ___ in every classroom. Students (4) ___ carry heavy schoolbags because they will use tablets. (5) ___ will clean the classrooms. We are not sure, but our teachers (6) ___ teach us from home on a big screen!",
+    "vi": "Trong tương lai, trường chúng mình sẽ rất hiện đại. Trường sẽ được bao quanh bởi cây và hoa. Sẽ có nhiều thiết bị thông minh trong mỗi lớp học. Học sinh sẽ không phải mang cặp nặng vì sẽ dùng máy tính bảng. Robot sẽ lau dọn lớp học. Chúng mình không chắc, nhưng thầy cô có thể dạy chúng mình từ nhà qua một màn hình lớn!"
+   },
+   "items": [
+    {
+     "q": "In the future, our school (1) ___ be very modern.",
+     "a": [
+      "will"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "It will be (2) ___ by trees and flowers.",
+     "a": [
+      "surrounded"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "There will be a lot of smart (3) ___ in every classroom.",
+     "a": [
+      "appliances"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Students (4) ___ carry heavy schoolbags.",
+     "a": [
+      "won't"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "(5) ___ will clean the classrooms.",
+     "a": [
+      "Robots"
+     ],
+     "exp": "Viết hoa đầu câu."
+    },
+    {
+     "q": "We are not sure, but our teachers (6) ___ teach us from home.",
+     "a": [
+      "might"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Phân loại",
+   "skill": "vocab",
+   "title": "Sort the words: types of house or locations?",
+   "titleVi": "Phân loại: kiểu nhà hay vị trí?",
+   "type": "sort",
+   "groups": [
+    "Types of house",
+    "Locations"
+   ],
+   "items": [
+    [
+     "palace",
+     "Types of house"
+    ],
+    [
+     "villa",
+     "Types of house"
+    ],
+    [
+     "apartment",
+     "Types of house"
+    ],
+    [
+     "UFO",
+     "Types of house"
+    ],
+    [
+     "on the Moon",
+     "Locations"
+    ],
+    [
+     "in the mountains",
+     "Locations"
+    ],
+    [
+     "by the sea",
+     "Locations"
+    ],
+    [
+     "in the countryside",
+     "Locations"
+    ]
+   ]
+  }
+ ]
+}

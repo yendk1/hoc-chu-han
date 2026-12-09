@@ -1,0 +1,5112 @@
+{
+ "id": 3,
+ "vol": 1,
+ "title": "My Friends",
+ "titleVi": "Bạn bè của em",
+ "introVi": "Bạn thân của em trông như thế nào? Tính cách bạn ấy ra sao? Trong Unit 3, em sẽ học cách tả ngoại hình và tính cách của bạn bè, tên các bộ phận cơ thể, và dùng thì hiện tại tiếp diễn để kể những việc đang diễn ra ngay lúc này.",
+ "goalsVi": [
+  "Từ vựng: bộ phận cơ thể, ngoại hình (appearance) và tính cách (personality)",
+  "Phát âm: /b/ và /p/",
+  "Ngữ pháp: thì hiện tại tiếp diễn (present continuous); phân biệt với hiện tại đơn",
+  "Giao tiếp: hỏi về ngoại hình (What does he/she look like?) và tính cách (What's he/she like?)",
+  "Kỹ năng: đọc về bạn bè và trại hè, nghe về bạn thân, viết nhật ký về bạn thân"
+ ],
+ "mindmap": {
+  "center": "MY FRIENDS",
+  "branches": [
+   {
+    "label": "Body parts",
+    "labelVi": "Bộ phận cơ thể",
+    "emoji": "🧍",
+    "items": [
+     "eye",
+     "nose",
+     "mouth",
+     "cheek",
+     "hair",
+     "shoulder",
+     "arm",
+     "hand",
+     "leg",
+     "foot",
+     "ear"
+    ]
+   },
+   {
+    "label": "Appearance",
+    "labelVi": "Ngoại hình",
+    "emoji": "👀",
+    "items": [
+     "tall",
+     "short",
+     "slim",
+     "long / short hair",
+     "blonde",
+     "curly",
+     "glasses",
+     "round face"
+    ]
+   },
+   {
+    "label": "Personality",
+    "labelVi": "Tính cách",
+    "emoji": "😊",
+    "items": [
+     "kind",
+     "funny",
+     "clever",
+     "creative",
+     "confident",
+     "careful",
+     "caring",
+     "friendly",
+     "hard-working",
+     "active",
+     "shy",
+     "loving",
+     "sporty",
+     "patient"
+    ]
+   },
+   {
+    "label": "Friends & fun",
+    "labelVi": "Bạn bè & vui chơi",
+    "emoji": "🏕️",
+    "items": [
+     "picnic",
+     "biscuit",
+     "magazine",
+     "summer camp",
+     "take photos",
+     "diary"
+    ]
+   },
+   {
+    "label": "Grammar: Present continuous",
+    "labelVi": "Thì hiện tại tiếp diễn",
+    "emoji": "⏳",
+    "items": [
+     "I am + V-ing",
+     "He/She/It is + V-ing",
+     "You/We/They are + V-ing",
+     "now, at present, at the moment, Look!, Listen!"
+    ]
+   },
+   {
+    "label": "Everyday English",
+    "labelVi": "Hỏi về ngoại hình & tính cách",
+    "emoji": "💬",
+    "items": [
+     "What does he / she look like?",
+     "What's he / she like?"
+    ]
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "w": "eye",
+   "ipa": "/aɪ/",
+   "pos": "n",
+   "vi": "mắt",
+   "emoji": "👁️",
+   "topic": "Body parts",
+   "mem": "'eye' đọc giống chữ 'I' (tôi) – Tôi nhìn bằng mắt: I see with my eyes!",
+   "ex": [
+    {
+     "en": "Chau has big brown eyes.",
+     "vi": "Châu có đôi mắt to màu nâu."
+    },
+    {
+     "en": "Close your eyes and make a wish.",
+     "vi": "Nhắm mắt lại và ước một điều đi."
+    },
+    {
+     "en": "My eyes are tired after reading.",
+     "vi": "Mắt mình mỏi sau khi đọc sách."
+    }
+   ],
+   "col": [
+    "big eyes",
+    "blue eyes",
+    "close your eyes"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "nose",
+   "ipa": "/nəʊz/",
+   "pos": "n",
+   "vi": "mũi",
+   "emoji": "👃",
+   "topic": "Body parts",
+   "mem": "'nose' đọc là 'nâu-z' – cái mũi cao cao như chữ 'n'.",
+   "ex": [
+    {
+     "en": "He has a small nose.",
+     "vi": "Bạn ấy có cái mũi nhỏ."
+    },
+    {
+     "en": "The clown has a red nose.",
+     "vi": "Chú hề có cái mũi đỏ."
+    },
+    {
+     "en": "I smell flowers with my nose.",
+     "vi": "Mình ngửi hoa bằng mũi."
+    }
+   ],
+   "col": [
+    "a big nose",
+    "a small nose"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "mouth",
+   "ipa": "/maʊθ/",
+   "pos": "n",
+   "vi": "miệng",
+   "emoji": "👄",
+   "topic": "Body parts",
+   "mem": "'mouth' – 'mao-th', nhớ đặt lưỡi giữa hai răng ở âm cuối /θ/. Miệng mở 'mao' to khi ăn!",
+   "ex": [
+    {
+     "en": "Open your mouth, please.",
+     "vi": "Con há miệng ra nào."
+    },
+    {
+     "en": "Don't talk with your mouth full.",
+     "vi": "Đừng nói khi miệng đang đầy thức ăn."
+    },
+    {
+     "en": "The baby has a small mouth.",
+     "vi": "Em bé có cái miệng nhỏ xinh."
+    }
+   ],
+   "col": [
+    "open your mouth",
+    "a big mouth"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "cheek",
+   "ipa": "/tʃiːk/",
+   "pos": "n",
+   "vi": "má",
+   "emoji": "😊",
+   "topic": "Body parts",
+   "mem": "'cheek' đọc 'chiik' – khi cười, má 'chíp chíp' phồng lên.",
+   "ex": [
+    {
+     "en": "She has pink cheeks.",
+     "vi": "Bạn ấy có đôi má hồng."
+    },
+    {
+     "en": "My grandma kisses my cheek.",
+     "vi": "Bà hôn lên má mình."
+    },
+    {
+     "en": "His cheeks are red because he is cold.",
+     "vi": "Má cậu ấy đỏ vì lạnh."
+    }
+   ],
+   "col": [
+    "pink cheeks",
+    "round cheeks"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "hair",
+   "ipa": "/heə/",
+   "pos": "n",
+   "vi": "tóc",
+   "emoji": "💇",
+   "topic": "Body parts",
+   "mem": "'hair' đọc 'he-ơ' – gần giống 'hè'; mùa hè cắt tóc ngắn cho mát!",
+   "ex": [
+    {
+     "en": "She has glasses and long black hair.",
+     "vi": "Bạn ấy đeo kính và có mái tóc đen dài."
+    },
+    {
+     "en": "Jimmy has blonde hair and blue eyes.",
+     "vi": "Jimmy có tóc vàng hoe và mắt xanh."
+    },
+    {
+     "en": "I brush my hair every morning.",
+     "vi": "Sáng nào mình cũng chải tóc."
+    }
+   ],
+   "col": [
+    "long black hair",
+    "short hair",
+    "curly hair"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "shoulder",
+   "ipa": "/ˈʃəʊldə/",
+   "pos": "n",
+   "vi": "vai",
+   "emoji": "💪",
+   "topic": "Body parts",
+   "mem": "'shoulder' – 'sâu-đờ': vác cặp sách 'sâu' trên vai.",
+   "ex": [
+    {
+     "en": "Put your hands on your shoulders.",
+     "vi": "Đặt hai tay lên vai nào."
+    },
+    {
+     "en": "My dad carries me on his shoulders.",
+     "vi": "Bố cõng mình trên vai."
+    },
+    {
+     "en": "My bag hurts my shoulder.",
+     "vi": "Cặp sách làm mình đau vai."
+    }
+   ],
+   "col": [
+    "on your shoulders",
+    "broad shoulders"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "arm",
+   "ipa": "/ɑːm/",
+   "pos": "n",
+   "vi": "cánh tay",
+   "emoji": "💪",
+   "topic": "Body parts",
+   "mem": "'arm' đọc 'aam' – giơ cánh tay lên và hô 'A!'.",
+   "ex": [
+    {
+     "en": "Raise your arm, please.",
+     "vi": "Giơ tay lên nào."
+    },
+    {
+     "en": "Monkeys have long arms.",
+     "vi": "Khỉ có cánh tay dài."
+    },
+    {
+     "en": "She has a book under her arm.",
+     "vi": "Bạn ấy kẹp quyển sách dưới cánh tay."
+    }
+   ],
+   "col": [
+    "long arms",
+    "raise your arm"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "hand",
+   "ipa": "/hænd/",
+   "pos": "n",
+   "vi": "bàn tay",
+   "emoji": "✋",
+   "topic": "Body parts",
+   "mem": "'hand' – 'hen-đ': hẹn (hen) nhau thì bắt tay (hand)!",
+   "ex": [
+    {
+     "en": "Wash your hands before lunch.",
+     "vi": "Rửa tay trước khi ăn trưa nhé."
+    },
+    {
+     "en": "Put up your hand if you know the answer.",
+     "vi": "Giơ tay lên nếu em biết câu trả lời."
+    },
+    {
+     "en": "I write with my right hand.",
+     "vi": "Mình viết bằng tay phải."
+    }
+   ],
+   "col": [
+    "wash your hands",
+    "put up your hand",
+    "shake hands"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "leg",
+   "ipa": "/leɡ/",
+   "pos": "n",
+   "vi": "chân (cả cẳng chân)",
+   "emoji": "🦵",
+   "topic": "Body parts",
+   "mem": "'leg' – 'leg' nghe như 'lết': chân mỏi quá phải lết đi!",
+   "ex": [
+    {
+     "en": "Footballers have strong legs.",
+     "vi": "Cầu thủ bóng đá có đôi chân khỏe."
+    },
+    {
+     "en": "A spider has eight legs.",
+     "vi": "Con nhện có tám chân."
+    },
+    {
+     "en": "My legs are tired after the walk.",
+     "vi": "Chân mình mỏi sau cuộc đi bộ."
+    }
+   ],
+   "col": [
+    "long legs",
+    "strong legs"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "foot",
+   "ipa": "/fʊt/",
+   "pos": "n",
+   "vi": "bàn chân (số nhiều: feet)",
+   "emoji": "🦶",
+   "topic": "Body parts",
+   "mem": "'foot' – một bàn chân; hai bàn chân là 'feet' (không phải foots!). 'Foot'ball = bóng đá chơi bằng chân.",
+   "ex": [
+    {
+     "en": "I go to school on foot.",
+     "vi": "Mình đi bộ đến trường."
+    },
+    {
+     "en": "My left foot hurts.",
+     "vi": "Bàn chân trái của mình bị đau."
+    },
+    {
+     "en": "Wipe your feet before you come in.",
+     "vi": "Chùi chân trước khi vào nhà nhé."
+    }
+   ],
+   "col": [
+    "on foot",
+    "two feet",
+    "left foot"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "ear",
+   "ipa": "/ɪə/",
+   "pos": "n",
+   "vi": "tai",
+   "emoji": "👂",
+   "topic": "Body parts",
+   "mem": "'ear' đọc 'i-ơ' – nghe (hear) bằng tai (ear): 'h-ear' có 'ear' bên trong!",
+   "ex": [
+    {
+     "en": "Rabbits have long ears.",
+     "vi": "Thỏ có đôi tai dài."
+    },
+    {
+     "en": "We hear with our ears.",
+     "vi": "Chúng ta nghe bằng tai."
+    },
+    {
+     "en": "She has small ears.",
+     "vi": "Bạn ấy có đôi tai nhỏ."
+    }
+   ],
+   "col": [
+    "big ears",
+    "long ears"
+   ],
+   "src": "SBT"
+  },
+  {
+   "w": "appearance",
+   "ipa": "/əˈpɪərəns/",
+   "pos": "n",
+   "vi": "bề ngoài, ngoại hình",
+   "emoji": "🪞",
+   "topic": "Appearance",
+   "mem": "'appear' = xuất hiện → 'appearance' = cái người khác thấy khi em xuất hiện = ngoại hình.",
+   "ex": [
+    {
+     "en": "Asking about appearance and personality.",
+     "vi": "Hỏi về ngoại hình và tính cách."
+    },
+    {
+     "en": "Describe his appearance, please.",
+     "vi": "Hãy tả ngoại hình của cậu ấy."
+    },
+    {
+     "en": "Don't judge people by their appearance.",
+     "vi": "Đừng đánh giá người khác qua vẻ bề ngoài."
+    }
+   ],
+   "col": [
+    "appearance and personality",
+    "describe someone's appearance"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "tall",
+   "ipa": "/tɔːl/",
+   "pos": "adj",
+   "vi": "cao",
+   "emoji": "🦒",
+   "topic": "Appearance",
+   "mem": "'tall' đọc 'to-l' – người cao thì 'to' lớn! Trái nghĩa: short (thấp).",
+   "ex": [
+    {
+     "en": "Phong is the tall boy.",
+     "vi": "Phong là cậu bạn cao."
+    },
+    {
+     "en": "My father is very tall.",
+     "vi": "Bố mình rất cao."
+    },
+    {
+     "en": "Giraffes are tall animals.",
+     "vi": "Hươu cao cổ là con vật cao."
+    }
+   ],
+   "col": [
+    "tall and slim",
+    "a tall boy"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "short",
+   "ipa": "/ʃɔːt/",
+   "pos": "adj",
+   "vi": "thấp; ngắn",
+   "emoji": "📏",
+   "topic": "Appearance",
+   "mem": "'short' = thấp (người) hoặc ngắn (tóc). Quần short là quần ngắn đó!",
+   "ex": [
+    {
+     "en": "She's short with long black hair.",
+     "vi": "Bạn ấy thấp, có mái tóc đen dài."
+    },
+    {
+     "en": "Nam has short hair.",
+     "vi": "Nam để tóc ngắn."
+    },
+    {
+     "en": "My little brother is short.",
+     "vi": "Em trai mình thấp bé."
+    }
+   ],
+   "col": [
+    "short hair",
+    "short and slim"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "slim",
+   "ipa": "/slɪm/",
+   "pos": "adj",
+   "vi": "mảnh khảnh, thanh mảnh",
+   "emoji": "🧍‍♀️",
+   "topic": "Appearance",
+   "mem": "'slim' – 'xlim': dáng 'xinh' và mảnh mai.",
+   "ex": [
+    {
+     "en": "My sister is tall and slim.",
+     "vi": "Chị mình cao và mảnh khảnh."
+    },
+    {
+     "en": "He is slim because he plays sports.",
+     "vi": "Cậu ấy mảnh khảnh vì chơi thể thao."
+    },
+    {
+     "en": "The model is very slim.",
+     "vi": "Người mẫu rất thanh mảnh."
+    }
+   ],
+   "col": [
+    "tall and slim",
+    "a slim girl"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "blonde",
+   "ipa": "/blɒnd/",
+   "pos": "adj",
+   "vi": "(tóc) vàng hoe",
+   "emoji": "👱",
+   "topic": "Appearance",
+   "mem": "'blonde' – 'blon-đ': tóc vàng như búp bê Barbie.",
+   "ex": [
+    {
+     "en": "Jimmy has blonde hair and blue eyes.",
+     "vi": "Jimmy có tóc vàng hoe và mắt xanh."
+    },
+    {
+     "en": "The girl with blonde hair is Anna.",
+     "vi": "Cô bé tóc vàng là Anna."
+    },
+    {
+     "en": "John has short blonde hair.",
+     "vi": "John có mái tóc vàng ngắn."
+    }
+   ],
+   "col": [
+    "blonde hair"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "curly",
+   "ipa": "/ˈkɜːli/",
+   "pos": "adj",
+   "vi": "(tóc) xoăn",
+   "emoji": "➰",
+   "topic": "Appearance",
+   "mem": "'curly' – 'cơ-li': tóc xoăn tít như lò xo 'cơ-li'.",
+   "ex": [
+    {
+     "en": "Nhung has curly black hair.",
+     "vi": "Nhung có mái tóc đen xoăn."
+    },
+    {
+     "en": "My cousin has short curly hair.",
+     "vi": "Em họ mình có tóc xoăn ngắn."
+    },
+    {
+     "en": "Is her hair straight or curly?",
+     "vi": "Tóc bạn ấy thẳng hay xoăn?"
+    }
+   ],
+   "col": [
+    "curly hair",
+    "short curly hair"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "glasses",
+   "ipa": "/ˈɡlɑːsɪz/",
+   "pos": "n",
+   "vi": "kính đeo mắt",
+   "emoji": "👓",
+   "topic": "Appearance",
+   "mem": "'glass' = kính, thủy tinh → 'glasses' (2 mắt kính) = cái kính đeo mắt. Đi với động từ 'has / wears'.",
+   "ex": [
+    {
+     "en": "She has glasses and long black hair.",
+     "vi": "Bạn ấy đeo kính và có mái tóc đen dài."
+    },
+    {
+     "en": "My grandpa wears glasses to read.",
+     "vi": "Ông mình đeo kính để đọc sách."
+    },
+    {
+     "en": "Where are my glasses?",
+     "vi": "Kính của mình đâu rồi?"
+    }
+   ],
+   "col": [
+    "wear glasses",
+    "has glasses"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "round",
+   "ipa": "/raʊnd/",
+   "pos": "adj",
+   "vi": "tròn",
+   "emoji": "🌕",
+   "topic": "Appearance",
+   "mem": "'round' – 'rao-nd': mặt tròn như mặt trăng rằm.",
+   "ex": [
+    {
+     "en": "She has a round face with long, white hair.",
+     "vi": "Bà có khuôn mặt tròn với mái tóc dài bạc trắng."
+    },
+    {
+     "en": "Who has a round face in your class?",
+     "vi": "Ai trong lớp bạn có khuôn mặt tròn?"
+    },
+    {
+     "en": "The baby has round cheeks.",
+     "vi": "Em bé có đôi má tròn."
+    }
+   ],
+   "col": [
+    "a round face"
+   ],
+   "src": "SBT"
+  },
+  {
+   "w": "personality",
+   "ipa": "/ˌpɜːsəˈnæləti/",
+   "pos": "n",
+   "vi": "tính cách",
+   "emoji": "🧠",
+   "topic": "Personality",
+   "mem": "'person' = người → 'personality' = cái riêng của mỗi người = tính cách.",
+   "ex": [
+    {
+     "en": "We may have different personalities.",
+     "vi": "Chúng ta có thể có những tính cách khác nhau."
+    },
+    {
+     "en": "She has a friendly personality.",
+     "vi": "Bạn ấy có tính cách thân thiện."
+    },
+    {
+     "en": "Tell me about his personality.",
+     "vi": "Kể cho mình về tính cách của cậu ấy."
+    }
+   ],
+   "col": [
+    "a friendly personality",
+    "personality adjectives"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "active",
+   "ipa": "/ˈæktɪv/",
+   "pos": "adj",
+   "vi": "hăng hái, năng động",
+   "emoji": "🤸",
+   "topic": "Personality",
+   "mem": "'act' = hành động → 'active' = lúc nào cũng hoạt động, năng động.",
+   "ex": [
+    {
+     "en": "My best friend is very active. She likes doing activities.",
+     "vi": "Bạn thân mình rất năng động. Bạn ấy thích tham gia các hoạt động."
+    },
+    {
+     "en": "Lan is active and funny.",
+     "vi": "Lan năng động và vui tính."
+    },
+    {
+     "en": "Active children like sports.",
+     "vi": "Trẻ năng động thích thể thao."
+    }
+   ],
+   "col": [
+    "very active",
+    "active and friendly"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "careful",
+   "ipa": "/ˈkeəfl/",
+   "pos": "adj",
+   "vi": "cẩn thận",
+   "emoji": "🧐",
+   "topic": "Personality",
+   "mem": "'care' (chăm chút) + 'ful' (đầy) = đầy sự chăm chút = cẩn thận. Be careful! = Cẩn thận nhé!",
+   "ex": [
+    {
+     "en": "Kim is very careful. She pays attention to what she's doing.",
+     "vi": "Kim rất cẩn thận. Bạn ấy chú ý vào việc mình đang làm."
+    },
+    {
+     "en": "Peter is so careful. He checks his writing twice.",
+     "vi": "Peter rất cẩn thận. Cậu ấy kiểm tra bài viết hai lần."
+    },
+    {
+     "en": "Be careful when you cross the road.",
+     "vi": "Hãy cẩn thận khi qua đường."
+    }
+   ],
+   "col": [
+    "be careful",
+    "a careful student"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "caring",
+   "ipa": "/ˈkeərɪŋ/",
+   "pos": "adj",
+   "vi": "chu đáo, biết quan tâm",
+   "emoji": "🤗",
+   "topic": "Personality",
+   "mem": "'care' = quan tâm → 'caring' = luôn quan tâm người khác. Khác 'careful' (cẩn thận) nha!",
+   "ex": [
+    {
+     "en": "He is a caring person. He cares about everybody.",
+     "vi": "Cậu ấy là người chu đáo. Cậu ấy quan tâm mọi người."
+    },
+    {
+     "en": "My mum is kind and caring.",
+     "vi": "Mẹ mình tốt bụng và chu đáo."
+    },
+    {
+     "en": "A caring friend always helps you.",
+     "vi": "Người bạn biết quan tâm luôn giúp đỡ em."
+    }
+   ],
+   "col": [
+    "a caring person",
+    "caring and patient"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "clever",
+   "ipa": "/ˈklevə/",
+   "pos": "adj",
+   "vi": "lanh lợi, thông minh",
+   "emoji": "💡",
+   "topic": "Personality",
+   "mem": "'clever' – 'kle-vơ': học gì cũng 'lẹ' – học nhanh, hiểu nhanh.",
+   "ex": [
+    {
+     "en": "Mai is clever. She learns things quickly and easily.",
+     "vi": "Mai thông minh. Bạn ấy học mọi thứ nhanh và dễ dàng."
+    },
+    {
+     "en": "Jimmy is clever and creative.",
+     "vi": "Jimmy thông minh và sáng tạo."
+    },
+    {
+     "en": "What a clever dog!",
+     "vi": "Chú chó thật lanh lợi!"
+    }
+   ],
+   "col": [
+    "clever and creative",
+    "a clever student"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "confident",
+   "ipa": "/ˈkɒnfɪdənt/",
+   "pos": "adj",
+   "vi": "tự tin",
+   "emoji": "😎",
+   "topic": "Personality",
+   "mem": "'confident' – 'con-phi-đần': con tự tin phi lên sân khấu, không hề run!",
+   "ex": [
+    {
+     "en": "Minh is confident. He talks to everyone.",
+     "vi": "Minh tự tin. Cậu ấy nói chuyện với mọi người."
+    },
+    {
+     "en": "She is confident when she speaks English.",
+     "vi": "Bạn ấy tự tin khi nói tiếng Anh."
+    },
+    {
+     "en": "Be confident in yourself!",
+     "vi": "Hãy tự tin vào bản thân!"
+    }
+   ],
+   "col": [
+    "feel confident",
+    "confident and active"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "creative",
+   "ipa": "/kriˈeɪtɪv/",
+   "pos": "adj",
+   "vi": "sáng tạo",
+   "emoji": "🎨",
+   "topic": "Personality",
+   "mem": "'create' = tạo ra → 'creative' = hay tạo ra cái mới = sáng tạo.",
+   "ex": [
+    {
+     "en": "Mina is very creative. She always has lots of new ideas.",
+     "vi": "Mina rất sáng tạo. Bạn ấy luôn có nhiều ý tưởng mới."
+    },
+    {
+     "en": "She's very kind and creative.",
+     "vi": "Bạn ấy rất tốt bụng và sáng tạo."
+    },
+    {
+     "en": "That's a creative designer.",
+     "vi": "Đó là một nhà thiết kế sáng tạo."
+    }
+   ],
+   "col": [
+    "creative ideas",
+    "kind and creative"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "friendly",
+   "ipa": "/ˈfrendli/",
+   "pos": "adj",
+   "vi": "thân thiện",
+   "emoji": "🤝",
+   "topic": "Personality",
+   "mem": "'friend' (bạn) + 'ly' → cư xử như một người bạn = thân thiện.",
+   "ex": [
+    {
+     "en": "Minh Duc is friendly. He likes meeting new people.",
+     "vi": "Minh Đức thân thiện. Cậu ấy thích gặp gỡ người mới."
+    },
+    {
+     "en": "The people here are friendly.",
+     "vi": "Mọi người ở đây thân thiện."
+    },
+    {
+     "en": "Our new teacher is very friendly.",
+     "vi": "Cô giáo mới của chúng mình rất thân thiện."
+    }
+   ],
+   "col": [
+    "friendly people",
+    "friendly and kind"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "funny",
+   "ipa": "/ˈfʌni/",
+   "pos": "adj",
+   "vi": "ngộ nghĩnh, khôi hài, vui tính",
+   "emoji": "😂",
+   "topic": "Personality",
+   "mem": "'fun' (vui) + 'ny' = vui tính, buồn cười. Bạn funny làm cả lớp cười!",
+   "ex": [
+    {
+     "en": "Nick is very funny. He makes everyone laugh!",
+     "vi": "Nick rất vui tính. Cậu ấy làm mọi người cười!"
+    },
+    {
+     "en": "The clown is funny.",
+     "vi": "Chú hề thật buồn cười."
+    },
+    {
+     "en": "She tells funny stories.",
+     "vi": "Bạn ấy kể những câu chuyện vui."
+    }
+   ],
+   "col": [
+    "a funny story",
+    "funny and kind"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "hard-working",
+   "ipa": "/ˌhɑːd ˈwɜːkɪŋ/",
+   "pos": "adj",
+   "vi": "chăm chỉ",
+   "emoji": "📚",
+   "topic": "Personality",
+   "mem": "'hard' (vất vả) + 'working' (làm việc) = làm việc rất nhiều = chăm chỉ.",
+   "ex": [
+    {
+     "en": "My sister always does her homework before class. She's very hard-working.",
+     "vi": "Chị mình luôn làm bài tập trước giờ học. Chị ấy rất chăm chỉ."
+    },
+    {
+     "en": "They are always hard-working at school.",
+     "vi": "Họ luôn chăm chỉ ở trường."
+    },
+    {
+     "en": "Farmers are hard-working people.",
+     "vi": "Nông dân là những người chăm chỉ."
+    }
+   ],
+   "col": [
+    "a hard-working student",
+    "friendly and hard-working"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "kind",
+   "ipa": "/kaɪnd/",
+   "pos": "adj",
+   "vi": "tốt bụng",
+   "emoji": "💖",
+   "topic": "Personality",
+   "mem": "'kind' – 'cai-nd': người tốt bụng không bao giờ 'cãi' nhau.",
+   "ex": [
+    {
+     "en": "Nam is kind. He likes helping his friends.",
+     "vi": "Nam tốt bụng. Cậu ấy thích giúp đỡ bạn bè."
+    },
+    {
+     "en": "Mi is kind. She helps me with my homework.",
+     "vi": "Mi tốt bụng. Bạn ấy giúp mình làm bài tập."
+    },
+    {
+     "en": "Nhung is kind. She shared her lunch with me today.",
+     "vi": "Nhung tốt bụng. Hôm nay bạn ấy chia sẻ bữa trưa với mình."
+    }
+   ],
+   "col": [
+    "kind to other people",
+    "very kind"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "loving",
+   "ipa": "/ˈlʌvɪŋ/",
+   "pos": "adj",
+   "vi": "giàu tình yêu thương",
+   "emoji": "🥰",
+   "topic": "Personality",
+   "mem": "'love' (yêu) → 'loving' = đầy tình yêu thương.",
+   "ex": [
+    {
+     "en": "He loves his family a lot. He's a loving child.",
+     "vi": "Cậu ấy rất yêu gia đình. Cậu ấy là một đứa trẻ giàu tình yêu thương."
+    },
+    {
+     "en": "My grandma is loving and kind.",
+     "vi": "Bà mình hiền và giàu tình thương."
+    },
+    {
+     "en": "They are a loving family.",
+     "vi": "Họ là một gia đình đầy yêu thương."
+    }
+   ],
+   "col": [
+    "a loving child",
+    "a loving family"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "shy",
+   "ipa": "/ʃaɪ/",
+   "pos": "adj",
+   "vi": "xấu hổ, nhút nhát, rụt rè",
+   "emoji": "🙈",
+   "topic": "Personality",
+   "mem": "'shy' – 'sai': ngại nói vì sợ 'sai' → nhút nhát.",
+   "ex": [
+    {
+     "en": "Children are usually shy with people they don't know.",
+     "vi": "Trẻ con thường ngại ngùng với người lạ."
+    },
+    {
+     "en": "Don't be shy! Come and say hello.",
+     "vi": "Đừng ngại! Lại đây chào mọi người đi."
+    },
+    {
+     "en": "He is shy, so he doesn't talk much.",
+     "vi": "Cậu ấy nhút nhát nên không nói nhiều."
+    }
+   ],
+   "col": [
+    "a shy girl",
+    "be shy with"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "sporty",
+   "ipa": "/ˈspɔːti/",
+   "pos": "adj",
+   "vi": "khỏe mạnh, mê thể thao",
+   "emoji": "🏀",
+   "topic": "Personality",
+   "mem": "'sport' (thể thao) + 'y' = thích và giỏi thể thao.",
+   "ex": [
+    {
+     "en": "Phong is tall and sporty.",
+     "vi": "Phong cao và mê thể thao."
+    },
+    {
+     "en": "He's sporty and plays basketball very well.",
+     "vi": "Cậu ấy mê thể thao và chơi bóng rổ rất giỏi."
+    },
+    {
+     "en": "My brother is sporty. He plays football every day.",
+     "vi": "Anh mình mê thể thao. Ngày nào anh ấy cũng đá bóng."
+    }
+   ],
+   "col": [
+    "tall and sporty"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "patient",
+   "ipa": "/ˈpeɪʃnt/",
+   "pos": "adj",
+   "vi": "kiên nhẫn",
+   "emoji": "⏳",
+   "topic": "Personality",
+   "mem": "'patient' – 'pây-sần': người kiên nhẫn chờ đợi không 'sân' si, nóng vội.",
+   "ex": [
+    {
+     "en": "He's caring and patient.",
+     "vi": "Anh ấy chu đáo và kiên nhẫn."
+    },
+    {
+     "en": "Our teacher is very patient with us.",
+     "vi": "Cô giáo rất kiên nhẫn với chúng mình."
+    },
+    {
+     "en": "Be patient! The bus is coming.",
+     "vi": "Kiên nhẫn chút nào! Xe buýt sắp tới rồi."
+    }
+   ],
+   "col": [
+    "be patient",
+    "caring and patient"
+   ],
+   "src": "SBT"
+  },
+  {
+   "w": "picnic",
+   "ipa": "/ˈpɪknɪk/",
+   "pos": "n",
+   "vi": "chuyến dã ngoại, bữa ăn ngoài trời",
+   "emoji": "🧺",
+   "topic": "Friends & fun",
+   "mem": "'picnic' – đọc gần giống 'píc-ních' trong tiếng Việt luôn!",
+   "ex": [
+    {
+     "en": "That was a great idea, Nam. I love picnics!",
+     "vi": "Đó là một ý tưởng tuyệt vời, Nam ạ. Mình thích dã ngoại lắm!"
+    },
+    {
+     "en": "We're having a picnic.",
+     "vi": "Chúng mình đang đi dã ngoại."
+    },
+    {
+     "en": "Let's have a picnic in the park.",
+     "vi": "Mình đi picnic ở công viên đi."
+    }
+   ],
+   "col": [
+    "have a picnic",
+    "go on a picnic"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "biscuit",
+   "ipa": "/ˈbɪskɪt/",
+   "pos": "n",
+   "vi": "bánh quy",
+   "emoji": "🍪",
+   "topic": "Friends & fun",
+   "mem": "'biscuit' – 'bít-kít': chữ 'u' câm, không đọc!",
+   "ex": [
+    {
+     "en": "Please pass me the biscuits.",
+     "vi": "Đưa giúp mình đĩa bánh quy với."
+    },
+    {
+     "en": "We're bringing some biscuits.",
+     "vi": "Chúng mình mang theo ít bánh quy."
+    },
+    {
+     "en": "I like chocolate biscuits.",
+     "vi": "Mình thích bánh quy sô-cô-la."
+    }
+   ],
+   "col": [
+    "a box of biscuits",
+    "chocolate biscuits"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "magazine",
+   "ipa": "/ˌmæɡəˈziːn/",
+   "pos": "n",
+   "vi": "tạp chí",
+   "emoji": "📖",
+   "topic": "Friends & fun",
+   "mem": "'magazine' – 'ma-ga-zin', trọng âm cuối 'ZIN'. Tạp chí có nhiều 'ma-ga' (manga) hay!",
+   "ex": [
+    {
+     "en": "4Teen. It's my favourite magazine!",
+     "vi": "4Teen. Đó là tạp chí yêu thích của mình!"
+    },
+    {
+     "en": "Read about these students in 4Teen magazine.",
+     "vi": "Đọc về những bạn học sinh này trên tạp chí 4Teen."
+    },
+    {
+     "en": "My mum buys a magazine every week.",
+     "vi": "Mẹ mình mua một cuốn tạp chí mỗi tuần."
+    }
+   ],
+   "col": [
+    "a magazine for teenagers",
+    "read a magazine"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "summer camp",
+   "ipa": "/ˈsʌmə kæmp/",
+   "pos": "n",
+   "vi": "trại hè",
+   "emoji": "🏕️",
+   "topic": "Friends & fun",
+   "mem": "'summer' = mùa hè + 'camp' = trại (cắm trại) → trại hè.",
+   "ex": [
+    {
+     "en": "Here I am at the Superb Summer Camp.",
+     "vi": "Con đang ở Trại hè Tuyệt vời đây ạ."
+    },
+    {
+     "en": "I want to go to a summer camp this year.",
+     "vi": "Năm nay mình muốn đi trại hè."
+    },
+    {
+     "en": "We play games at the summer camp.",
+     "vi": "Chúng mình chơi trò chơi ở trại hè."
+    }
+   ],
+   "col": [
+    "go to a summer camp",
+    "at the summer camp"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "take photos",
+   "ipa": "/teɪk ˈfəʊtəʊz/",
+   "pos": "phr",
+   "vi": "chụp ảnh",
+   "emoji": "📸",
+   "topic": "Friends & fun",
+   "mem": "'take' (lấy) + 'photos' (ảnh) – 'lấy' khoảnh khắc vào ảnh = chụp ảnh.",
+   "ex": [
+    {
+     "en": "Jimmy's taking photos of me.",
+     "vi": "Jimmy đang chụp ảnh mình."
+    },
+    {
+     "en": "He likes taking photos.",
+     "vi": "Cậu ấy thích chụp ảnh."
+    },
+    {
+     "en": "Lan and Trang are taking photos.",
+     "vi": "Lan và Trang đang chụp ảnh."
+    }
+   ],
+   "col": [
+    "take photos of",
+    "like taking photos"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "diary",
+   "ipa": "/ˈdaɪəri/",
+   "pos": "n",
+   "vi": "nhật ký",
+   "emoji": "📔",
+   "topic": "Friends & fun",
+   "mem": "'diary' – 'đai-ơ-ri': mỗi ngày (day) viết một trang nhật ký.",
+   "ex": [
+    {
+     "en": "Write a diary entry about your best friend.",
+     "vi": "Viết một trang nhật ký về bạn thân của em."
+    },
+    {
+     "en": "Dear Diary, my best friend is Mai.",
+     "vi": "Nhật ký thân mến, bạn thân của mình là Mai."
+    },
+    {
+     "en": "I write in my diary every night.",
+     "vi": "Tối nào mình cũng viết nhật ký."
+    }
+   ],
+   "col": [
+    "write a diary",
+    "a diary entry",
+    "Dear Diary"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "best friend",
+   "ipa": "/best frend/",
+   "pos": "n",
+   "vi": "bạn thân nhất",
+   "emoji": "👭",
+   "topic": "Friends & fun",
+   "mem": "'best' (nhất) + 'friend' (bạn) = bạn thân nhất.",
+   "ex": [
+    {
+     "en": "What does your best friend look like?",
+     "vi": "Bạn thân của bạn trông như thế nào?"
+    },
+    {
+     "en": "My grandma is my best friend.",
+     "vi": "Bà là người bạn thân nhất của mình."
+    },
+    {
+     "en": "My best friend is Chau.",
+     "vi": "Bạn thân nhất của mình là Châu."
+    }
+   ],
+   "col": [
+    "my best friend",
+    "best friends"
+   ],
+   "src": "SGK"
+  }
+ ],
+ "phrases": [
+  {
+   "en": "Here you are.",
+   "vi": "Của bạn đây.",
+   "noteVi": "dùng khi đưa cho ai cái gì"
+  },
+  {
+   "en": "Nice to meet you.",
+   "vi": "Rất vui được gặp bạn.",
+   "noteVi": "nói khi lần đầu gặp ai; đáp lại: Nice to meet you, too."
+  },
+  {
+   "en": "Would you like to sit down?",
+   "vi": "Bạn có muốn ngồi xuống không?",
+   "noteVi": "lời mời lịch sự"
+  },
+  {
+   "en": "Oh, sorry, we can't.",
+   "vi": "Ồ, xin lỗi, bọn mình không thể.",
+   "noteVi": "từ chối lời mời một cách lịch sự"
+  },
+  {
+   "en": "Bye for now.",
+   "vi": "Tạm biệt nhé.",
+   "noteVi": "chào tạm biệt thân mật, sẽ sớm gặp lại"
+  },
+  {
+   "en": "What does your best friend look like?",
+   "vi": "Bạn thân của bạn trông như thế nào?",
+   "noteVi": "hỏi về NGOẠI HÌNH (cao, thấp, tóc, mắt...)"
+  },
+  {
+   "en": "What's she like?",
+   "vi": "Bạn ấy là người thế nào? (tính cách)",
+   "noteVi": "hỏi về TÍNH CÁCH (kind, funny...)"
+  },
+  {
+   "en": "Who's that?",
+   "vi": "Ai thế?",
+   "noteVi": "hỏi về một người mình chưa biết"
+  },
+  {
+   "en": "This is my friend Chau.",
+   "vi": "Đây là bạn mình, Châu.",
+   "noteVi": "giới thiệu bạn với người khác"
+  },
+  {
+   "en": "Please write soon.",
+   "vi": "Nhớ sớm viết thư lại nhé.",
+   "noteVi": "câu kết thư/email thân mật"
+  },
+  {
+   "en": "That's right.",
+   "vi": "Đúng rồi.",
+   "noteVi": "xác nhận câu trả lời đúng"
+  }
+ ],
+ "pron": {
+  "sounds": [
+   {
+    "ipa": "/b/",
+    "tipVi": "Mím hai môi lại rồi bật mở ra, cổ họng RUNG (đặt tay lên cổ sẽ thấy rung). Giống 'b' trong 'ba'.",
+    "spellVi": "Thường viết là: b, bb (big, bear, buy, robe, rubber)",
+    "words": [
+     "big",
+     "bear",
+     "buy",
+     "robe",
+     "biscuits",
+     "book",
+     "bring"
+    ]
+   },
+   {
+    "ipa": "/p/",
+    "tipVi": "Mím hai môi rồi bật mạnh hơi ra, cổ họng KHÔNG rung. Đặt tờ giấy trước miệng sẽ thấy giấy bay. Giống 'p' trong 'pin' nhưng bật hơi mạnh hơn.",
+    "spellVi": "Thường viết là: p, pp (pig, pear, pie, rope, happy)",
+    "words": [
+     "pig",
+     "pear",
+     "pie",
+     "rope",
+     "picnic",
+     "playing",
+     "pen"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "en": "We're having a picnic.",
+    "vi": "Chúng mình đang đi dã ngoại."
+   },
+   {
+    "en": "We're bringing some biscuits.",
+    "vi": "Chúng mình mang theo ít bánh quy."
+   },
+   {
+    "en": "We're playing together.",
+    "vi": "Chúng mình đang chơi cùng nhau."
+   },
+   {
+    "en": "The big bear wants to buy a pear.",
+    "vi": "Chú gấu to muốn mua một quả lê."
+   }
+  ],
+  "tongueTwister": {
+   "en": "The big bug bit the big bear. The big bear bit the big bug back!",
+   "vi": "Con bọ to cắn chú gấu to. Chú gấu to cắn lại con bọ to!"
+  }
+ },
+ "grammar": [
+  {
+   "id": "present-continuous",
+   "title": "The present continuous",
+   "titleVi": "Thì hiện tại tiếp diễn",
+   "emoji": "⏳",
+   "explainVi": "Dùng thì hiện tại tiếp diễn để nói về việc **đang xảy ra ngay lúc nói**. Công thức: **am / is / are + V-ing**. Thường đi với **now, at present, at the moment**, hoặc sau các câu **Look! / Listen!**",
+   "forms": [
+    {
+     "label": "Khẳng định (+)",
+     "pattern": "I am ('m) + V-ing\nHe/She/It is ('s) + V-ing\nYou/We/They are ('re) + V-ing",
+     "ex": {
+      "en": "She's talking to Mai.",
+      "vi": "Bạn ấy đang nói chuyện với Mai."
+     }
+    },
+    {
+     "label": "Phủ định (−)",
+     "pattern": "I am not ('m not) + V-ing\nHe/She/It is not (isn't) + V-ing\nYou/We/They are not (aren't) + V-ing",
+     "ex": {
+      "en": "They're not talking.",
+      "vi": "Họ không nói chuyện."
+     }
+    },
+    {
+     "label": "Nghi vấn (?)",
+     "pattern": "Am I + V-ing?\nIs he/she/it + V-ing?\nAre you/we/they + V-ing?\n→ Yes, I am. / No, he isn't. / Yes, they are.",
+     "ex": {
+      "en": "Are you reading now? – Yes, I am.",
+      "vi": "Bây giờ bạn đang đọc sách à? – Ừ, đúng vậy."
+     }
+    },
+    {
+     "label": "Câu hỏi có từ để hỏi (Wh-)",
+     "pattern": "Wh- + am/is/are + S + V-ing?",
+     "ex": {
+      "en": "What are you reading, Phong?",
+      "vi": "Cậu đang đọc gì thế, Phong?"
+     }
+    }
+   ],
+   "uses": [
+    {
+     "vi": "Hành động đang diễn ra ngay lúc nói",
+     "ex": {
+      "en": "I'm doing my homework at present.",
+      "vi": "Hiện giờ mình đang làm bài tập về nhà."
+     }
+    },
+    {
+     "vi": "Sau câu mệnh lệnh gây chú ý Look! / Listen!",
+     "ex": {
+      "en": "Look! It's Mai. They're coming over.",
+      "vi": "Nhìn kìa! Là Mai. Họ đang đi lại đây."
+     }
+    },
+    {
+     "vi": "Hành động đang diễn ra trong khoảng thời gian hiện tại (dạo này)",
+     "ex": {
+      "en": "Mi and Lan are studying in class 6A.",
+      "vi": "Mi và Lan đang học lớp 6A."
+     }
+    }
+   ],
+   "signals": [
+    "now",
+    "right now",
+    "at present",
+    "at the moment",
+    "Look!",
+    "Listen!",
+    "today"
+   ],
+   "notesVi": [
+    "Cách thêm -ing: thường thì thêm -ing (read → reading, play → playing).",
+    "Động từ tận cùng bằng -e câm: bỏ e rồi thêm -ing (make → making, write → writing, take → taking, ride → riding).",
+    "Động từ 1 âm tiết tận cùng 1 nguyên âm + 1 phụ âm: gấp đôi phụ âm cuối (swim → swimming, run → running, sit → sitting, get → getting).",
+    "Tận cùng bằng -ie: đổi ie → y rồi thêm -ing (lie → lying, die → dying).",
+    "Một số động từ chỉ cảm xúc, sở thích như like, love, want, know thường KHÔNG dùng ở thì tiếp diễn (He likes apples, không nói He is liking apples)."
+   ],
+   "mistakes": [
+    {
+     "wrong": "She reading a book now.",
+     "right": "She is reading a book now.",
+     "whyVi": "Không được quên trợ động từ am/is/are."
+    },
+    {
+     "wrong": "They are swiming in the pool.",
+     "right": "They are swimming in the pool.",
+     "whyVi": "swim: 1 nguyên âm + 1 phụ âm cuối → gấp đôi m: swimming."
+    },
+    {
+     "wrong": "I am writeing a letter.",
+     "right": "I am writing a letter.",
+     "whyVi": "write tận cùng -e → bỏ e trước khi thêm -ing."
+    },
+    {
+     "wrong": "Is you doing your homework?",
+     "right": "Are you doing your homework?",
+     "whyVi": "Chủ ngữ you đi với are."
+    }
+   ],
+   "tipVi": "Thần chú: 'ĐANG làm gì – nhớ BE cộng ING!' (am/is/are + V-ing). I đi với am, số ít is, số nhiều are.",
+   "table": {
+    "head": [
+     "",
+     "+",
+     "−",
+     "?"
+    ],
+    "rows": [
+     [
+      "I",
+      "am reading",
+      "am not reading",
+      "Am I reading?"
+     ],
+     [
+      "He / She / It",
+      "is reading",
+      "isn't reading",
+      "Is he reading?"
+     ],
+     [
+      "You / We / They",
+      "are reading",
+      "aren't reading",
+      "Are they reading?"
+     ]
+    ]
+   },
+   "practice": [
+    {
+     "src": "Thêm",
+     "sec": "Ngữ pháp – Luyện tập 1",
+     "skill": "grammar",
+     "title": "Write the -ing form of the verbs.",
+     "titleVi": "Viết dạng V-ing của các động từ.",
+     "type": "fill",
+     "items": [
+      {
+       "q": "read → ___",
+       "a": [
+        "reading"
+       ],
+       "exp": "Thêm -ing bình thường."
+      },
+      {
+       "q": "make → ___",
+       "a": [
+        "making"
+       ],
+       "exp": "Bỏ e câm rồi thêm -ing."
+      },
+      {
+       "q": "swim → ___",
+       "a": [
+        "swimming"
+       ],
+       "exp": "Gấp đôi m vì swim tận cùng 1 nguyên âm + 1 phụ âm."
+      },
+      {
+       "q": "write → ___",
+       "a": [
+        "writing"
+       ],
+       "exp": "Bỏ e rồi thêm -ing."
+      },
+      {
+       "q": "run → ___",
+       "a": [
+        "running"
+       ],
+       "exp": "Gấp đôi n."
+      },
+      {
+       "q": "play → ___",
+       "a": [
+        "playing"
+       ],
+       "exp": "Tận cùng y: giữ nguyên, thêm -ing."
+      },
+      {
+       "q": "take → ___",
+       "a": [
+        "taking"
+       ],
+       "exp": "Bỏ e rồi thêm -ing."
+      },
+      {
+       "q": "sit → ___",
+       "a": [
+        "sitting"
+       ],
+       "exp": "Gấp đôi t."
+      }
+     ]
+    },
+    {
+     "src": "Thêm",
+     "sec": "Ngữ pháp – Luyện tập 2",
+     "skill": "grammar",
+     "title": "Choose the correct answer.",
+     "titleVi": "Chọn đáp án đúng.",
+     "type": "mcq",
+     "items": [
+      {
+       "q": "Look! The boys ___ football in the yard.",
+       "opts": [
+        "is playing",
+        "are playing",
+        "am playing"
+       ],
+       "a": 1,
+       "exp": "The boys (số nhiều) → are playing."
+      },
+      {
+       "q": "I ___ my homework at the moment.",
+       "opts": [
+        "am doing",
+        "is doing",
+        "are doing"
+       ],
+       "a": 0,
+       "exp": "I → am."
+      },
+      {
+       "q": "My mum ___ dinner now.",
+       "opts": [
+        "are cooking",
+        "cooking",
+        "is cooking"
+       ],
+       "a": 2,
+       "exp": "My mum = she → is cooking."
+      },
+      {
+       "q": "Listen! Somebody ___ at the door.",
+       "opts": [
+        "is knocking",
+        "knock",
+        "are knocking"
+       ],
+       "a": 0,
+       "exp": "Somebody (số ít) → is knocking."
+      },
+      {
+       "q": "___ your brother sleeping now? – Yes, he is.",
+       "opts": [
+        "Are",
+        "Is",
+        "Do"
+       ],
+       "a": 1,
+       "exp": "your brother = he → Is."
+      },
+      {
+       "q": "We ___ TV now. We're reading books.",
+       "opts": [
+        "aren't watching",
+        "isn't watching",
+        "don't watching"
+       ],
+       "a": 0,
+       "exp": "We → aren't + V-ing."
+      },
+      {
+       "q": "What ___ you drawing? – A cat.",
+       "opts": [
+        "do",
+        "is",
+        "are"
+       ],
+       "a": 2,
+       "exp": "you → are."
+      },
+      {
+       "q": "She ___ a red dress today.",
+       "opts": [
+        "wear",
+        "is wearing",
+        "are wearing"
+       ],
+       "a": 1,
+       "exp": "today, mô tả lúc này → is wearing."
+      }
+     ]
+    },
+    {
+     "src": "Thêm",
+     "sec": "Ngữ pháp – Luyện tập 3",
+     "skill": "grammar",
+     "title": "Make questions and short answers.",
+     "titleVi": "Viết câu hỏi từ gợi ý (thì hiện tại tiếp diễn).",
+     "type": "rewrite",
+     "items": [
+      {
+       "q": "you / listen / to music?",
+       "cue": "Are ...?",
+       "a": [
+        "Are you listening to music?"
+       ],
+       "exp": "you → Are ... V-ing?"
+      },
+      {
+       "q": "Lan / ride / her bike?",
+       "cue": "Is ...?",
+       "a": [
+        "Is Lan riding her bike?"
+       ],
+       "exp": "ride → riding (bỏ e)."
+      },
+      {
+       "q": "the children / swim / in the river?",
+       "cue": "Are ...?",
+       "a": [
+        "Are the children swimming in the river?"
+       ],
+       "exp": "swim → swimming."
+      },
+      {
+       "q": "What / your dad / do / now?",
+       "cue": "What ...?",
+       "a": [
+        "What is your dad doing now?",
+        "What's your dad doing now?"
+       ],
+       "exp": "Wh- + is + S + V-ing?"
+      },
+      {
+       "q": "Where / they / go?",
+       "cue": "Where ...?",
+       "a": [
+        "Where are they going?"
+       ],
+       "exp": "they → are."
+      },
+      {
+       "q": "Nam / not / sleep / now.",
+       "cue": "Nam ...",
+       "a": [
+        "Nam isn't sleeping now.",
+        "Nam is not sleeping now."
+       ],
+       "exp": "Phủ định: isn't + V-ing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simple-vs-continuous",
+   "title": "Present simple vs present continuous",
+   "titleVi": "Phân biệt hiện tại đơn và hiện tại tiếp diễn",
+   "emoji": "⚖️",
+   "explainVi": "**Hiện tại đơn**: việc **thường xuyên xảy ra** hoặc **cố định** (thói quen, sự thật). **Hiện tại tiếp diễn**: việc **đang xảy ra ngay bây giờ**.",
+   "forms": [
+    {
+     "label": "Hiện tại đơn",
+     "pattern": "I/You/We/They + V\nHe/She/It + V-s/es",
+     "ex": {
+      "en": "My best friend doesn't walk to school every day.",
+      "vi": "Bạn thân mình không đi bộ đến trường hằng ngày."
+     }
+    },
+    {
+     "label": "Hiện tại tiếp diễn",
+     "pattern": "S + am/is/are + V-ing",
+     "ex": {
+      "en": "He isn't doing his homework now. He's reading.",
+      "vi": "Bây giờ cậu ấy không làm bài tập. Cậu ấy đang đọc sách."
+     }
+    }
+   ],
+   "uses": [
+    {
+     "vi": "Hiện tại đơn – thói quen, việc lặp lại (every day, usually, often, sometimes)",
+     "ex": {
+      "en": "Mai usually cycles to school.",
+      "vi": "Mai thường đạp xe đến trường."
+     }
+    },
+    {
+     "vi": "Hiện tại tiếp diễn – việc đang xảy ra (now, at the moment, Look!)",
+     "ex": {
+      "en": "Look! Mai is walking to school today.",
+      "vi": "Nhìn kìa! Hôm nay Mai đang đi bộ đến trường."
+     }
+    }
+   ],
+   "signals": [
+    "every day",
+    "usually",
+    "often",
+    "sometimes",
+    "always",
+    "now",
+    "at the moment",
+    "at present",
+    "Look!",
+    "Listen!"
+   ],
+   "notesVi": [
+    "Gặp every day, usually, often, sometimes, always → nghĩ ngay đến hiện tại đơn.",
+    "Gặp now, at the moment, at present, Look!, Listen! → nghĩ ngay đến hiện tại tiếp diễn.",
+    "Động từ like, love, want, know, have (sở hữu) thường dùng hiện tại đơn kể cả khi có 'now'."
+   ],
+   "mistakes": [
+    {
+     "wrong": "She is cycling to school every day.",
+     "right": "She cycles to school every day.",
+     "whyVi": "every day = thói quen → hiện tại đơn."
+    },
+    {
+     "wrong": "Look! He plays football.",
+     "right": "Look! He is playing football.",
+     "whyVi": "Look! = đang diễn ra → hiện tại tiếp diễn."
+    },
+    {
+     "wrong": "He is liking eating apples.",
+     "right": "He likes eating apples.",
+     "whyVi": "like không dùng ở thì tiếp diễn."
+    }
+   ],
+   "tipVi": "'Ngày nào cũng – dùng HIỆN TẠI ĐƠN; Ngay lúc này – BE + ING liền tay!'",
+   "table": {
+    "head": [
+     "",
+     "Hiện tại đơn",
+     "Hiện tại tiếp diễn"
+    ],
+    "rows": [
+     [
+      "Dùng khi",
+      "thói quen, sự thật",
+      "việc đang xảy ra"
+     ],
+     [
+      "Dấu hiệu",
+      "every day, usually, often",
+      "now, at the moment, Look!"
+     ],
+     [
+      "Ví dụ",
+      "I walk to school every day.",
+      "I'm walking to school now."
+     ]
+    ]
+   },
+   "practice": [
+    {
+     "src": "Thêm",
+     "sec": "Ngữ pháp – Luyện tập 4",
+     "skill": "grammar",
+     "title": "Choose the correct answer.",
+     "titleVi": "Chọn thì đúng.",
+     "type": "mcq",
+     "items": [
+      {
+       "q": "My brother ___ football every afternoon.",
+       "opts": [
+        "plays",
+        "is playing"
+       ],
+       "a": 0,
+       "exp": "every afternoon → hiện tại đơn."
+      },
+      {
+       "q": "Be quiet! The baby ___.",
+       "opts": [
+        "sleeps",
+        "is sleeping"
+       ],
+       "a": 1,
+       "exp": "Be quiet! → việc đang xảy ra."
+      },
+      {
+       "q": "We ___ English on Mondays and Fridays.",
+       "opts": [
+        "have",
+        "are having"
+       ],
+       "a": 0,
+       "exp": "Lịch học cố định → hiện tại đơn."
+      },
+      {
+       "q": "Look! Minh ___ a kite in the park.",
+       "opts": [
+        "flies",
+        "is flying"
+       ],
+       "a": 1,
+       "exp": "Look! → hiện tại tiếp diễn."
+      },
+      {
+       "q": "Mai ___ to school, but today she is walking.",
+       "opts": [
+        "usually cycles",
+        "is usually cycling"
+       ],
+       "a": 0,
+       "exp": "usually → hiện tại đơn."
+      },
+      {
+       "q": "I ___ chocolate. It's my favourite.",
+       "opts": [
+        "love",
+        "am loving"
+       ],
+       "a": 0,
+       "exp": "love không dùng ở thì tiếp diễn."
+      },
+      {
+       "q": "Where's Dad? – He ___ the car in the garage.",
+       "opts": [
+        "washes",
+        "is washing"
+       ],
+       "a": 1,
+       "exp": "Hỏi bố đang ở đâu, làm gì ngay lúc này → tiếp diễn."
+      }
+     ]
+    },
+    {
+     "src": "Thêm",
+     "sec": "Ngữ pháp – Luyện tập 5",
+     "skill": "grammar",
+     "title": "Put the verbs in brackets in the present simple or present continuous.",
+     "titleVi": "Chia động từ trong ngoặc ở thì hiện tại đơn hoặc hiện tại tiếp diễn.",
+     "type": "fill",
+     "items": [
+      {
+       "q": "Lan often ___ her grandparents at weekends.",
+       "hint": "visit",
+       "a": [
+        "visits"
+       ],
+       "exp": "often → hiện tại đơn, Lan → visits."
+      },
+      {
+       "q": "Listen! The birds ___.",
+       "hint": "sing",
+       "a": [
+        "are singing"
+       ],
+       "exp": "Listen! → tiếp diễn."
+      },
+      {
+       "q": "My dad ___ coffee every morning.",
+       "hint": "drink",
+       "a": [
+        "drinks"
+       ],
+       "exp": "every morning → hiện tại đơn."
+      },
+      {
+       "q": "It's 8 p.m. Nam ___ his homework now.",
+       "hint": "do",
+       "a": [
+        "is doing",
+        "'s doing"
+       ],
+       "exp": "now → tiếp diễn."
+      },
+      {
+       "q": "They ___ to school by bus every day.",
+       "hint": "not go",
+       "a": [
+        "don't go",
+        "do not go"
+       ],
+       "exp": "every day → hiện tại đơn, phủ định don't + V."
+      },
+      {
+       "q": "Look! Those girls ___ rope.",
+       "hint": "skip",
+       "a": [
+        "are skipping"
+       ],
+       "exp": "skip → skipping (gấp đôi p)."
+      },
+      {
+       "q": "___ she usually get up at six?",
+       "hint": "do",
+       "a": [
+        "Does"
+       ],
+       "exp": "usually → hiện tại đơn; she → Does."
+      },
+      {
+       "q": "Be quiet! I ___ to the radio.",
+       "hint": "listen",
+       "a": [
+        "am listening",
+        "'m listening"
+       ],
+       "exp": "Be quiet! → tiếp diễn."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "sec": "Getting Started",
+   "title": "A surprise guest",
+   "page": 26,
+   "summaryVi": "Phong và Nam đi dã ngoại thì gặp Mai và một người bạn mới – Châu. Em học từ chỉ bộ phận cơ thể và cách tả ngoại hình.",
+   "blocks": [
+    {
+     "kind": "box",
+     "label": "THIS UNIT INCLUDES",
+     "en": "Vocabulary: Body parts and appearance; Personality adjectives\nPronunciation: Sounds /b/ and /p/\nGrammar: Present continuous\nSkills: Reading about friends and summer camps; Talking about friends and summer camps; Listening about best friends; Writing a diary entry about best friends\nEveryday English: Asking about appearance and personality",
+     "vi": "Từ vựng: bộ phận cơ thể và ngoại hình; tính từ chỉ tính cách\nPhát âm: âm /b/ và /p/\nNgữ pháp: thì hiện tại tiếp diễn\nKỹ năng: đọc về bạn bè và trại hè; nói về bạn bè và trại hè; nghe về bạn thân; viết nhật ký về bạn thân\nTiếng Anh hằng ngày: hỏi về ngoại hình và tính cách"
+    },
+    {
+     "kind": "dialogue",
+     "track": 16,
+     "label": "1. Listen and read.",
+     "lines": [
+      {
+       "sp": "Phong",
+       "en": "That was a great idea, Nam. I love picnics!",
+       "vi": "Ý tưởng hay thật đấy, Nam. Mình thích đi dã ngoại lắm!"
+      },
+      {
+       "sp": "Nam",
+       "en": "Please pass me the biscuits.",
+       "vi": "Đưa giúp mình bánh quy với."
+      },
+      {
+       "sp": "Phong",
+       "en": "Sure. Here you are.",
+       "vi": "Được thôi. Của cậu đây."
+      },
+      {
+       "sp": "Nam",
+       "en": "Thanks. What are you reading, Phong?",
+       "vi": "Cảm ơn. Cậu đang đọc gì thế, Phong?"
+      },
+      {
+       "sp": "Phong",
+       "en": "4Teen. It's my favourite magazine!",
+       "vi": "4Teen. Đó là tạp chí yêu thích của mình!"
+      },
+      {
+       "sp": "Nam",
+       "en": "Look! It's Mai. And she is with someone.",
+       "vi": "Nhìn kìa! Mai kìa. Và bạn ấy đi cùng ai đó."
+      },
+      {
+       "sp": "Phong",
+       "en": "Oh, who's that? She has glasses and long black hair.",
+       "vi": "Ồ, ai thế nhỉ? Bạn ấy đeo kính và có mái tóc đen dài."
+      },
+      {
+       "sp": "Nam",
+       "en": "I don't know. They're coming over.",
+       "vi": "Mình không biết. Họ đang đi lại đây."
+      },
+      {
+       "sp": "Mai",
+       "en": "Hi there. This is my friend Chau.",
+       "vi": "Chào các cậu. Đây là bạn mình, Châu."
+      },
+      {
+       "sp": "Phong & Nam",
+       "en": "Hi, Chau. Nice to meet you.",
+       "vi": "Chào Châu. Rất vui được gặp cậu."
+      },
+      {
+       "sp": "Chau",
+       "en": "Nice to meet you, too.",
+       "vi": "Mình cũng rất vui được gặp các cậu."
+      },
+      {
+       "sp": "Nam",
+       "en": "Would you like to sit down? We have lots of food.",
+       "vi": "Các cậu có muốn ngồi xuống không? Bọn mình có nhiều đồ ăn lắm."
+      },
+      {
+       "sp": "Mai",
+       "en": "Oh, sorry, we can't. We're going to the bookshop.",
+       "vi": "Ồ, xin lỗi, bọn mình không thể. Bọn mình đang đi đến hiệu sách."
+      },
+      {
+       "sp": "Chau",
+       "en": "Bye for now.",
+       "vi": "Tạm biệt nhé."
+      },
+      {
+       "sp": "Phong & Nam",
+       "en": "Bye bye.",
+       "vi": "Tạm biệt."
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "label": "3. Label the body parts with the words in the box.",
+     "items": [
+      {
+       "en": "cheek",
+       "vi": "má"
+      },
+      {
+       "en": "eye",
+       "vi": "mắt"
+      },
+      {
+       "en": "hand",
+       "vi": "bàn tay"
+      },
+      {
+       "en": "arm",
+       "vi": "cánh tay"
+      },
+      {
+       "en": "mouth",
+       "vi": "miệng"
+      },
+      {
+       "en": "leg",
+       "vi": "chân"
+      },
+      {
+       "en": "nose",
+       "vi": "mũi"
+      },
+      {
+       "en": "hair",
+       "vi": "tóc"
+      },
+      {
+       "en": "shoulder",
+       "vi": "vai"
+      },
+      {
+       "en": "foot",
+       "vi": "bàn chân"
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "4. Work in groups. Complete the word webs. (Examples)",
+     "en": "long / short: arms, hair\nbig / small: nose, eyes\nhair: blonde, curly",
+     "vi": "dài / ngắn: cánh tay, tóc\nto / nhỏ: mũi, mắt\ntóc: vàng hoe, xoăn\n→ Em hãy nghĩ thêm từ: long legs, short hair, big ears, small mouth, black hair, straight hair..."
+    },
+    {
+     "kind": "dialogue",
+     "label": "5. GAME Guessing – Example",
+     "lines": [
+      {
+       "sp": "A",
+       "en": "She has long hair and big eyes.",
+       "vi": "Bạn ấy có tóc dài và mắt to."
+      },
+      {
+       "sp": "B",
+       "en": "Is that Lan?",
+       "vi": "Có phải Lan không?"
+      },
+      {
+       "sp": "A",
+       "en": "That's right.",
+       "vi": "Đúng rồi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "A Closer Look 1",
+   "title": "Personality adjectives – /b/ and /p/",
+   "page": 28,
+   "summaryVi": "Học các tính từ chỉ tính cách và luyện phát âm hai âm /b/ và /p/.",
+   "blocks": [
+    {
+     "kind": "list",
+     "label": "1. Match the adjectives to the pictures.",
+     "items": [
+      {
+       "en": "hard-working",
+       "vi": "chăm chỉ"
+      },
+      {
+       "en": "confident",
+       "vi": "tự tin"
+      },
+      {
+       "en": "funny",
+       "vi": "vui tính, hài hước"
+      },
+      {
+       "en": "caring",
+       "vi": "chu đáo, biết quan tâm"
+      },
+      {
+       "en": "active",
+       "vi": "năng động"
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "label": "2. Use the adjectives in the box to complete the sentences.",
+     "items": [
+      {
+       "en": "careful",
+       "vi": "cẩn thận"
+      },
+      {
+       "en": "shy",
+       "vi": "nhút nhát"
+      },
+      {
+       "en": "creative",
+       "vi": "sáng tạo"
+      },
+      {
+       "en": "clever",
+       "vi": "thông minh"
+      },
+      {
+       "en": "kind",
+       "vi": "tốt bụng"
+      },
+      {
+       "en": "friendly",
+       "vi": "thân thiện"
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "3. GAME Friendship flower",
+     "en": "Work in groups. Write two personality adjectives for each group member.\nExample: Minh: kind, funny",
+     "vi": "Làm việc theo nhóm. Viết hai tính từ chỉ tính cách cho mỗi thành viên trong nhóm.\nVí dụ: Minh: tốt bụng, vui tính"
+    },
+    {
+     "kind": "list",
+     "track": 17,
+     "label": "4. Listen and circle the words you hear. Then repeat.",
+     "items": [
+      {
+       "en": "big – pig",
+       "vi": "to – con lợn"
+      },
+      {
+       "en": "bear – pear",
+       "vi": "con gấu – quả lê"
+      },
+      {
+       "en": "buy – pie",
+       "vi": "mua – bánh nướng"
+      },
+      {
+       "en": "robe – rope",
+       "vi": "áo choàng – sợi dây thừng"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "track": 18,
+     "label": "5. Listen. Then practise the chant. Notice the rhyme.",
+     "paras": [
+      {
+       "en": "We're having a picnic\nWe're having a picnic\nFun! Fun! Fun!",
+       "vi": "Chúng mình đang đi dã ngoại\nChúng mình đang đi dã ngoại\nVui! Vui! Vui!"
+      },
+      {
+       "en": "We're bringing some biscuits\nWe're bringing some biscuits\nYum! Yum! Yum!",
+       "vi": "Chúng mình mang theo bánh quy\nChúng mình mang theo bánh quy\nNgon! Ngon! Ngon!"
+      },
+      {
+       "en": "We're playing together\nWe're playing together\nHurrah! Hurrah! Hurrah!",
+       "vi": "Chúng mình cùng nhau chơi đùa\nChúng mình cùng nhau chơi đùa\nHoan hô! Hoan hô! Hoan hô!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "A Closer Look 2",
+   "title": "The present continuous",
+   "page": 29,
+   "summaryVi": "Học thì hiện tại tiếp diễn để nói việc đang xảy ra, và phân biệt với thì hiện tại đơn.",
+   "blocks": [
+    {
+     "kind": "box",
+     "label": "Remember! The present continuous",
+     "en": "We use the present continuous for actions happening now.\nExamples:\n– She's talking.\n– They're not talking.\nWe can use the present continuous with now, at present, or at the moment.\nExamples:\n– I'm doing my homework at present.\n– A: Are you reading now?\n  B: Yes, I am.",
+     "vi": "Chúng ta dùng thì hiện tại tiếp diễn cho những hành động đang xảy ra bây giờ.\nVí dụ:\n– Bạn ấy đang nói chuyện.\n– Họ không nói chuyện.\nCó thể dùng thì hiện tại tiếp diễn với now (bây giờ), at present (hiện giờ), at the moment (lúc này).\nVí dụ:\n– Hiện giờ mình đang làm bài tập về nhà.\n– A: Bây giờ bạn đang đọc sách à?\n  B: Ừ, đúng vậy."
+    },
+    {
+     "kind": "box",
+     "label": "Remember!",
+     "en": "When something often happens or is fixed, we use the present simple.\nWhen something is happening now, we use the present continuous.",
+     "vi": "Khi việc gì đó thường xảy ra hoặc cố định, ta dùng thì hiện tại đơn.\nKhi việc gì đó đang xảy ra bây giờ, ta dùng thì hiện tại tiếp diễn."
+    },
+    {
+     "kind": "dialogue",
+     "label": "5. GAME Charades – Example",
+     "lines": [
+      {
+       "sp": "A",
+       "en": "Are you dancing?",
+       "vi": "Bạn đang nhảy à?"
+      },
+      {
+       "sp": "B",
+       "en": "No, I'm not.",
+       "vi": "Không phải."
+      },
+      {
+       "sp": "C",
+       "en": "Are you looking for something?",
+       "vi": "Bạn đang tìm thứ gì đó à?"
+      },
+      {
+       "sp": "B",
+       "en": "Yes, I am.",
+       "vi": "Đúng rồi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "Communication",
+   "title": "Asking about appearance and personality",
+   "page": 31,
+   "summaryVi": "Học cách hỏi bạn thân trông thế nào và tính cách ra sao; đọc về mối liên hệ vui giữa ngày sinh và tính cách.",
+   "blocks": [
+    {
+     "kind": "dialogue",
+     "track": 19,
+     "label": "Everyday English – 1. Listen and read the dialogue between Linda and Mi. Pay attention to the highlighted questions.",
+     "lines": [
+      {
+       "sp": "Linda",
+       "en": "What does your best friend look like?",
+       "vi": "Bạn thân của cậu trông như thế nào?"
+      },
+      {
+       "sp": "Mi",
+       "en": "She's short with long black hair. She has bright brown eyes.",
+       "vi": "Bạn ấy thấp, tóc đen dài. Bạn ấy có đôi mắt nâu sáng."
+      },
+      {
+       "sp": "Linda",
+       "en": "What's she like?",
+       "vi": "Bạn ấy là người thế nào?"
+      },
+      {
+       "sp": "Mi",
+       "en": "She's very kind and creative.",
+       "vi": "Bạn ấy rất tốt bụng và sáng tạo."
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "Everyday English",
+     "en": "What does he / she look like? → appearance\nWhat's he / she like? → personality",
+     "vi": "What does he / she look like? → hỏi về ngoại hình (cao, thấp, tóc, mắt...)\nWhat's he / she like? → hỏi về tính cách (tốt bụng, vui tính...)"
+    },
+    {
+     "kind": "text",
+     "label": "3. Read about these students in 4Teen magazine.",
+     "paras": [
+      {
+       "en": "Vinh (Viet Nam, birthday 7/12): I live in Da Nang. At home, I can do my homework without my parents' help. At school, I like speaking English. I'm going to an English club now.",
+       "vi": "Vinh (Việt Nam, sinh ngày 7/12): Mình sống ở Đà Nẵng. Ở nhà, mình có thể tự làm bài tập mà không cần bố mẹ giúp. Ở trường, mình thích nói tiếng Anh. Bây giờ mình đang đi đến câu lạc bộ tiếng Anh."
+      },
+      {
+       "en": "John (England, birthday 26/2): I come from Cambridge. In my free time, I draw pictures and play the piano. I also help some old people near my house. I usually read to them at the weekend. Now I'm drawing in my garden.",
+       "vi": "John (Anh, sinh ngày 26/2): Mình đến từ Cambridge. Lúc rảnh, mình vẽ tranh và chơi đàn piano. Mình cũng giúp đỡ vài cụ già gần nhà. Mình thường đọc sách cho các cụ nghe vào cuối tuần. Bây giờ mình đang vẽ trong vườn."
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "label": "4. Read the descriptions below. Do you think they match the friends in 3?",
+     "items": [
+      {
+       "en": "21/3 – 19/4: confident, active",
+       "vi": "tự tin, năng động"
+      },
+      {
+       "en": "20/4 – 20/5: loving, hard-working",
+       "vi": "giàu tình thương, chăm chỉ"
+      },
+      {
+       "en": "21/5 – 21/6: active, friendly",
+       "vi": "năng động, thân thiện"
+      },
+      {
+       "en": "22/6 – 22/7: caring, clever",
+       "vi": "chu đáo, thông minh"
+      },
+      {
+       "en": "23/7 – 22/8: confident, creative",
+       "vi": "tự tin, sáng tạo"
+      },
+      {
+       "en": "23/8 – 22/9: careful, hard-working",
+       "vi": "cẩn thận, chăm chỉ"
+      },
+      {
+       "en": "23/9 – 23/10: creative, friendly",
+       "vi": "sáng tạo, thân thiện"
+      },
+      {
+       "en": "24/10 – 21/11: careful, funny",
+       "vi": "cẩn thận, vui tính"
+      },
+      {
+       "en": "22/11 – 21/12: clever, confident",
+       "vi": "thông minh, tự tin"
+      },
+      {
+       "en": "22/12 – 19/1: careful, hard-working",
+       "vi": "cẩn thận, chăm chỉ"
+      },
+      {
+       "en": "20/1 – 18/2: friendly, clever",
+       "vi": "thân thiện, thông minh"
+      },
+      {
+       "en": "19/2 – 20/3: kind, creative",
+       "vi": "tốt bụng, sáng tạo"
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "5. Share your opinion with the class. (Example)",
+     "en": "My birthday is ...\nIt's true that ...\nIt isn't true that ...",
+     "vi": "Sinh nhật của mình là ...\nĐúng là ...\nKhông đúng là ...\n(VD: Vinh sinh ngày 7/12 → clever, confident: đúng vì bạn ấy tự làm bài tập và thích nói tiếng Anh. John sinh 26/2 → kind, creative: đúng vì bạn ấy giúp người già và vẽ tranh.)"
+    }
+   ]
+  },
+  {
+   "sec": "Skills 1",
+   "title": "Reading about friends and summer camps",
+   "page": 32,
+   "summaryVi": "Đọc quảng cáo trại hè và email của Nam kể về những người bạn mới ở trại; nói về việc trại hè có phù hợp với các bạn không.",
+   "blocks": [
+    {
+     "kind": "text",
+     "label": "The Superb Summer Camp (advertisement)",
+     "paras": [
+      {
+       "en": "The Superb Summer Camp. A perfect present for kids aged between 10 and 15. – Games, sports, and activities of all types – Hands-on fun! – Arts and music – Creativity – Leadership – Life skills – Field trips. WHERE? Ba Vi Mountains 16-18 June. Call 84-3931-1111 Or visit us at www.superbsummercamp.com. ALL IN ENGLISH",
+       "vi": "Trại hè Tuyệt vời. Món quà hoàn hảo cho các bạn từ 10 đến 15 tuổi. – Trò chơi, thể thao và đủ loại hoạt động – Vui chơi thực hành! – Nghệ thuật và âm nhạc – Sáng tạo – Kỹ năng lãnh đạo – Kỹ năng sống – Các chuyến đi thực tế. Ở ĐÂU? Núi Ba Vì, 16–18 tháng 6. Gọi 84-3931-1111 hoặc truy cập www.superbsummercamp.com. HOÀN TOÀN BẰNG TIẾNG ANH"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "2. Email: My first day at the Superb Summer Camp (Friday 16th June)",
+     "paras": [
+      {
+       "en": "To: My parents <parents.nguyen@webmail.com>\nSubject: My first day at the Superb Summer Camp",
+       "vi": "Gửi: Bố mẹ\nTiêu đề: Ngày đầu tiên của con ở Trại hè Tuyệt vời"
+      },
+      {
+       "en": "Hi Mum and Dad,",
+       "vi": "Con chào bố mẹ,"
+      },
+      {
+       "en": "Here I am at the Superb Summer Camp. Mr Black asked us to write emails in English! Wow, everything here is in English!",
+       "vi": "Con đang ở Trại hè Tuyệt vời đây ạ. Thầy Black bảo chúng con viết email bằng tiếng Anh! Ôi, mọi thứ ở đây đều bằng tiếng Anh!"
+      },
+      {
+       "en": "I have some new friends: Jimmy, Phong, and Nhung. They're in the photo. Jimmy has blonde hair and blue eyes. He's clever and creative. He likes taking photos. Phong is the tall boy. He's sporty and plays basketball very well. Nhung has curly black hair. She's kind. She shared her lunch with me today.",
+       "vi": "Con có vài người bạn mới: Jimmy, Phong và Nhung. Các bạn ấy có trong ảnh. Jimmy có tóc vàng hoe và mắt xanh. Bạn ấy thông minh và sáng tạo. Bạn ấy thích chụp ảnh. Phong là cậu bạn cao. Bạn ấy mê thể thao và chơi bóng rổ rất giỏi. Nhung có mái tóc đen xoăn. Bạn ấy tốt bụng. Hôm nay bạn ấy đã chia sẻ bữa trưa với con."
+      },
+      {
+       "en": "We're having fun. Jimmy's taking photos of me. Phong's reading a comic book, and Nhung's playing the violin. I must go now.",
+       "vi": "Chúng con đang rất vui. Jimmy đang chụp ảnh con. Phong đang đọc truyện tranh, còn Nhung đang chơi đàn vi-ô-lông. Con phải đi bây giờ đây ạ."
+      },
+      {
+       "en": "Please write soon.\nLove,\nNam",
+       "vi": "Bố mẹ nhớ sớm viết thư cho con nhé.\nThương bố mẹ,\nNam"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "3. Speaking – Read about the three students. Is the Superb Summer Camp suitable for all of them?",
+     "paras": [
+      {
+       "en": "1. Mi is 12 years old. She likes drawing and writing stories. She's good at English. She's creative and friendly.",
+       "vi": "1. Mi 12 tuổi. Bạn ấy thích vẽ và viết truyện. Bạn ấy giỏi tiếng Anh. Bạn ấy sáng tạo và thân thiện."
+      },
+      {
+       "en": "2. An is 16 years old. He doesn't know English. He's funny and kind.",
+       "vi": "2. An 16 tuổi. Cậu ấy không biết tiếng Anh. Cậu ấy vui tính và tốt bụng."
+      },
+      {
+       "en": "3. Vy is 14 years old. She likes playing sports. Her English isn't very good. She's clever, but she isn't active.",
+       "vi": "3. Vy 14 tuổi. Bạn ấy thích chơi thể thao. Tiếng Anh của bạn ấy không tốt lắm. Bạn ấy thông minh nhưng không năng động."
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "4. Think about yourself. Do you want to go to this kind of camp? (Example)",
+     "en": "I want to go to this camp because I can speak English there.",
+     "vi": "Mình muốn đến trại này vì ở đó mình có thể nói tiếng Anh."
+    }
+   ]
+  },
+  {
+   "sec": "Skills 2",
+   "title": "Listening about best friends – Writing a diary entry",
+   "page": 33,
+   "summaryVi": "Nghe Mi và Minh kể về bạn thân; viết một trang nhật ký khoảng 50 từ về bạn thân của em.",
+   "blocks": [
+    {
+     "kind": "box",
+     "label": "1. What are the students doing in each picture?",
+     "en": "a. They're talking. / They're laughing.\nb. They're playing football.\nc. They're walking to school.",
+     "vi": "a. Hai bạn đang nói chuyện / đang cười.\nb. Hai bạn đang đá bóng.\nc. Hai bạn đang đi bộ đến trường."
+    },
+    {
+     "kind": "audio",
+     "track": 20,
+     "label": "2. Listen to Mi and Minh talking about their best friends. Look at the picture and say which one is Lan and which one is Chi.",
+     "noteVi": "Mi và Minh kể về bạn thân của mình: Lan và Chi. Trong tranh có một bạn tóc ngắn đội mũ lưỡi trai và một bạn tóc dài đen. Nghe kỹ phần tả tóc, mũi... để nói bạn nào là Lan, bạn nào là Chi."
+    },
+    {
+     "kind": "audio",
+     "track": 21,
+     "label": "3. Listen to the talk again. Fill each blank with a word / number you hear.",
+     "noteVi": "Nghe lại và điền từ/số: 1. Mi and Lan are studying in class ___. 2. Lan has short ___ hair and a small ___. 3. Lan is active and ___. 4. Chi's hair is long and black, and her nose is ___. 5. Chi is ___ to Minh."
+    },
+    {
+     "kind": "list",
+     "label": "4. Work in pairs. Ask and answer about your best friend. Use these notes to help you.",
+     "items": [
+      {
+       "en": "What's his / her name?",
+       "vi": "Bạn ấy tên là gì?"
+      },
+      {
+       "en": "What does he / she look like?",
+       "vi": "Bạn ấy trông như thế nào?"
+      },
+      {
+       "en": "What's he / she like?",
+       "vi": "Bạn ấy có tính cách thế nào?"
+      },
+      {
+       "en": "Why do you like him / her?",
+       "vi": "Vì sao em quý bạn ấy?"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "5. Write a diary entry of about 50 words about your best friend. (Model)",
+     "paras": [
+      {
+       "en": "Dear Diary,\nMy best friend is Lan. She is tall and slim. She has long black hair and big brown eyes. She is kind, clever and funny. She always helps me with my maths homework. I like her because she makes me laugh every day and she never gets angry.",
+       "vi": "Nhật ký thân mến,\nBạn thân nhất của mình là Lan. Bạn ấy cao và mảnh khảnh. Bạn ấy có mái tóc đen dài và đôi mắt nâu to. Bạn ấy tốt bụng, thông minh và vui tính. Bạn ấy luôn giúp mình làm bài tập toán. Mình quý bạn ấy vì ngày nào bạn ấy cũng làm mình cười và chẳng bao giờ giận dỗi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "Looking Back",
+   "title": "Looking Back",
+   "page": 34,
+   "summaryVi": "Ôn lại từ vựng tính cách, ngoại hình và thì hiện tại tiếp diễn / hiện tại đơn.",
+   "blocks": [
+    {
+     "kind": "list",
+     "label": "2. Answer questions about your classmates.",
+     "items": [
+      {
+       "en": "Who has long hair in your class?",
+       "vi": "Ai trong lớp em có tóc dài?"
+      },
+      {
+       "en": "Who has a small nose?",
+       "vi": "Ai có mũi nhỏ?"
+      },
+      {
+       "en": "Who has a round face?",
+       "vi": "Ai có khuôn mặt tròn?"
+      },
+      {
+       "en": "Does the classmate next to you have long hair?",
+       "vi": "Bạn ngồi cạnh em có tóc dài không?"
+      },
+      {
+       "en": "Does the classmate next to you have big eyes?",
+       "vi": "Bạn ngồi cạnh em có mắt to không?"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "3. This is my class during break time.",
+     "paras": [
+      {
+       "en": "This is my class during break time. Some boys are running around the class. Mi and Mai are talking. Nam and Phong aren't talking. They are drawing something. My teacher is in the classroom too. She isn't teaching. She's reading a book.",
+       "vi": "Đây là lớp mình vào giờ ra chơi. Vài bạn nam đang chạy quanh lớp. Mi và Mai đang nói chuyện. Nam và Phong không nói chuyện. Hai bạn ấy đang vẽ gì đó. Cô giáo mình cũng ở trong lớp. Cô không giảng bài. Cô đang đọc sách."
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "label": "Now I can ...",
+     "items": [
+      {
+       "en": "use the words for body parts, appearance and personality.",
+       "vi": "dùng từ chỉ bộ phận cơ thể, ngoại hình và tính cách."
+      },
+      {
+       "en": "pronounce the sounds /b/ and /p/ correctly.",
+       "vi": "phát âm đúng âm /b/ và /p/."
+      },
+      {
+       "en": "use the present continuous to talk about things happening now.",
+       "vi": "dùng thì hiện tại tiếp diễn để nói về việc đang xảy ra."
+      },
+      {
+       "en": "ask about appearance and personality.",
+       "vi": "hỏi về ngoại hình và tính cách."
+      },
+      {
+       "en": "read about friends and summer camps.",
+       "vi": "đọc về bạn bè và trại hè."
+      },
+      {
+       "en": "talk about friends and summer camps.",
+       "vi": "nói về bạn bè và trại hè."
+      },
+      {
+       "en": "listen about best friends.",
+       "vi": "nghe về những người bạn thân."
+      },
+      {
+       "en": "write a diary entry about my best friend.",
+       "vi": "viết nhật ký về bạn thân của mình."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "Project",
+   "title": "My class yearbook",
+   "page": 35,
+   "summaryVi": "Làm cuốn kỷ yếu của lớp: dán ảnh, phỏng vấn và viết đoạn tả ngoại hình, tính cách bạn ngồi cạnh.",
+   "blocks": [
+    {
+     "kind": "list",
+     "label": "How to make a class yearbook",
+     "items": [
+      {
+       "en": "1. Stick a photo / drawing of the friend sitting next to you on a large sheet of paper.",
+       "vi": "1. Dán ảnh / tranh vẽ người bạn ngồi cạnh em lên một tờ giấy lớn."
+      },
+      {
+       "en": "2. Interview your friend to find out about him / her (e.g. favourite subjects, favourite books, what he / she likes, etc.).",
+       "vi": "2. Phỏng vấn bạn để tìm hiểu về bạn ấy (VD: môn học yêu thích, sách yêu thích, bạn ấy thích gì...)."
+      },
+      {
+       "en": "3. Write a short description of your friend. Describe his / her appearance and personality. Add some information you have from the interview.",
+       "vi": "3. Viết một đoạn tả ngắn về bạn. Tả ngoại hình và tính cách. Thêm thông tin em có từ buổi phỏng vấn."
+      },
+      {
+       "en": "4. Decorate the page. Show it to your class and talk about it.",
+       "vi": "4. Trang trí trang giấy. Cho cả lớp xem và giới thiệu về nó."
+      },
+      {
+       "en": "5. Together make a class yearbook.",
+       "vi": "5. Cùng nhau làm một cuốn kỷ yếu của lớp."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "Model description",
+     "paras": [
+      {
+       "en": "Friends – Name: Hoa\nThis is Hoa. She is 11 years old. She is short and slim with long black hair. She has a round face and big eyes. She is friendly and hard-working. Her favourite subject is English and her favourite book is Doraemon. She likes drawing and playing badminton.",
+       "vi": "Bạn bè – Tên: Hoa\nĐây là Hoa. Bạn ấy 11 tuổi. Bạn ấy thấp, mảnh khảnh với mái tóc đen dài. Bạn ấy có khuôn mặt tròn và đôi mắt to. Bạn ấy thân thiện và chăm chỉ. Môn học yêu thích của bạn ấy là tiếng Anh và cuốn sách yêu thích là Đô-rê-mon. Bạn ấy thích vẽ và chơi cầu lông."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "src": "SGK",
+   "sec": "Getting Started – Bài 2",
+   "skill": "reading",
+   "title": "Fill the blanks with the words from the conversation.",
+   "titleVi": "Điền vào chỗ trống bằng các từ trong đoạn hội thoại.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "Phong and Nam are having a ___.",
+     "a": [
+      "picnic"
+     ],
+     "exp": "Phong: 'I love picnics!' – hai bạn đang đi dã ngoại."
+    },
+    {
+     "q": "4Teen is Phong's ___.",
+     "a": [
+      "favourite magazine"
+     ],
+     "exp": "Phong: '4Teen. It's my favourite magazine!'"
+    },
+    {
+     "q": "Phong and Nam see ___.",
+     "a": [
+      "Mai and someone",
+      "Mai and Chau",
+      "Mai and her friend"
+     ],
+     "exp": "Nam: 'Look! It's Mai. And she is with someone.'"
+    },
+    {
+     "q": "Chau has ___.",
+     "a": [
+      "glasses and long black hair"
+     ],
+     "exp": "Phong: 'She has glasses and long black hair.'"
+    },
+    {
+     "q": "Mai and Chau ___ the bookshop.",
+     "a": [
+      "are going to",
+      "'re going to"
+     ],
+     "exp": "Mai: 'We're going to the bookshop.'"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Getting Started – Bài 3",
+   "skill": "vocab",
+   "title": "Label the body parts with the words in the box. (1–5)",
+   "titleVi": "Gọi tên các bộ phận cơ thể (tranh 1–5): nối số trong tranh với từ.",
+   "type": "match",
+   "pairs": [
+    [
+     "Số 1 (mắt)",
+     "eye"
+    ],
+    [
+     "Số 2 (mũi)",
+     "nose"
+    ],
+    [
+     "Số 3 (vai)",
+     "shoulder"
+    ],
+    [
+     "Số 4 (bàn tay)",
+     "hand"
+    ],
+    [
+     "Số 5 (chân)",
+     "leg"
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Getting Started – Bài 3",
+   "skill": "vocab",
+   "title": "Label the body parts with the words in the box. (6–10)",
+   "titleVi": "Gọi tên các bộ phận cơ thể (tranh 6–10): nối số trong tranh với từ.",
+   "type": "match",
+   "pairs": [
+    [
+     "Số 6 (bàn chân)",
+     "foot"
+    ],
+    [
+     "Số 7 (cánh tay)",
+     "arm"
+    ],
+    [
+     "Số 8 (miệng)",
+     "mouth"
+    ],
+    [
+     "Số 9 (má)",
+     "cheek"
+    ],
+    [
+     "Số 10 (tóc)",
+     "hair"
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 1 – Bài 1",
+   "skill": "vocab",
+   "title": "Match the adjectives to the pictures.",
+   "titleVi": "Nối tính từ với bức tranh phù hợp.",
+   "type": "match",
+   "pairs": [
+    [
+     "hard-working",
+     "c. bạn gái ngồi học bài đến khuya"
+    ],
+    [
+     "confident",
+     "e. bạn gái đứng thuyết trình trước biểu đồ"
+    ],
+    [
+     "funny",
+     "d. chú hề mặc đồ sặc sỡ"
+    ],
+    [
+     "caring",
+     "a. mẹ đắp chăn cho con đang ngủ"
+    ],
+    [
+     "active",
+     "b. cậu bé nhảy cao vui vẻ"
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 1 – Bài 2",
+   "skill": "vocab",
+   "title": "Use the adjectives in the box to complete the sentences. Pay attention to the highlighted words / phrases.",
+   "titleVi": "Dùng tính từ trong khung hoàn thành câu. Chú ý các từ/cụm từ được tô màu.",
+   "type": "fill",
+   "bank": [
+    "careful",
+    "shy",
+    "creative",
+    "clever",
+    "kind",
+    "friendly"
+   ],
+   "items": [
+    {
+     "q": "Mina is very ___. She likes drawing pictures. She always has lots of new ideas.",
+     "a": [
+      "creative"
+     ],
+     "exp": "drawing pictures, new ideas → sáng tạo."
+    },
+    {
+     "q": "Nam is ___. He likes helping his friends.",
+     "a": [
+      "kind"
+     ],
+     "exp": "helping his friends → tốt bụng."
+    },
+    {
+     "q": "Minh Duc is ___. He likes meeting new people.",
+     "a": [
+      "friendly"
+     ],
+     "exp": "meeting new people → thân thiện."
+    },
+    {
+     "q": "Kim is very ___. She pays attention to what she's doing.",
+     "a": [
+      "careful"
+     ],
+     "exp": "pays attention → cẩn thận."
+    },
+    {
+     "q": "Mai is ___. She learns things quickly and easily.",
+     "a": [
+      "clever"
+     ],
+     "exp": "learns quickly and easily → thông minh."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 1",
+   "skill": "grammar",
+   "title": "Put the verbs in brackets in the present continuous.",
+   "titleVi": "Chia động từ trong ngoặc ở thì hiện tại tiếp diễn.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "Nam ___ a book now.",
+     "a": [
+      "is reading",
+      "'s reading"
+     ],
+     "exp": "Nam (số ít) → is + reading.",
+     "hint": "read"
+    },
+    {
+     "q": "They ___ football at the moment.",
+     "a": [
+      "are playing",
+      "'re playing"
+     ],
+     "exp": "They → are + playing.",
+     "hint": "play"
+    },
+    {
+     "q": "My sister ___ a sandwich at present.",
+     "a": [
+      "isn't making",
+      "is not making"
+     ],
+     "exp": "Phủ định: isn't + making (bỏ e).",
+     "hint": "not make"
+    },
+    {
+     "q": "I ___ to the supermarket at the moment.",
+     "a": [
+      "am going",
+      "'m going"
+     ],
+     "exp": "I → am + going.",
+     "hint": "go"
+    },
+    {
+     "q": "___ about their new friends?",
+     "a": [
+      "Are they talking"
+     ],
+     "exp": "Câu hỏi: Are + they + talking?",
+     "hint": "they / talk"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 2",
+   "skill": "grammar",
+   "title": "Look at the pictures. Write sentences like the example. Use positive or negative present continuous verbs.",
+   "titleVi": "Nhìn tranh, viết câu khẳng định hoặc phủ định ở thì hiện tại tiếp diễn. (Ví dụ: She's talking to Mai.)",
+   "type": "fill",
+   "items": [
+    {
+     "q": "Nam and Ba ___.",
+     "a": [
+      "aren't eating ice cream",
+      "are not eating ice cream"
+     ],
+     "exp": "Trong tranh hai bạn đang nói chuyện, không ăn kem → phủ định.",
+     "hint": "eat ice cream – tranh: hai bạn đang trò chuyện, tay không cầm kem"
+    },
+    {
+     "q": "Lan and Trang ___.",
+     "a": [
+      "are taking photos",
+      "'re taking photos"
+     ],
+     "exp": "Trong tranh hai bạn đang chụp ảnh.",
+     "hint": "take photos – tranh: hai bạn cầm máy ảnh"
+    },
+    {
+     "q": "Ha ___.",
+     "a": [
+      "is writing a letter",
+      "'s writing a letter"
+     ],
+     "exp": "Trong tranh Hà đang viết thư.",
+     "hint": "write a letter – tranh: bạn gái ngồi viết"
+    },
+    {
+     "q": "Duong and Hung ___.",
+     "a": [
+      "aren't playing badminton",
+      "are not playing badminton"
+     ],
+     "exp": "Trong tranh hai bạn đang đá bóng, không chơi cầu lông.",
+     "hint": "play badminton – tranh: hai bạn đá bóng"
+    },
+    {
+     "q": "Phong ___.",
+     "a": [
+      "isn't drawing a picture",
+      "is not drawing a picture"
+     ],
+     "exp": "Trong tranh Phong đang chạy, không vẽ tranh.",
+     "hint": "draw a picture – tranh: Phong đang chạy"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 3",
+   "skill": "grammar",
+   "title": "Work in pairs. Look at the pictures. Ask and answer.",
+   "titleVi": "Nhìn tranh, đặt câu hỏi ở thì hiện tại tiếp diễn (đáp án ngắn có trong phần giải thích).",
+   "type": "rewrite",
+   "items": [
+    {
+     "q": "A: your friend / swim? (tranh: cậu bạn đang bơi)",
+     "cue": "Is ...?",
+     "a": [
+      "Is your friend swimming?"
+     ],
+     "exp": "Trả lời: Yes, he is."
+    },
+    {
+     "q": "A: they / listen to music? (tranh: cả nhà đang ăn picnic)",
+     "cue": "Are ...?",
+     "a": [
+      "Are they listening to music?"
+     ],
+     "exp": "Trả lời: No, they aren't. They're having a picnic."
+    },
+    {
+     "q": "A: Mi / play the piano? (tranh: Mi đang tập võ)",
+     "cue": "Is ...?",
+     "a": [
+      "Is Mi playing the piano?"
+     ],
+     "exp": "Trả lời: No, she isn't. She's doing karate."
+    },
+    {
+     "q": "A: they / learn English? (tranh: hai bạn đang đọc sách tiếng Anh)",
+     "cue": "Are ...?",
+     "a": [
+      "Are they learning English?"
+     ],
+     "exp": "Trả lời: Yes, they are."
+    },
+    {
+     "q": "A: your friends / cycle to school? (tranh: ba bạn đang đi bộ)",
+     "cue": "Are ...?",
+     "a": [
+      "Are your friends cycling to school?"
+     ],
+     "exp": "Trả lời: No, they aren't. They're walking to school."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 3",
+   "skill": "grammar",
+   "title": "Look at the pictures. Choose the correct answer.",
+   "titleVi": "Nhìn tranh, chọn câu trả lời đúng.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Is your friend swimming? (tranh: cậu bạn đang bơi)",
+     "opts": [
+      "Yes, he is.",
+      "No, he isn't."
+     ],
+     "a": 0,
+     "exp": "Cậu bạn đang bơi."
+    },
+    {
+     "q": "Are they listening to music? (tranh: cả nhà đang ăn picnic)",
+     "opts": [
+      "Yes, they are.",
+      "No, they aren't."
+     ],
+     "a": 1,
+     "exp": "Họ đang dã ngoại, không nghe nhạc."
+    },
+    {
+     "q": "Is Mi playing the piano? (tranh: Mi đang tập võ)",
+     "opts": [
+      "Yes, she is.",
+      "No, she isn't."
+     ],
+     "a": 1,
+     "exp": "Mi đang tập võ."
+    },
+    {
+     "q": "Are they learning English? (tranh: hai bạn đọc sách English)",
+     "opts": [
+      "Yes, they are.",
+      "No, they aren't."
+     ],
+     "a": 0,
+     "exp": "Hai bạn đang học tiếng Anh."
+    },
+    {
+     "q": "Are your friends cycling to school? (tranh: ba bạn đi bộ)",
+     "opts": [
+      "Yes, they are.",
+      "No, they aren't."
+     ],
+     "a": 1,
+     "exp": "Các bạn đang đi bộ."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 4",
+   "skill": "grammar",
+   "title": "Put the verbs in brackets in the present simple or present continuous.",
+   "titleVi": "Chia động từ ở thì hiện tại đơn hoặc hiện tại tiếp diễn.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "My best friend ___ to school every day.",
+     "a": [
+      "doesn't walk",
+      "does not walk"
+     ],
+     "exp": "every day → hiện tại đơn, phủ định.",
+     "hint": "not walk"
+    },
+    {
+     "q": "My best friend doesn't walk to school every day. Sometimes she ___.",
+     "a": [
+      "cycles"
+     ],
+     "exp": "sometimes → hiện tại đơn, she → cycles.",
+     "hint": "cycle"
+    },
+    {
+     "q": "Look! What ___?",
+     "a": [
+      "is he playing"
+     ],
+     "exp": "Look! → tiếp diễn: What is he playing?",
+     "hint": "he / play"
+    },
+    {
+     "q": "___ in the library every afternoon?",
+     "a": [
+      "Do your friends study"
+     ],
+     "exp": "every afternoon → hiện tại đơn: Do + S + V?",
+     "hint": "your friends / study"
+    },
+    {
+     "q": "I ___ an email to my friend now.",
+     "a": [
+      "am writing",
+      "'m writing"
+     ],
+     "exp": "now → tiếp diễn.",
+     "hint": "write"
+    },
+    {
+     "q": "He ___ his homework now.",
+     "a": [
+      "isn't doing",
+      "is not doing"
+     ],
+     "exp": "now → tiếp diễn, phủ định.",
+     "hint": "not do"
+    },
+    {
+     "q": "He isn't doing his homework now. He ___.",
+     "a": [
+      "is reading",
+      "'s reading"
+     ],
+     "exp": "now → tiếp diễn.",
+     "hint": "read"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Skills 1 – Bài 1",
+   "skill": "reading",
+   "title": "Look at the advertisement above and answer the questions.",
+   "titleVi": "Đọc quảng cáo và trả lời câu hỏi.",
+   "type": "fill",
+   "passage": {
+    "title": "The Superb Summer Camp",
+    "en": "A perfect present for kids aged between 10 and 15. – Games, sports, and activities of all types – Hands-on fun! – Arts and music – Creativity – Leadership – Life skills – Field trips. WHERE? Ba Vi Mountains 16-18 June. ALL IN ENGLISH",
+    "vi": "Món quà hoàn hảo cho các bạn từ 10 đến 15 tuổi. – Trò chơi, thể thao, đủ loại hoạt động – Vui chơi thực hành – Nghệ thuật và âm nhạc – Sáng tạo – Lãnh đạo – Kỹ năng sống – Đi thực tế. Ở ĐÂU? Núi Ba Vì, 16–18/6. HOÀN TOÀN BẰNG TIẾNG ANH"
+   },
+   "items": [
+    {
+     "q": "Who is the Superb Summer Camp for? – It's for kids aged between ___.",
+     "a": [
+      "10 and 15",
+      "ten and fifteen"
+     ],
+     "exp": "'A perfect present for kids aged between 10 and 15.'"
+    },
+    {
+     "q": "What can people do at this summer camp? – They can play games and sports, do arts and music, learn life skills and go on ___.",
+     "a": [
+      "field trips"
+     ],
+     "exp": "Quảng cáo có 'Field trips'."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Skills 1 – Bài 2",
+   "skill": "reading",
+   "title": "Read the text and write T (True) or F (False). Correct the false statements.",
+   "titleVi": "Đọc email và chọn Đúng (T) hay Sai (F).",
+   "type": "tf",
+   "passage": {
+    "title": "My first day at the Superb Summer Camp",
+    "en": "Hi Mum and Dad,\nHere I am at the Superb Summer Camp. Mr Black asked us to write emails in English! Wow, everything here is in English!\nI have some new friends: Jimmy, Phong, and Nhung. They're in the photo. Jimmy has blonde hair and blue eyes. He's clever and creative. He likes taking photos. Phong is the tall boy. He's sporty and plays basketball very well. Nhung has curly black hair. She's kind. She shared her lunch with me today.\nWe're having fun. Jimmy's taking photos of me. Phong's reading a comic book, and Nhung's playing the violin. I must go now.\nPlease write soon.\nLove,\nNam",
+    "vi": "Con chào bố mẹ,\nCon đang ở Trại hè Tuyệt vời đây ạ. Thầy Black bảo chúng con viết email bằng tiếng Anh! Ôi, mọi thứ ở đây đều bằng tiếng Anh!\nCon có vài người bạn mới: Jimmy, Phong và Nhung. Jimmy có tóc vàng hoe và mắt xanh. Bạn ấy thông minh và sáng tạo. Bạn ấy thích chụp ảnh. Phong là cậu bạn cao. Bạn ấy mê thể thao và chơi bóng rổ rất giỏi. Nhung có mái tóc đen xoăn. Bạn ấy tốt bụng. Hôm nay bạn ấy chia sẻ bữa trưa với con.\nChúng con đang rất vui. Jimmy đang chụp ảnh con. Phong đang đọc truyện tranh, còn Nhung đang chơi vi-ô-lông. Con phải đi đây ạ.\nBố mẹ nhớ sớm viết thư nhé.\nThương bố mẹ,\nNam"
+   },
+   "items": [
+    {
+     "q": "The children can speak Vietnamese at the camp.",
+     "a": false,
+     "exp": "Sai – everything here is in English (mọi thứ đều bằng tiếng Anh)."
+    },
+    {
+     "q": "Nam has four new friends.",
+     "a": false,
+     "exp": "Sai – Nam có ba bạn mới: Jimmy, Phong và Nhung."
+    },
+    {
+     "q": "Phong likes taking photos.",
+     "a": false,
+     "exp": "Sai – Jimmy mới là người thích chụp ảnh."
+    },
+    {
+     "q": "Nam thinks Nhung is kind.",
+     "a": true,
+     "exp": "'Nhung has curly black hair. She's kind.'"
+    },
+    {
+     "q": "Phong is tall and sporty.",
+     "a": true,
+     "exp": "'Phong is the tall boy. He's sporty...'"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Skills 1 – Bài 3",
+   "skill": "speaking",
+   "title": "Is the Superb Summer Camp suitable for all of them? Why or Why not?",
+   "titleVi": "Trại hè có phù hợp với từng bạn không? (Trại dành cho 10–15 tuổi, hoàn toàn bằng tiếng Anh, nhiều hoạt động.)",
+   "type": "tf",
+   "items": [
+    {
+     "q": "The camp is suitable for Mi.",
+     "a": true,
+     "exp": "Mi 12 tuổi, giỏi tiếng Anh, sáng tạo và thân thiện → rất phù hợp."
+    },
+    {
+     "q": "The camp is suitable for An.",
+     "a": false,
+     "exp": "An 16 tuổi (quá 15) và không biết tiếng Anh → không phù hợp."
+    },
+    {
+     "q": "The camp is a good choice for Vy.",
+     "a": false,
+     "exp": "Vy đúng tuổi nhưng tiếng Anh chưa tốt và không năng động, mà trại toàn tiếng Anh và nhiều hoạt động → chưa phù hợp lắm."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Communication / Skills 1 – Bài 4",
+   "skill": "speaking",
+   "title": "Talk about your best friend and the summer camp.",
+   "titleVi": "Nói về bạn thân của em và về trại hè.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "Ask a classmate about his / her best friend. Use: What does he / she look like? What's he / she like?",
+     "model": [
+      {
+       "en": "A: What does your best friend look like?",
+       "vi": "A: Bạn thân của bạn trông thế nào?"
+      },
+      {
+       "en": "B: He's tall with short black hair. He has big eyes.",
+       "vi": "B: Cậu ấy cao, tóc đen ngắn. Cậu ấy có đôi mắt to."
+      },
+      {
+       "en": "A: What's he like?",
+       "vi": "A: Cậu ấy là người thế nào?"
+      },
+      {
+       "en": "B: He's funny and hard-working.",
+       "vi": "B: Cậu ấy vui tính và chăm chỉ."
+      }
+     ],
+     "tipVi": "Câu hỏi 1 hỏi ngoại hình (tall, short, hair, eyes), câu 2 hỏi tính cách (kind, funny...)."
+    },
+    {
+     "q": "Do you want to go to the Superb Summer Camp? Why or why not?",
+     "model": [
+      {
+       "en": "I want to go to this camp because I can speak English there.",
+       "vi": "Mình muốn đến trại này vì ở đó mình có thể nói tiếng Anh."
+      },
+      {
+       "en": "I also like arts and music, and I want to make new friends.",
+       "vi": "Mình cũng thích nghệ thuật, âm nhạc và muốn có thêm bạn mới."
+      }
+     ],
+     "tipVi": "Dùng because để nêu lý do."
+    },
+    {
+     "q": "Read the birthday descriptions in Communication 4. Share your opinion.",
+     "model": [
+      {
+       "en": "My birthday is 15/5. The magazine says I am loving and hard-working.",
+       "vi": "Sinh nhật mình là 15/5. Tạp chí nói mình giàu tình thương và chăm chỉ."
+      },
+      {
+       "en": "It's true that I am hard-working. It isn't true that I am ... ",
+       "vi": "Đúng là mình chăm chỉ. Không đúng là mình ..."
+      }
+     ],
+     "tipVi": "Tìm khoảng ngày sinh của em trong bảng."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Skills 2 – Bài 5",
+   "skill": "writing",
+   "title": "Write a diary entry of about 50 words about your best friend.",
+   "titleVi": "Viết một trang nhật ký khoảng 50 từ về bạn thân của em.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "Dear Diary, My best friend is ... I like ... because ...",
+     "model": [
+      {
+       "en": "Dear Diary,",
+       "vi": "Nhật ký thân mến,"
+      },
+      {
+       "en": "My best friend is Minh. He is tall and sporty. He has short black hair and small eyes.",
+       "vi": "Bạn thân của mình là Minh. Cậu ấy cao và mê thể thao. Cậu ấy có tóc đen ngắn và mắt nhỏ."
+      },
+      {
+       "en": "He is kind and funny. He always tells jokes.",
+       "vi": "Cậu ấy tốt bụng và vui tính. Cậu ấy luôn kể chuyện cười."
+      },
+      {
+       "en": "I like him because he helps me with my homework and we play football together.",
+       "vi": "Mình quý cậu ấy vì cậu ấy giúp mình làm bài tập và tụi mình cùng đá bóng."
+      }
+     ],
+     "tipVi": "Trả lời 4 câu hỏi: tên – ngoại hình – tính cách – vì sao em quý bạn ấy."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 1",
+   "skill": "vocab",
+   "title": "Choose the correct answer A, B, or C.",
+   "titleVi": "Chọn đáp án đúng A, B hoặc C.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Nick is very ___. He makes everyone laugh!",
+     "opts": [
+      "confident",
+      "funny",
+      "active"
+     ],
+     "a": 1,
+     "exp": "makes everyone laugh → vui tính (funny)."
+    },
+    {
+     "q": "My sister always does her homework before class. She's very ___.",
+     "opts": [
+      "hard-working",
+      "creative",
+      "careful"
+     ],
+     "a": 0,
+     "exp": "luôn làm bài tập trước giờ học → chăm chỉ."
+    },
+    {
+     "q": "Mi is ___. She helps me with my homework.",
+     "opts": [
+      "hard-working",
+      "friendly",
+      "kind"
+     ],
+     "a": 2,
+     "exp": "giúp mình làm bài tập → tốt bụng."
+    },
+    {
+     "q": "He is a ___ person. He cares about everybody.",
+     "opts": [
+      "caring",
+      "friendly",
+      "clever"
+     ],
+     "a": 0,
+     "exp": "cares about everybody → chu đáo (caring)."
+    },
+    {
+     "q": "My best friend is very ___. She likes doing activities.",
+     "opts": [
+      "creative",
+      "clever",
+      "active"
+     ],
+     "a": 2,
+     "exp": "likes doing activities → năng động (active)."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 3",
+   "skill": "grammar",
+   "title": "Put the verbs in brackets in the present continuous.",
+   "titleVi": "Chia động từ trong ngoặc ở thì hiện tại tiếp diễn.",
+   "type": "fill",
+   "passage": {
+    "title": "Break time",
+    "en": "This is my class during break time. Some boys (1. run) ___ around the class. Mi and Mai (2. talk) ___. Nam and Phong (3. not talk) ___. They (4. draw) ___ something. My teacher is in the classroom too. She (5. not teach) ___. She's reading a book.",
+    "vi": "Đây là lớp mình vào giờ ra chơi. Vài bạn nam (1. chạy) quanh lớp. Mi và Mai (2. nói chuyện). Nam và Phong (3. không nói chuyện). Hai bạn (4. vẽ) gì đó. Cô giáo cũng ở trong lớp. Cô (5. không giảng bài). Cô đang đọc sách."
+   },
+   "items": [
+    {
+     "q": "Some boys ___ around the class.",
+     "a": [
+      "are running",
+      "'re running"
+     ],
+     "exp": "run → running (gấp đôi n).",
+     "hint": "run"
+    },
+    {
+     "q": "Mi and Mai ___.",
+     "a": [
+      "are talking",
+      "'re talking"
+     ],
+     "exp": "Mi and Mai (số nhiều) → are.",
+     "hint": "talk"
+    },
+    {
+     "q": "Nam and Phong ___.",
+     "a": [
+      "aren't talking",
+      "are not talking"
+     ],
+     "exp": "Phủ định số nhiều → aren't.",
+     "hint": "not talk"
+    },
+    {
+     "q": "They ___ something.",
+     "a": [
+      "are drawing",
+      "'re drawing"
+     ],
+     "exp": "They → are drawing.",
+     "hint": "draw"
+    },
+    {
+     "q": "She ___. She's reading a book.",
+     "a": [
+      "isn't teaching",
+      "is not teaching"
+     ],
+     "exp": "She → isn't teaching.",
+     "hint": "not teach"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 4",
+   "skill": "grammar",
+   "title": "Put the verbs in brackets in the present simple or present continuous.",
+   "titleVi": "Chia động từ ở thì hiện tại đơn hoặc hiện tại tiếp diễn.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "A: What ___?",
+     "a": [
+      "are you doing"
+     ],
+     "exp": "Hỏi việc đang làm → What are you doing?",
+     "hint": "you / do"
+    },
+    {
+     "q": "B: I ___ an email to my friend.",
+     "a": [
+      "am writing",
+      "'m writing"
+     ],
+     "exp": "Đang viết → am writing.",
+     "hint": "write"
+    },
+    {
+     "q": "A: Mai usually ___ to school.",
+     "a": [
+      "cycles"
+     ],
+     "exp": "usually → hiện tại đơn.",
+     "hint": "cycle"
+    },
+    {
+     "q": "B: Really? I ___.",
+     "a": [
+      "don't cycle",
+      "do not cycle"
+     ],
+     "exp": "Thói quen → hiện tại đơn, phủ định.",
+     "hint": "not cycle"
+    },
+    {
+     "q": "B: I ___ every day.",
+     "a": [
+      "walk"
+     ],
+     "exp": "every day → hiện tại đơn.",
+     "hint": "walk"
+    },
+    {
+     "q": "A: Where is Phong? ___ his homework?",
+     "a": [
+      "Is he doing"
+     ],
+     "exp": "Hỏi việc đang làm → Is he doing...?",
+     "hint": "he / do"
+    },
+    {
+     "q": "B: No, he ___ a book in the living room.",
+     "a": [
+      "is reading",
+      "'s reading"
+     ],
+     "exp": "Đang đọc → is reading.",
+     "hint": "read"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Project",
+   "skill": "speaking",
+   "title": "My class yearbook: describe the friend sitting next to you.",
+   "titleVi": "Kỷ yếu lớp: viết và giới thiệu về bạn ngồi cạnh em.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "Describe your friend's appearance and personality. Add information from your interview.",
+     "model": [
+      {
+       "en": "This is Hoa. She is short and slim with long black hair.",
+       "vi": "Đây là Hoa. Bạn ấy thấp, mảnh khảnh với mái tóc đen dài."
+      },
+      {
+       "en": "She is friendly and hard-working.",
+       "vi": "Bạn ấy thân thiện và chăm chỉ."
+      },
+      {
+       "en": "Her favourite subject is English. She likes drawing.",
+       "vi": "Môn yêu thích của bạn ấy là tiếng Anh. Bạn ấy thích vẽ."
+      }
+     ],
+     "tipVi": "Phỏng vấn trước: favourite subjects, favourite books, what he / she likes."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT A – Bài 1",
+   "skill": "pron",
+   "title": "What can you see? Label the pictures (They all begin with p or b). Then read the words aloud.",
+   "titleVi": "Gọi tên tranh (tất cả bắt đầu bằng p hoặc b) rồi đọc to.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "___ (cái bút mực)",
+     "a": [
+      "pen"
+     ],
+     "exp": "",
+     "hint": "p..."
+    },
+    {
+     "q": "___ (quyển sách)",
+     "a": [
+      "book"
+     ],
+     "exp": "",
+     "hint": "b..."
+    },
+    {
+     "q": "___ (em bé)",
+     "a": [
+      "baby"
+     ],
+     "exp": "",
+     "hint": "b..."
+    },
+    {
+     "q": "___ (con lợn)",
+     "a": [
+      "pig"
+     ],
+     "exp": "",
+     "hint": "p..."
+    },
+    {
+     "q": "___ (con ong)",
+     "a": [
+      "bee"
+     ],
+     "exp": "",
+     "hint": "b..."
+    },
+    {
+     "q": "___ (quả bóng)",
+     "a": [
+      "ball"
+     ],
+     "exp": "",
+     "hint": "b..."
+    },
+    {
+     "q": "___ (bức ảnh/tranh)",
+     "a": [
+      "picture"
+     ],
+     "exp": "",
+     "hint": "p..."
+    },
+    {
+     "q": "___ (cái giường)",
+     "a": [
+      "bed"
+     ],
+     "exp": "",
+     "hint": "b..."
+    },
+    {
+     "q": "___ (bánh pizza)",
+     "a": [
+      "pizza"
+     ],
+     "exp": "",
+     "hint": "p..."
+    },
+    {
+     "q": "___ (hạt đậu Hà Lan)",
+     "a": [
+      "peas"
+     ],
+     "exp": "",
+     "hint": "p..."
+    },
+    {
+     "q": "___ (xe buýt)",
+     "a": [
+      "bus"
+     ],
+     "exp": "",
+     "hint": "b..."
+    },
+    {
+     "q": "___ (đàn piano)",
+     "a": [
+      "piano"
+     ],
+     "exp": "",
+     "hint": "p..."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT A – Bài 2",
+   "skill": "pron",
+   "title": "Practise these tongue twisters.",
+   "titleVi": "Luyện đọc các câu nói líu lưỡi.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "Plain bun, plum bun, bun without plum.",
+     "model": [
+      {
+       "en": "Plain bun, plum bun, bun without plum.",
+       "vi": "Bánh bao không nhân, bánh bao mận, bánh bao không có mận."
+      }
+     ],
+     "tipVi": "Bật hơi mạnh ở /p/, cổ rung ở /b/."
+    },
+    {
+     "q": "The big bug bit the big bear. The big bear bit the big bug back!",
+     "model": [
+      {
+       "en": "The big bug bit the big bear. The big bear bit the big bug back!",
+       "vi": "Con bọ to cắn chú gấu to. Chú gấu to cắn lại con bọ to!"
+      }
+     ],
+     "tipVi": "Đọc chậm trước, rồi nhanh dần."
+    },
+    {
+     "q": "Picky people pick plain peanut butter. Plain peanut butter is the peanut butter picky people pick.",
+     "model": [
+      {
+       "en": "Picky people pick plain peanut butter. Plain peanut butter is the peanut butter picky people pick.",
+       "vi": "Người kén chọn chọn bơ đậu phộng loại thường. Bơ đậu phộng thường là loại bơ mà người kén chọn chọn."
+      }
+     ],
+     "tipVi": "Chú ý bật hơi ở mỗi âm /p/."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 1",
+   "skill": "vocab",
+   "title": "Complete the table with the words in the box. Some words may belong to more than one column.",
+   "titleVi": "Xếp từ vào nhóm: bộ phận cơ thể (dùng với has), từ chỉ tả bộ phận cơ thể (has long hair), từ dùng được cả hai (has big eyes / is big), từ chỉ tả người (is tall).",
+   "type": "sort",
+   "groups": [
+    "Parts of the body (has)",
+    "Only describing parts of the body (has)",
+    "Both: has ... / is ...",
+    "Only describing the person (is)"
+   ],
+   "items": [
+    [
+     "arms",
+     "Parts of the body (has)"
+    ],
+    [
+     "legs",
+     "Parts of the body (has)"
+    ],
+    [
+     "shoulders",
+     "Parts of the body (has)"
+    ],
+    [
+     "hands",
+     "Parts of the body (has)"
+    ],
+    [
+     "eyes",
+     "Parts of the body (has)"
+    ],
+    [
+     "feet",
+     "Parts of the body (has)"
+    ],
+    [
+     "ears",
+     "Parts of the body (has)"
+    ],
+    [
+     "hair",
+     "Parts of the body (has)"
+    ],
+    [
+     "head",
+     "Parts of the body (has)"
+    ],
+    [
+     "long",
+     "Only describing parts of the body (has)"
+    ],
+    [
+     "big",
+     "Both: has ... / is ..."
+    ],
+    [
+     "small",
+     "Both: has ... / is ..."
+    ],
+    [
+     "short",
+     "Both: has ... / is ..."
+    ],
+    [
+     "slim",
+     "Both: has ... / is ..."
+    ],
+    [
+     "fast",
+     "Only describing the person (is)"
+    ],
+    [
+     "cute",
+     "Only describing the person (is)"
+    ],
+    [
+     "strong",
+     "Only describing the person (is)"
+    ],
+    [
+     "weak",
+     "Only describing the person (is)"
+    ],
+    [
+     "smart",
+     "Only describing the person (is)"
+    ],
+    [
+     "tall",
+     "Only describing the person (is)"
+    ],
+    [
+     "sporty",
+     "Only describing the person (is)"
+    ]
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 2",
+   "skill": "vocab",
+   "title": "Read the definition and find an adjective to fill each gap. The first letter of each adjective is given.",
+   "titleVi": "Đọc định nghĩa và tìm tính từ phù hợp (đã cho chữ cái đầu).",
+   "type": "fill",
+   "items": [
+    {
+     "q": "This person gives a lot of attention to what he / she is doing so that he / she does not have an accident, make a mistake, or damage something. → c___",
+     "a": [
+      "careful"
+     ],
+     "exp": "Cẩn thận.",
+     "hint": "c"
+    },
+    {
+     "q": "This person has original and unusual ideas. → c___",
+     "a": [
+      "creative"
+     ],
+     "exp": "Sáng tạo.",
+     "hint": "c"
+    },
+    {
+     "q": "This person is generous, helpful and thinking about other people's feelings. → k___",
+     "a": [
+      "kind"
+     ],
+     "exp": "Tốt bụng.",
+     "hint": "k"
+    },
+    {
+     "q": "This person shows a lot of love towards other people. → l___",
+     "a": [
+      "loving"
+     ],
+     "exp": "Giàu tình thương.",
+     "hint": "l"
+    },
+    {
+     "q": "This person always does a lot of work. → h___",
+     "a": [
+      "hard-working"
+     ],
+     "exp": "Chăm chỉ.",
+     "hint": "h"
+    },
+    {
+     "q": "This person is nervous and uncomfortable with other people. → s___",
+     "a": [
+      "shy"
+     ],
+     "exp": "Nhút nhát.",
+     "hint": "s"
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 3",
+   "skill": "vocab",
+   "title": "Complete the following sentences with the adjectives in 2.",
+   "titleVi": "Hoàn thành câu với các tính từ ở bài 2. (Câu 1 là ví dụ: They are always hard-working at school.)",
+   "type": "fill",
+   "bank": [
+    "careful",
+    "creative",
+    "kind",
+    "loving",
+    "shy"
+   ],
+   "items": [
+    {
+     "q": "That's a ___ designer. She has a lot of new ideas.",
+     "a": [
+      "creative"
+     ],
+     "exp": "new ideas → sáng tạo."
+    },
+    {
+     "q": "Peter is so ___. He often checks his writing twice before giving it to the teacher.",
+     "a": [
+      "careful"
+     ],
+     "exp": "kiểm tra hai lần → cẩn thận."
+    },
+    {
+     "q": "Children are usually ___ with people they don't know.",
+     "a": [
+      "shy"
+     ],
+     "exp": "ngại người lạ → nhút nhát."
+    },
+    {
+     "q": "Our teacher is very ___. She is always ready to help us.",
+     "a": [
+      "kind"
+     ],
+     "exp": "luôn sẵn lòng giúp đỡ → tốt bụng."
+    },
+    {
+     "q": "He loves his family a lot. He's a ___ child.",
+     "a": [
+      "loving"
+     ],
+     "exp": "yêu gia đình → giàu tình thương."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 4",
+   "skill": "grammar",
+   "title": "Put the verbs in brackets into the present continuous.",
+   "titleVi": "Chia động từ trong ngoặc ở thì hiện tại tiếp diễn.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "Could you call back? She ___ her dog out for a walk.",
+     "a": [
+      "is taking",
+      "'s taking"
+     ],
+     "exp": "take → taking.",
+     "hint": "take"
+    },
+    {
+     "q": "– Where's Lisa? – She ___ Mum in the kitchen.",
+     "a": [
+      "is helping",
+      "'s helping"
+     ],
+     "exp": "",
+     "hint": "help"
+    },
+    {
+     "q": "Listen! Someone ___ at the door.",
+     "a": [
+      "is knocking",
+      "'s knocking"
+     ],
+     "exp": "Listen! → tiếp diễn.",
+     "hint": "knock"
+    },
+    {
+     "q": "– ___ your homework? – No, I'm not.",
+     "a": [
+      "Are you doing"
+     ],
+     "exp": "Câu hỏi: Are you doing...?",
+     "hint": "you / do"
+    },
+    {
+     "q": "– No, I'm not. I ___ a letter to my parents.",
+     "a": [
+      "am writing",
+      "'m writing"
+     ],
+     "exp": "write → writing.",
+     "hint": "write"
+    },
+    {
+     "q": "– Who ___ about? – His best friend.",
+     "a": [
+      "is he talking"
+     ],
+     "exp": "Who + is + he + talking about?",
+     "hint": "he / talk"
+    },
+    {
+     "q": "– ___ books in the library? – Yes, they are.",
+     "a": [
+      "Are they reading"
+     ],
+     "exp": "Are + they + reading?",
+     "hint": "they / read"
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 5",
+   "skill": "grammar",
+   "title": "Put the verbs in brackets into the present simple or present continuous.",
+   "titleVi": "Chia động từ ở thì hiện tại đơn hoặc hiện tại tiếp diễn.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "This ___ my best friend, Nam.",
+     "a": [
+      "is"
+     ],
+     "exp": "Giới thiệu → hiện tại đơn.",
+     "hint": "be"
+    },
+    {
+     "q": "He ___ a T-shirt and shorts today.",
+     "a": [
+      "is wearing",
+      "'s wearing"
+     ],
+     "exp": "today, mô tả lúc này → tiếp diễn.",
+     "hint": "wear"
+    },
+    {
+     "q": "Look! He ___ football now.",
+     "a": [
+      "is playing",
+      "'s playing"
+     ],
+     "exp": "Look!, now → tiếp diễn.",
+     "hint": "play"
+    },
+    {
+     "q": "He ___ eating apples.",
+     "a": [
+      "likes"
+     ],
+     "exp": "like là động từ chỉ sở thích → hiện tại đơn.",
+     "hint": "like"
+    },
+    {
+     "q": "Apples ___ good for our health.",
+     "a": [
+      "are"
+     ],
+     "exp": "Sự thật → hiện tại đơn.",
+     "hint": "be"
+    },
+    {
+     "q": "Now he ___ at me ...",
+     "a": [
+      "is looking",
+      "'s looking"
+     ],
+     "exp": "now → tiếp diễn.",
+     "hint": "look"
+    },
+    {
+     "q": "Now he is looking at me and ___ at me.",
+     "a": [
+      "is smiling",
+      "smiling"
+     ],
+     "exp": "now → tiếp diễn (có thể lược is).",
+     "hint": "smile"
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT B – Bài 6",
+   "skill": "grammar",
+   "title": "Make sentences, using the words / phrases given and the present continuous.",
+   "titleVi": "Viết câu hoàn chỉnh ở thì hiện tại tiếp diễn từ gợi ý.",
+   "type": "rewrite",
+   "items": [
+    {
+     "q": "Our grandparents / watch / TV / in / living room.",
+     "cue": "Our grandparents ...",
+     "a": [
+      "Our grandparents are watching TV in the living room."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "My sister / swim / in / pool / now.",
+     "cue": "My sister ...",
+     "a": [
+      "My sister is swimming in the pool now."
+     ],
+     "exp": "swim → swimming."
+    },
+    {
+     "q": "My best friend / not learn / English / moment.",
+     "cue": "My best friend ...",
+     "a": [
+      "My best friend isn't learning English at the moment.",
+      "My best friend is not learning English at the moment."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "I / not read / ; I / listen / music.",
+     "cue": "I ...",
+     "a": [
+      "I'm not reading; I'm listening to music.",
+      "I am not reading; I am listening to music.",
+      "I'm not reading. I'm listening to music."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "We / cook / dinner / in / kitchen / present.",
+     "cue": "We ...",
+     "a": [
+      "We are cooking dinner in the kitchen at present.",
+      "We're cooking dinner in the kitchen at present."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "What / you / do? I / write / poem.",
+     "cue": "What ...",
+     "a": [
+      "What are you doing? I am writing a poem.",
+      "What are you doing? I'm writing a poem."
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT C – Bài 1",
+   "skill": "speaking",
+   "title": "Use the given words / phrases below to make a conversation between two friends. Make necessary changes and add some words.",
+   "titleVi": "Dùng từ gợi ý viết thành đoạn hội thoại hoàn chỉnh giữa Mi và Maya.",
+   "type": "rewrite",
+   "items": [
+    {
+     "q": "Mi: What / your sister / look like?",
+     "cue": "What ...?",
+     "a": [
+      "What does your sister look like?"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Maya: She / tall / thin / with / long / black hair.",
+     "cue": "She ...",
+     "a": [
+      "She's tall and thin with long black hair.",
+      "She is tall and thin with long black hair."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Mi: What / she / like?",
+     "cue": "What ...?",
+     "a": [
+      "What's she like?",
+      "What is she like?"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Maya: She / friendly / hard-working. What / about / brother?",
+     "cue": "She ...",
+     "a": [
+      "She's friendly and hard-working. What about your brother?",
+      "She is friendly and hard-working. What about your brother?"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Mi: He / caring / patient. He / love / me / a lot.",
+     "cue": "He ...",
+     "a": [
+      "He's caring and patient. He loves me a lot.",
+      "He is caring and patient. He loves me a lot."
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT C – Bài 2, 3",
+   "skill": "speaking",
+   "title": "Look at the picture. Describe what the students are doing. / Describe one of your friends or family members.",
+   "titleVi": "Tả các bạn trong tranh đang làm gì; tả một người bạn/người thân và nói vì sao người ấy đặc biệt với em.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "Describe what the students are doing.",
+     "model": [
+      {
+       "en": "Chau is reading.",
+       "vi": "Châu đang đọc sách."
+      },
+      {
+       "en": "Mi and Lan are talking.",
+       "vi": "Mi và Lan đang nói chuyện."
+      },
+      {
+       "en": "Binh is painting a picture.",
+       "vi": "Bình đang vẽ tranh."
+      },
+      {
+       "en": "Phong and Nick are running.",
+       "vi": "Phong và Nick đang chạy."
+      },
+      {
+       "en": "Nam is writing on the board.",
+       "vi": "Nam đang viết lên bảng."
+      }
+     ],
+     "tipVi": "Dùng is/are + V-ing."
+    },
+    {
+     "q": "Describe one of your friends or family members. Say why he / she is special to you.",
+     "model": [
+      {
+       "en": "My mum is tall and slim with long hair.",
+       "vi": "Mẹ mình cao, mảnh khảnh, tóc dài."
+      },
+      {
+       "en": "She is caring and patient.",
+       "vi": "Mẹ chu đáo và kiên nhẫn."
+      },
+      {
+       "en": "She is special to me because she always listens to me.",
+       "vi": "Mẹ đặc biệt với mình vì mẹ luôn lắng nghe mình."
+      }
+     ],
+     "tipVi": "Tả ngoại hình → tính cách → lý do."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT D – Bài 1",
+   "skill": "reading",
+   "title": "Fill each blank with a suitable word from the box.",
+   "titleVi": "Điền từ thích hợp trong khung vào chỗ trống.",
+   "type": "fill",
+   "bank": [
+    "funny",
+    "is",
+    "kind",
+    "time",
+    "cook",
+    "hair"
+   ],
+   "passage": {
+    "title": "My grandma",
+    "en": "My grandma is my best friend. She is my father's mother. This year, she (1) ___ 70 years old. She has a round face with long, white (2) ___. She teaches me to wash the dishes and (3) ___ dinner. She is (4) ___ to other people. She helps them when she can. She is (5) ___, too. She makes me laugh all the (6) ___. I love her so much.",
+    "vi": "Bà là người bạn thân nhất của mình. Bà là mẹ của bố. Năm nay bà 70 tuổi. Bà có khuôn mặt tròn với mái tóc dài bạc trắng. Bà dạy mình rửa bát và nấu bữa tối. Bà tốt bụng với mọi người. Bà giúp họ khi có thể. Bà cũng rất vui tính. Bà làm mình cười suốt. Mình yêu bà lắm."
+   },
+   "items": [
+    {
+     "q": "This year, she ___ 70 years old.",
+     "a": [
+      "is"
+     ],
+     "exp": "Tuổi dùng be: she is 70."
+    },
+    {
+     "q": "She has a round face with long, white ___.",
+     "a": [
+      "hair"
+     ],
+     "exp": "long, white hair: tóc dài bạc trắng."
+    },
+    {
+     "q": "She teaches me to wash the dishes and ___ dinner.",
+     "a": [
+      "cook"
+     ],
+     "exp": "cook dinner: nấu bữa tối."
+    },
+    {
+     "q": "She is ___ to other people. She helps them when she can.",
+     "a": [
+      "kind"
+     ],
+     "exp": "kind to: tốt bụng với."
+    },
+    {
+     "q": "She is ___, too. She makes me laugh ...",
+     "a": [
+      "funny"
+     ],
+     "exp": "makes me laugh → vui tính."
+    },
+    {
+     "q": "She makes me laugh all the ___.",
+     "a": [
+      "time"
+     ],
+     "exp": "all the time: suốt, lúc nào cũng."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT D – Bài 2, 3",
+   "skill": "reading",
+   "title": "Read the interview between a 4Teen magazine reporter and Miss Hong. What does Miss Hong think a good friend should do?",
+   "titleVi": "Đọc bài phỏng vấn cô Hồng về một người bạn tốt, rồi chọn Đúng/Sai theo ý kiến của cô.",
+   "type": "tf",
+   "passage": {
+    "title": "Being a good friend",
+    "en": "Reporter: So, Miss Hong, what do you think are the qualities of a good friend?\nMiss Hong: I think good friends are reliable. They never lie to you. They always listen to you. And they help you. They're always there when you need them, in good or bad times.\nReporter: But do we have to be similar?\nMiss Hong: Not necessarily. It's best if friends have similar interests, you know, like listening to pop music or playing basketball, but we also respect the differences in others.\nReporter: Definitely. By the way, what do you often do with your friends?\nMiss Hong: Oh ... we do lots of things, like go cycling, go swimming, ... and of course go shopping!",
+    "vi": "Phóng viên: Thưa cô Hồng, cô nghĩ những phẩm chất của một người bạn tốt là gì?\nCô Hồng: Tôi nghĩ bạn tốt là người đáng tin cậy. Họ không bao giờ nói dối bạn. Họ luôn lắng nghe bạn. Và họ giúp đỡ bạn. Họ luôn ở bên khi bạn cần, dù lúc vui hay lúc buồn.\nPhóng viên: Nhưng chúng ta có cần phải giống nhau không?\nCô Hồng: Không nhất thiết. Tốt nhất là bạn bè có sở thích giống nhau, như nghe nhạc pop hay chơi bóng rổ, nhưng chúng ta cũng tôn trọng sự khác biệt ở người khác.\nPhóng viên: Chắc chắn rồi. Nhân tiện, cô thường làm gì với bạn bè?\nCô Hồng: Ồ... chúng tôi làm nhiều thứ lắm, như đạp xe, đi bơi... và tất nhiên là đi mua sắm!"
+   },
+   "items": [
+    {
+     "q": "A good friend listens to you.",
+     "a": true,
+     "exp": "'They always listen to you.'"
+    },
+    {
+     "q": "A good friend sometimes lies to you.",
+     "a": false,
+     "exp": "'They never lie to you.'"
+    },
+    {
+     "q": "A good friend helps you.",
+     "a": true,
+     "exp": "'And they help you.'"
+    },
+    {
+     "q": "A good friend always likes the same things as you.",
+     "a": false,
+     "exp": "'Not necessarily' – không nhất thiết giống nhau."
+    },
+    {
+     "q": "A good friend shares happy and sad times with you.",
+     "a": true,
+     "exp": "'They're always there when you need them, in good or bad times.'"
+    },
+    {
+     "q": "According to Miss Hong, a good friend is reliable.",
+     "a": true,
+     "exp": "'I think good friends are reliable.' (SBT D2: A good friend is reliable, honest, always there when you need him / her.)"
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT E – Bài 1",
+   "skill": "writing",
+   "title": "Put the parts (a, b, c, d) of Phuc's writing next to the appropriate heading (Beginning, Middle, End).",
+   "titleVi": "Xếp các phần (a, b, c, d) trong bài viết của Phúc vào Mở bài, Thân bài, Kết bài.",
+   "type": "sort",
+   "passage": {
+    "title": "Your best friend (Phuc's entry)",
+    "en": "(a) This writing is about my best friend, Mai. We go to the same school, and we've been together for three years. (b) Mai is very pretty. She has short black hair and big brown eyes. She is clever and hard-working, and she is also very funny. She makes jokes, and we all laugh. She loves reading and writing short poems. (c) I like being with her. We often do our homework together, and she helps me a lot. I also like her because she knows a lot about astronomy, and we can chat about it for hours. At the moment we're making a space minibook. We're doing a lot of searching on the internet. (d) I hope that in the future we'll still be best friends.",
+    "vi": "(a) Bài viết này nói về bạn thân của mình, Mai. Chúng mình học cùng trường và đã chơi với nhau ba năm. (b) Mai rất xinh. Bạn ấy có mái tóc đen ngắn và đôi mắt nâu to. Bạn ấy thông minh, chăm chỉ và cũng rất vui tính. Bạn ấy hay kể chuyện cười khiến cả bọn cười vang. Bạn ấy thích đọc và viết những bài thơ ngắn. (c) Mình thích ở bên bạn ấy. Chúng mình thường cùng làm bài tập và bạn ấy giúp mình rất nhiều. Mình còn quý bạn ấy vì bạn ấy biết nhiều về thiên văn học, và chúng mình có thể nói chuyện về nó hàng giờ. Lúc này chúng mình đang làm một cuốn sách nhỏ về vũ trụ. Chúng mình tìm kiếm rất nhiều trên mạng. (d) Mình mong rằng sau này chúng mình vẫn là bạn thân."
+   },
+   "groups": [
+    "Beginning",
+    "Middle",
+    "End"
+   ],
+   "items": [
+    [
+     "(a) This writing is about my best friend, Mai...",
+     "Beginning"
+    ],
+    [
+     "(b) Mai is very pretty...",
+     "Middle"
+    ],
+    [
+     "(c) I like being with her...",
+     "Middle"
+    ],
+    [
+     "(d) I hope that in the future we'll still be best friends.",
+     "End"
+    ]
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT E – Bài 2",
+   "skill": "writing",
+   "title": "Match the questions with the four parts in Phuc's writing.",
+   "titleVi": "Nối câu hỏi với phần (a, b, c, d) tương ứng trong bài viết của Phúc.",
+   "type": "sort",
+   "groups": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "items": [
+    [
+     "Who is your best friend?",
+     "a"
+    ],
+    [
+     "Why do you like him / her?",
+     "c"
+    ],
+    [
+     "What is he / she like?",
+     "b"
+    ],
+    [
+     "What does he / she look like?",
+     "b"
+    ],
+    [
+     "What does he / she like?",
+     "b"
+    ],
+    [
+     "What do you often do together with him / her?",
+     "c"
+    ],
+    [
+     "What is your hope for the future?",
+     "d"
+    ]
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "SBT E – Bài 3",
+   "skill": "writing",
+   "title": "Now write your own entry for the competition. Use the questions in 2 to guide you.",
+   "titleVi": "Viết bài dự thi về bạn thân của em (khoảng 70 từ).",
+   "type": "speak",
+   "items": [
+    {
+     "q": "This writing is about my best friend ...",
+     "model": [
+      {
+       "en": "This writing is about my best friend, Long. We are in the same class.",
+       "vi": "Bài viết này nói về bạn thân của mình, Long. Chúng mình học cùng lớp."
+      },
+      {
+       "en": "Long is tall and sporty. He has short black hair and a round face. He is kind and funny.",
+       "vi": "Long cao và mê thể thao. Cậu ấy có tóc đen ngắn và khuôn mặt tròn. Cậu ấy tốt bụng và vui tính."
+      },
+      {
+       "en": "He likes playing football and reading comics. We often play football after school.",
+       "vi": "Cậu ấy thích đá bóng và đọc truyện tranh. Chúng mình thường đá bóng sau giờ học."
+      },
+      {
+       "en": "I like him because he always helps me. I hope we'll always be best friends.",
+       "vi": "Mình quý cậu ấy vì cậu ấy luôn giúp mình. Mình mong chúng mình mãi là bạn thân."
+      }
+     ],
+     "tipVi": "Theo bố cục: Mở bài (a) – Thân bài (b, c) – Kết bài (d)."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Nghĩa của từ",
+   "skill": "vocab",
+   "title": "Choose the correct meaning.",
+   "titleVi": "Chọn nghĩa tiếng Việt đúng của từ.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "shoulder",
+     "opts": [
+      "vai",
+      "má",
+      "cánh tay"
+     ],
+     "a": 0,
+     "exp": "shoulder = vai."
+    },
+    {
+     "q": "cheek",
+     "opts": [
+      "cằm",
+      "má",
+      "trán"
+     ],
+     "a": 1,
+     "exp": "cheek = má."
+    },
+    {
+     "q": "creative",
+     "opts": [
+      "cẩn thận",
+      "sáng tạo",
+      "nhút nhát"
+     ],
+     "a": 1,
+     "exp": "creative = sáng tạo."
+    },
+    {
+     "q": "caring",
+     "opts": [
+      "chu đáo, biết quan tâm",
+      "cẩn thận",
+      "chăm chỉ"
+     ],
+     "a": 0,
+     "exp": "caring = chu đáo (khác careful = cẩn thận)."
+    },
+    {
+     "q": "confident",
+     "opts": [
+      "tự tin",
+      "thân thiện",
+      "thông minh"
+     ],
+     "a": 0,
+     "exp": "confident = tự tin."
+    },
+    {
+     "q": "curly hair",
+     "opts": [
+      "tóc thẳng",
+      "tóc xoăn",
+      "tóc vàng"
+     ],
+     "a": 1,
+     "exp": "curly = xoăn."
+    },
+    {
+     "q": "personality",
+     "opts": [
+      "ngoại hình",
+      "tính cách",
+      "sở thích"
+     ],
+     "a": 1,
+     "exp": "personality = tính cách; appearance = ngoại hình."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Đánh vần",
+   "skill": "vocab",
+   "title": "Complete the words. The first letter is given.",
+   "titleVi": "Hoàn thành từ (đã cho chữ cái đầu).",
+   "type": "fill",
+   "items": [
+    {
+     "q": "We see with our e___.",
+     "a": [
+      "eyes"
+     ],
+     "exp": "eyes = mắt.",
+     "hint": "e"
+    },
+    {
+     "q": "We hear with our e___.",
+     "a": [
+      "ears"
+     ],
+     "exp": "ears = tai.",
+     "hint": "e"
+    },
+    {
+     "q": "A person who makes everyone laugh is f___.",
+     "a": [
+      "funny"
+     ],
+     "exp": "",
+     "hint": "f"
+    },
+    {
+     "q": "Mai learns things quickly. She is c___.",
+     "a": [
+      "clever"
+     ],
+     "exp": "",
+     "hint": "c"
+    },
+    {
+     "q": "He always does a lot of work. He is h___.",
+     "a": [
+      "hard-working"
+     ],
+     "exp": "",
+     "hint": "h"
+    },
+    {
+     "q": "She doesn't talk to people she doesn't know. She is s___.",
+     "a": [
+      "shy"
+     ],
+     "exp": "",
+     "hint": "s"
+    },
+    {
+     "q": "I use my f___ to walk and run.",
+     "a": [
+      "feet"
+     ],
+     "exp": "feet = bàn chân (số nhiều của foot).",
+     "hint": "f"
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Từ khác loại",
+   "skill": "vocab",
+   "title": "Find the odd one out.",
+   "titleVi": "Chọn từ khác loại.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Which word is different?",
+     "opts": [
+      "nose",
+      "mouth",
+      "kind",
+      "cheek"
+     ],
+     "a": 2,
+     "exp": "kind là tính cách; còn lại là bộ phận cơ thể."
+    },
+    {
+     "q": "Which word is different?",
+     "opts": [
+      "funny",
+      "careful",
+      "shoulder",
+      "active"
+     ],
+     "a": 2,
+     "exp": "shoulder là bộ phận cơ thể."
+    },
+    {
+     "q": "Which word is different?",
+     "opts": [
+      "picnic",
+      "blonde",
+      "curly",
+      "slim"
+     ],
+     "a": 0,
+     "exp": "picnic là danh từ; còn lại tả ngoại hình."
+    },
+    {
+     "q": "Which word is different?",
+     "opts": [
+      "arm",
+      "leg",
+      "hand",
+      "glasses"
+     ],
+     "a": 3,
+     "exp": "glasses (kính) không phải bộ phận cơ thể."
+    },
+    {
+     "q": "Which word is different?",
+     "opts": [
+      "now",
+      "at present",
+      "every day",
+      "at the moment"
+     ],
+     "a": 2,
+     "exp": "every day là dấu hiệu thì hiện tại đơn."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Phân loại từ",
+   "skill": "vocab",
+   "title": "Put the words in the correct group.",
+   "titleVi": "Xếp từ vào đúng nhóm: bộ phận cơ thể, ngoại hình, tính cách.",
+   "type": "sort",
+   "groups": [
+    "Body parts",
+    "Appearance",
+    "Personality"
+   ],
+   "items": [
+    [
+     "shoulder",
+     "Body parts"
+    ],
+    [
+     "cheek",
+     "Body parts"
+    ],
+    [
+     "mouth",
+     "Body parts"
+    ],
+    [
+     "foot",
+     "Body parts"
+    ],
+    [
+     "blonde",
+     "Appearance"
+    ],
+    [
+     "curly",
+     "Appearance"
+    ],
+    [
+     "slim",
+     "Appearance"
+    ],
+    [
+     "tall",
+     "Appearance"
+    ],
+    [
+     "caring",
+     "Personality"
+    ],
+    [
+     "confident",
+     "Personality"
+    ],
+    [
+     "shy",
+     "Personality"
+    ],
+    [
+     "hard-working",
+     "Personality"
+    ]
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Phát âm /b/ /p/",
+   "skill": "pron",
+   "title": "Which word starts with a different sound?",
+   "titleVi": "Chọn từ có âm đầu khác với các từ còn lại.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "<u>b</u>ig",
+      "<u>b</u>ear",
+      "<u>p</u>ig",
+      "<u>b</u>uy"
+     ],
+     "a": 2,
+     "exp": "pig /p/, còn lại /b/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "<u>p</u>ear",
+      "<u>p</u>ie",
+      "<u>b</u>iscuit",
+      "<u>p</u>icnic"
+     ],
+     "a": 2,
+     "exp": "biscuit /b/, còn lại /p/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "ro<u>p</u>e",
+      "ro<u>b</u>e",
+      "ca<u>b</u>",
+      "jo<u>b</u>"
+     ],
+     "a": 0,
+     "exp": "rope kết thúc bằng /p/, còn lại /b/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "<u>p</u>hoto",
+      "<u>p</u>en",
+      "<u>p</u>lay",
+      "<u>p</u>iano"
+     ],
+     "a": 0,
+     "exp": "photo: ph đọc /f/, còn lại /p/."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Nối từ với nghĩa",
+   "skill": "vocab",
+   "title": "Match the words with their meanings.",
+   "titleVi": "Nối từ với nghĩa tiếng Việt.",
+   "type": "match",
+   "pairs": [
+    [
+     "kind",
+     "tốt bụng"
+    ],
+    [
+     "careful",
+     "cẩn thận"
+    ],
+    [
+     "active",
+     "năng động"
+    ],
+    [
+     "loving",
+     "giàu tình yêu thương"
+    ],
+    [
+     "friendly",
+     "thân thiện"
+    ],
+    [
+     "sporty",
+     "mê thể thao"
+    ]
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Sắp xếp câu",
+   "skill": "grammar",
+   "title": "Put the words in the correct order.",
+   "titleVi": "Sắp xếp các từ thành câu đúng.",
+   "type": "order",
+   "items": [
+    {
+     "a": "She has long black hair.",
+     "vi": "Bạn ấy có mái tóc đen dài."
+    },
+    {
+     "a": "What does your best friend look like?",
+     "vi": "Bạn thân của bạn trông như thế nào?"
+    },
+    {
+     "a": "My brother is playing football now.",
+     "vi": "Bây giờ anh mình đang đá bóng."
+    },
+    {
+     "a": "They aren't watching TV at the moment.",
+     "vi": "Lúc này họ không xem ti vi."
+    },
+    {
+     "a": "Are you reading a comic book?",
+     "vi": "Bạn đang đọc truyện tranh à?"
+    },
+    {
+     "a": "Lan is tall and slim with big eyes.",
+     "vi": "Lan cao, mảnh khảnh và có đôi mắt to."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Tìm lỗi sai",
+   "skill": "grammar",
+   "title": "Which part is wrong?",
+   "titleVi": "Phần nào trong câu bị sai?",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Look! The children (A) is (B) playing (C) in (D) the yard.",
+     "opts": [
+      "A. is",
+      "B. playing",
+      "C. in",
+      "D. the yard"
+     ],
+     "a": 0,
+     "exp": "The children (số nhiều) → are."
+    },
+    {
+     "q": "I (A) am (B) writeing (C) an email (D) now.",
+     "opts": [
+      "A. am",
+      "B. writeing",
+      "C. an email",
+      "D. now"
+     ],
+     "a": 1,
+     "exp": "write → writing (bỏ e)."
+    },
+    {
+     "q": "She (A) has (B) a long (C) black (D) hair.",
+     "opts": [
+      "A. has",
+      "B. a long",
+      "C. black",
+      "D. hair"
+     ],
+     "a": 1,
+     "exp": "hair (tóc) không đếm được → bỏ 'a': long black hair."
+    },
+    {
+     "q": "My dad (A) is (B) go (C) to work (D) now.",
+     "opts": [
+      "A. is",
+      "B. go",
+      "C. to work",
+      "D. now"
+     ],
+     "a": 1,
+     "exp": "is + V-ing → is going."
+    },
+    {
+     "q": "(A) Are (B) your sister (C) cooking (D) dinner?",
+     "opts": [
+      "A. Are",
+      "B. your sister",
+      "C. cooking",
+      "D. dinner"
+     ],
+     "a": 0,
+     "exp": "your sister (số ít) → Is."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Viết lại câu",
+   "skill": "grammar",
+   "title": "Rewrite the sentences as directed.",
+   "titleVi": "Viết lại câu theo yêu cầu.",
+   "type": "rewrite",
+   "items": [
+    {
+     "q": "Nam is reading a book. (phủ định)",
+     "cue": "Nam ...",
+     "a": [
+      "Nam isn't reading a book.",
+      "Nam is not reading a book."
+     ],
+     "exp": "Thêm not sau is."
+    },
+    {
+     "q": "They are playing badminton. (câu hỏi)",
+     "cue": "Are ...?",
+     "a": [
+      "Are they playing badminton?"
+     ],
+     "exp": "Đảo are lên trước chủ ngữ."
+    },
+    {
+     "q": "She is very kind. (Đặt câu hỏi về tính cách)",
+     "cue": "What ...?",
+     "a": [
+      "What's she like?",
+      "What is she like?"
+     ],
+     "exp": "Hỏi tính cách: What's she like?"
+    },
+    {
+     "q": "He is tall with short hair. (Đặt câu hỏi về ngoại hình)",
+     "cue": "What ...?",
+     "a": [
+      "What does he look like?"
+     ],
+     "exp": "Hỏi ngoại hình: What does he look like?"
+    },
+    {
+     "q": "My friend has blue eyes. (Bắt đầu bằng: My friend's eyes ...)",
+     "cue": "My friend's eyes ...",
+     "a": [
+      "My friend's eyes are blue."
+     ],
+     "exp": "has blue eyes = eyes are blue."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Hoàn thành hội thoại",
+   "skill": "speaking",
+   "title": "Complete the dialogue with the words in the box.",
+   "titleVi": "Hoàn thành đoạn hội thoại với từ trong khung.",
+   "type": "fill",
+   "bank": [
+    "look",
+    "like",
+    "has",
+    "funny",
+    "Nice"
+   ],
+   "items": [
+    {
+     "q": "A: What does your new friend ___ like?",
+     "a": [
+      "look"
+     ],
+     "exp": "What does ... look like? → ngoại hình."
+    },
+    {
+     "q": "B: She's short and she ___ curly hair.",
+     "a": [
+      "has"
+     ],
+     "exp": "has + tóc/mắt."
+    },
+    {
+     "q": "A: What's she ___?",
+     "a": [
+      "like"
+     ],
+     "exp": "What's she like? → tính cách."
+    },
+    {
+     "q": "B: She's ___. She always makes us laugh.",
+     "a": [
+      "funny"
+     ],
+     "exp": "makes us laugh → funny."
+    },
+    {
+     "q": "A: ___ to meet you, Hoa!",
+     "a": [
+      "Nice"
+     ],
+     "exp": "Nice to meet you: Rất vui được gặp bạn."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Đọc hiểu",
+   "skill": "reading",
+   "title": "Read the passage and choose True or False.",
+   "titleVi": "Đọc đoạn văn và chọn Đúng/Sai.",
+   "type": "tf",
+   "passage": {
+    "title": "My best friend Thu",
+    "en": "My name is Linh. I have a best friend. Her name is Thu. She is eleven years old. Thu is tall and slim. She has long black hair and big brown eyes. She wears glasses. Thu is very clever and hard-working. She always gets good marks in maths. She is also kind. She often helps me with my homework. At weekends, we usually ride our bikes in the park. Today is Sunday. We aren't riding our bikes now because it is raining. We are making a cake in Thu's kitchen. Thu's mum is helping us. I love my best friend very much!",
+    "vi": "Tên mình là Linh. Mình có một người bạn thân tên là Thu. Bạn ấy mười một tuổi. Thu cao và mảnh khảnh. Bạn ấy có mái tóc đen dài và đôi mắt nâu to. Bạn ấy đeo kính. Thu rất thông minh và chăm chỉ. Bạn ấy luôn được điểm cao môn toán. Bạn ấy cũng tốt bụng. Bạn ấy thường giúp mình làm bài tập. Cuối tuần, chúng mình thường đạp xe trong công viên. Hôm nay là Chủ nhật. Bây giờ chúng mình không đạp xe vì trời đang mưa. Chúng mình đang làm bánh trong bếp nhà Thu. Mẹ Thu đang giúp chúng mình. Mình rất yêu bạn thân của mình!"
+   },
+   "items": [
+    {
+     "q": "Thu is short and has curly hair.",
+     "a": false,
+     "exp": "Thu is tall and slim, has long black hair."
+    },
+    {
+     "q": "Thu wears glasses.",
+     "a": true,
+     "exp": "'She wears glasses.'"
+    },
+    {
+     "q": "Thu is good at maths.",
+     "a": true,
+     "exp": "'She always gets good marks in maths.'"
+    },
+    {
+     "q": "Linh and Thu are riding their bikes now.",
+     "a": false,
+     "exp": "'We aren't riding our bikes now because it is raining.'"
+    },
+    {
+     "q": "Thu's mum is helping the girls make a cake.",
+     "a": true,
+     "exp": "'Thu's mum is helping us.'"
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Đọc điền từ",
+   "skill": "reading",
+   "title": "Read and fill in the blanks with the words in the box.",
+   "titleVi": "Đọc và điền từ trong khung vào chỗ trống.",
+   "type": "fill",
+   "bank": [
+    "are",
+    "funny",
+    "creative",
+    "black",
+    "shy",
+    "taking"
+   ],
+   "passage": {
+    "title": "The school festival",
+    "en": "Look at the photo! It's my class at the school festival. My friends (1) ___ having fun. Hung is very (2) ___. He is telling jokes and everyone is laughing. Mai is (3) ___. She is drawing a big picture with lots of new ideas. Lan is playing the guitar. She has long (4) ___ hair. Tuan isn't playing games. He is (5) ___, so he is sitting quietly. Our teacher is (6) ___ photos of us.",
+    "vi": "Nhìn bức ảnh này! Đó là lớp mình ở lễ hội trường. Các bạn đang rất vui. Hùng rất vui tính. Cậu ấy đang kể chuyện cười và mọi người đang cười. Mai sáng tạo. Bạn ấy đang vẽ một bức tranh lớn với rất nhiều ý tưởng mới. Lan đang chơi ghi-ta. Bạn ấy có mái tóc đen dài. Tuấn không chơi trò chơi. Cậu ấy nhút nhát nên đang ngồi im lặng. Cô giáo đang chụp ảnh chúng mình."
+   },
+   "items": [
+    {
+     "q": "My friends ___ having fun.",
+     "a": [
+      "are"
+     ],
+     "exp": "My friends (số nhiều) → are + V-ing."
+    },
+    {
+     "q": "Hung is very ___. He is telling jokes and everyone is laughing.",
+     "a": [
+      "funny"
+     ],
+     "exp": "kể chuyện cười → funny."
+    },
+    {
+     "q": "Mai is ___. She is drawing a big picture with lots of new ideas.",
+     "a": [
+      "creative"
+     ],
+     "exp": "new ideas → creative."
+    },
+    {
+     "q": "She has long ___ hair.",
+     "a": [
+      "black"
+     ],
+     "exp": "long black hair."
+    },
+    {
+     "q": "He is ___, so he is sitting quietly.",
+     "a": [
+      "shy"
+     ],
+     "exp": "ngồi im lặng → nhút nhát."
+    },
+    {
+     "q": "Our teacher is ___ photos of us.",
+     "a": [
+      "taking"
+     ],
+     "exp": "take photos → is taking."
+    }
+   ]
+  }
+ ]
+}

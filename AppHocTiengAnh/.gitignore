@@ -1,0 +1,5 @@
+# File goc rat lon, khong dua len web
+*.pdf
+*.zip
+*.wav
+__pycache__/

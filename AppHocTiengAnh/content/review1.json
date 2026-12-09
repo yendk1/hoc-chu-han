@@ -1,0 +1,1404 @@
+{
+ "id": "R1",
+ "vol": 1,
+ "title": "Review 1",
+ "titleVi": "Ôn tập 1 (Unit 1–3)",
+ "units": [
+  1,
+  2,
+  3
+ ],
+ "lessons": [
+  {
+   "sec": "Language",
+   "title": "Review 1 – Language (Units 1-2-3)",
+   "page": 36,
+   "summaryVi": "Ôn phát âm, từ vựng (trường học, ngôi nhà, bạn bè) và ngữ pháp (hiện tại đơn, hiện tại tiếp diễn, giới từ chỉ nơi chốn, sở hữu cách) của Unit 1–3.",
+   "blocks": [
+    {
+     "kind": "box",
+     "label": "Ôn tập nhanh – Units 1–3",
+     "en": "Unit 1 My New School: school things; play / do / have / study + nouns; present simple; adverbs of frequency; /ɑː/ and /ʌ/\nUnit 2 My House: rooms and furniture; possessive case; prepositions of place; There is / There are; /s/ and /z/\nUnit 3 My Friends: body parts, appearance, personality; present continuous; /b/ and /p/",
+     "vi": "Unit 1 Trường mới: đồ dùng học tập; play / do / have / study + danh từ; thì hiện tại đơn; trạng từ chỉ tần suất; âm /ɑː/ và /ʌ/\nUnit 2 Ngôi nhà: phòng và đồ đạc; sở hữu cách ('s); giới từ chỉ nơi chốn; There is / There are; âm /s/ và /z/\nUnit 3 Bạn bè: bộ phận cơ thể, ngoại hình, tính cách; thì hiện tại tiếp diễn; âm /b/ và /p/"
+    },
+    {
+     "kind": "box",
+     "label": "4. Solve the crossword puzzle. (Clues)",
+     "en": "DOWN\n1. She likes to meet new people. She's ___.\n2. People cook meals in this room.\n4. You hear with them.\nACROSS\n3. He's good at drawing. He's very ___.\n5. It's a side of the face, below the eyes.",
+     "vi": "DỌC\n1. Bạn ấy thích gặp gỡ người mới. Bạn ấy ___.\n2. Mọi người nấu ăn trong căn phòng này.\n4. Em nghe bằng chúng.\nNGANG\n3. Cậu ấy vẽ giỏi. Cậu ấy rất ___.\n5. Đó là một bên của khuôn mặt, ở dưới mắt."
+    },
+    {
+     "kind": "box",
+     "label": "5. Look at the picture of a classroom.",
+     "en": "Picture: a classroom with a blackboard and a clock on the wall, a vase of flowers on the teacher's desk, a window next to a big door, a boy and three girls; one girl is reading her book.",
+     "vi": "Tranh: lớp học có bảng đen và đồng hồ treo trên tường, lọ hoa trên bàn giáo viên, cửa sổ bên cạnh cánh cửa lớn, một bạn nam và ba bạn nữ; một bạn nữ đang đọc sách."
+    }
+   ]
+  },
+  {
+   "sec": "Skills",
+   "title": "Review 1 – Skills",
+   "page": 37,
+   "summaryVi": "Đọc email của An về bà – người bạn thân nhất, đọc bài 'My School', phỏng vấn bạn, nghe An và Mi nói chuyện điện thoại, viết email về một thành viên trong gia đình.",
+   "blocks": [
+    {
+     "kind": "text",
+     "label": "1. Reading – Email: My best friend",
+     "paras": [
+      {
+       "en": "From: an@fastmail.com\nTo: nick@fastmail.com\nSubject: My best friend\nHi Nick,\nIt's great to hear from you. I want to tell you about my best friend.\nMy grandma is my best friend. She is 68 years old. She lives with our family.\nShe was a maths teacher at a secondary school. She likes getting up early and watering the flowers in our garden. She usually helps me with my homework. In the evening, she tells me interesting stories. She also listens to me when I'm sad. I love my grandma very much.\nWhat about you? Who's your best friend?\nBye bye,\nAn",
+       "vi": "Chào Nick,\nThật vui khi nhận được thư của bạn. Mình muốn kể cho bạn về người bạn thân nhất của mình.\nBà mình là bạn thân nhất của mình. Bà 68 tuổi. Bà sống cùng gia đình mình.\nBà từng là giáo viên dạy toán ở một trường trung học. Bà thích dậy sớm và tưới hoa trong vườn. Bà thường giúp mình làm bài tập về nhà. Buổi tối, bà kể cho mình nghe những câu chuyện thú vị. Bà cũng lắng nghe mình khi mình buồn. Mình yêu bà rất nhiều.\nCòn bạn thì sao? Bạn thân nhất của bạn là ai?\nTạm biệt,\nAn"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "2. Reading – MY SCHOOL",
+     "paras": [
+      {
+       "en": "My new school is in a quiet place not far from the city centre. It has three buildings and a large yard. This year there are 26 classes with more than 1,000 students at my school. Most students are hard-working and kind. The school has about 40 teachers. They are all helpful and friendly. My school has different clubs: Dance, English, Arts, Football and Basketball. I like English, so I am in the English club. I love my school because it is a good school.",
+       "vi": "Ngôi trường mới của mình nằm ở một nơi yên tĩnh không xa trung tâm thành phố. Trường có ba tòa nhà và một sân rộng. Năm nay trường mình có 26 lớp với hơn 1.000 học sinh. Hầu hết học sinh đều chăm chỉ và tốt bụng. Trường có khoảng 40 giáo viên. Tất cả thầy cô đều nhiệt tình giúp đỡ và thân thiện. Trường mình có nhiều câu lạc bộ: Nhảy, Tiếng Anh, Mỹ thuật, Bóng đá và Bóng rổ. Mình thích tiếng Anh nên mình ở trong câu lạc bộ tiếng Anh. Mình yêu trường mình vì đó là một ngôi trường tốt."
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "3. Speaking – Interview two of your classmates about what they like and dislike about your school.",
+     "en": "Classmate A / Classmate B: What he / she likes + reasons; What he / she dislikes + reasons",
+     "vi": "Bạn A / Bạn B: điều bạn ấy thích + lý do; điều bạn ấy không thích + lý do.\nVD: Lan likes the library because it has many books. She doesn't like the canteen because it is small and noisy."
+    },
+    {
+     "kind": "audio",
+     "track": 22,
+     "label": "4. Listening – An and Mi are talking on the phone. Listen and fill each blank with ONE word.",
+     "noteVi": "An và Mi nói chuyện điện thoại về việc mọi người trong nhà Mi đang làm gì. Điền MỘT từ: 1. Everybody is at ___. 2. Mi's mother is watering the ___ in the garden. 3. Mi's father is in the ___ room. 4. Her younger brother is ___ in her bedroom. 5. Vi is watching ___."
+    },
+    {
+     "kind": "text",
+     "label": "5. Writing – Write an email of about 50 words to your friend about a family member. (Model)",
+     "paras": [
+      {
+       "en": "Hi Nam,\nThanks for your email. Now I'll tell you about my father.\nHe is 40 years old. He is tall and slim with short black hair. He is kind and hard-working. He is a doctor, and he often helps people in our neighbourhood. At weekends, he plays badminton with me.\nWrite me soon and tell me about a member in your family.\nBest,\nMinh",
+       "vi": "Chào Nam,\nCảm ơn email của bạn. Bây giờ mình sẽ kể cho bạn về bố mình.\nBố 40 tuổi. Bố cao, mảnh khảnh, tóc đen ngắn. Bố tốt bụng và chăm chỉ. Bố là bác sĩ và thường giúp đỡ mọi người trong khu phố. Cuối tuần, bố chơi cầu lông với mình.\nNhớ sớm viết thư kể cho mình về một người trong gia đình bạn nhé.\nThân,\nMinh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "Test yourself 1 (SBT)",
+   "title": "Test yourself 1 – reading texts",
+   "page": 22,
+   "summaryVi": "Các bài đọc trong phần Test yourself 1 của sách bài tập.",
+   "blocks": [
+    {
+     "kind": "text",
+     "label": "3. Colours for your rooms",
+     "paras": [
+      {
+       "en": "The colours you paint the rooms in your house can make you more comfortable. The following colours can help you to eat, sleep, study and relax in your own home.\nThe dining room: The colour orange can make you feel hungrier at mealtime. It also encourages more interesting talk between family members.\nThe bedroom: The perfect colour for your bedroom is blue. It is a very relaxing colour, and can make you feel happier and more positive when you wake up in the morning.\nThe study: Yellow is a good colour for this room: it makes you feel happier and helps you to think. It also makes dark spaces a little brighter.\nThe living room: The perfect colour for your living room is pink. Don't use such colours as red, purple, and black because they don't help you to relax.",
+       "vi": "Màu sơn các phòng trong nhà có thể làm bạn thấy thoải mái hơn. Những màu sau giúp bạn ăn, ngủ, học và thư giãn trong chính ngôi nhà của mình.\nPhòng ăn: Màu cam có thể làm bạn thấy đói hơn vào bữa ăn. Nó cũng khuyến khích các thành viên trong gia đình trò chuyện thú vị hơn.\nPhòng ngủ: Màu hoàn hảo cho phòng ngủ là xanh dương. Đó là màu rất thư giãn, có thể làm bạn thấy vui hơn và tích cực hơn khi thức dậy buổi sáng.\nPhòng học: Màu vàng là màu tốt cho căn phòng này: nó làm bạn vui hơn và giúp bạn suy nghĩ. Nó còn làm những chỗ tối sáng hơn một chút.\nPhòng khách: Màu hoàn hảo cho phòng khách là màu hồng. Đừng dùng các màu như đỏ, tím và đen vì chúng không giúp bạn thư giãn."
+      }
+     ]
+    },
+    {
+     "kind": "dialogue",
+     "label": "5. Making a movie",
+     "lines": [
+      {
+       "sp": "Duong",
+       "en": "What are you doing, girls?",
+       "vi": "Các bạn đang làm gì thế?"
+      },
+      {
+       "sp": "Chau",
+       "en": "We're making a movie for our English class. It's going to be an old story, you know, like a fairy tale.",
+       "vi": "Bọn mình đang làm một bộ phim cho lớp tiếng Anh. Đó sẽ là một câu chuyện xưa, kiểu như truyện cổ tích ấy."
+      },
+      {
+       "sp": "Duong",
+       "en": "Cool! Who's going to be in the movie?",
+       "vi": "Hay quá! Ai sẽ đóng phim?"
+      },
+      {
+       "sp": "Chau",
+       "en": "Well, I'm going to be a princess, and Khang will be a prince.",
+       "vi": "À, mình sẽ đóng công chúa, còn Khang sẽ là hoàng tử."
+      },
+      {
+       "sp": "Duong",
+       "en": "That's a good choice. Khang looks like a prince. Who else will be in the movie?",
+       "vi": "Chọn hay đấy. Khang trông giống hoàng tử thật. Còn ai sẽ đóng nữa?"
+      },
+      {
+       "sp": "Chau",
+       "en": "Let's see ... Phong's going to be a poor farmer.",
+       "vi": "Để xem... Phong sẽ đóng vai bác nông dân nghèo."
+      },
+      {
+       "sp": "Duong",
+       "en": "Phong? A farmer? I don't know. Don't you think he's a little too young?",
+       "vi": "Phong á? Nông dân? Mình không chắc. Cậu không thấy cậu ấy hơi trẻ quá à?"
+      },
+      {
+       "sp": "Chau",
+       "en": "But no one is older than him. Ah ... there's also a bear in the story. Would you like to be a bear?",
+       "vi": "Nhưng không ai lớn tuổi hơn cậu ấy cả. À... trong truyện còn có một con gấu. Cậu có muốn đóng gấu không?"
+      },
+      {
+       "sp": "Duong",
+       "en": "Wow! Can I? That's wonderful! Let me have a try.",
+       "vi": "Ồ! Mình được à? Tuyệt quá! Để mình thử nhé."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "src": "SGK",
+   "sec": "Review 1 – Language 1",
+   "skill": "pron",
+   "title": "Choose the word whose underlined part is pronounced differently.",
+   "titleVi": "Chọn từ có phần gạch chân phát âm khác.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "ear<u>s</u>",
+      "eye<u>s</u>",
+      "lip<u>s</u>"
+     ],
+     "a": 2,
+     "exp": "lips: s đọc /s/; ears, eyes: /z/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "c<u>a</u>t",
+      "f<u>a</u>ther",
+      "c<u>a</u>lm"
+     ],
+     "a": 0,
+     "exp": "cat: a đọc /æ/; father, calm: /ɑː/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "light<u>s</u>",
+      "pencil<u>s</u>",
+      "lamp<u>s</u>"
+     ],
+     "a": 1,
+     "exp": "pencils: /z/; lights, lamps: /s/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "notebook<u>s</u>",
+      "ruler<u>s</u>",
+      "room<u>s</u>"
+     ],
+     "a": 0,
+     "exp": "notebooks: /s/; rulers, rooms: /z/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "br<u>o</u>ther",
+      "h<u>o</u>mework",
+      "m<u>o</u>ther"
+     ],
+     "a": 1,
+     "exp": "homework: o đọc /əʊ/; brother, mother: /ʌ/."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Review 1 – Language 2",
+   "skill": "pron",
+   "title": "Write the names of school things and furniture in the house which begin with /b/ and /p/.",
+   "titleVi": "Xếp tên đồ dùng học tập và đồ đạc trong nhà theo âm đầu /b/ hoặc /p/. (Ví dụ: /b/: book; /p/: pen)",
+   "type": "sort",
+   "groups": [
+    "/b/",
+    "/p/"
+   ],
+   "items": [
+    [
+     "book",
+     "/b/"
+    ],
+    [
+     "bag",
+     "/b/"
+    ],
+    [
+     "bed",
+     "/b/"
+    ],
+    [
+     "bookshelf",
+     "/b/"
+    ],
+    [
+     "board",
+     "/b/"
+    ],
+    [
+     "pen",
+     "/p/"
+    ],
+    [
+     "pencil",
+     "/p/"
+    ],
+    [
+     "pencil case",
+     "/p/"
+    ],
+    [
+     "picture",
+     "/p/"
+    ],
+    [
+     "poster",
+     "/p/"
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Review 1 – Vocabulary 3",
+   "skill": "vocab",
+   "title": "Complete the words.",
+   "titleVi": "Hoàn thành các từ.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "E _ _ l _ _ _ → ___",
+     "a": [
+      "English"
+     ],
+     "exp": "Môn Tiếng Anh.",
+     "hint": "7 chữ cái, môn học"
+    },
+    {
+     "q": "h _ _ _ w _ _ _ → ___",
+     "a": [
+      "homework"
+     ],
+     "exp": "Bài tập về nhà.",
+     "hint": "8 chữ cái"
+    },
+    {
+     "q": "l _ _ _ h → ___",
+     "a": [
+      "lunch"
+     ],
+     "exp": "Bữa trưa.",
+     "hint": "5 chữ cái"
+    },
+    {
+     "q": "s _ _ r _ _ → ___",
+     "a": [
+      "sports"
+     ],
+     "exp": "Thể thao.",
+     "hint": "6 chữ cái"
+    },
+    {
+     "q": "b _ _ m _ _ _ _ n → ___",
+     "a": [
+      "badminton"
+     ],
+     "exp": "Cầu lông.",
+     "hint": "9 chữ cái"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Review 1 – Vocabulary 3",
+   "skill": "vocab",
+   "title": "Now write the words in the correct group.",
+   "titleVi": "Xếp các từ vừa tìm được vào nhóm play / do / have / study.",
+   "type": "sort",
+   "groups": [
+    "play",
+    "do",
+    "have",
+    "study"
+   ],
+   "items": [
+    [
+     "sports",
+     "play"
+    ],
+    [
+     "badminton",
+     "play"
+    ],
+    [
+     "homework",
+     "do"
+    ],
+    [
+     "lunch",
+     "have"
+    ],
+    [
+     "English",
+     "study"
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Review 1 – Vocabulary 4",
+   "skill": "vocab",
+   "title": "Solve the crossword puzzle.",
+   "titleVi": "Giải ô chữ.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "DOWN 1: She likes to meet new people. She's ___.",
+     "a": [
+      "friendly"
+     ],
+     "exp": "friendly: thân thiện (8 chữ cái)."
+    },
+    {
+     "q": "DOWN 2: People cook meals in this room. → the ___",
+     "a": [
+      "kitchen"
+     ],
+     "exp": "kitchen: nhà bếp."
+    },
+    {
+     "q": "DOWN 4: You hear with them. → your ___",
+     "a": [
+      "ears"
+     ],
+     "exp": "ears: tai."
+    },
+    {
+     "q": "ACROSS 3: He's good at drawing. He's very ___.",
+     "a": [
+      "creative"
+     ],
+     "exp": "creative: sáng tạo (8 chữ cái)."
+    },
+    {
+     "q": "ACROSS 5: It's a side of the face, below the eyes. → a ___",
+     "a": [
+      "cheek"
+     ],
+     "exp": "cheek: má."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Review 1 – Grammar 5",
+   "skill": "grammar",
+   "title": "Look at the picture of a classroom. Choose the best answer A, B, or C.",
+   "titleVi": "Nhìn tranh lớp học, chọn đáp án đúng.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "There is a blackboard and a clock ___ the wall.",
+     "opts": [
+      "in",
+      "on",
+      "behind"
+     ],
+     "a": 1,
+     "exp": "on the wall: trên tường."
+    },
+    {
+     "q": "A vase of flowers is on the ___ desk.",
+     "opts": [
+      "teacher's",
+      "teachers",
+      "teacher'"
+     ],
+     "a": 0,
+     "exp": "Sở hữu cách số ít: teacher's desk."
+    },
+    {
+     "q": "A boy and three girls are ___ the classroom.",
+     "opts": [
+      "in",
+      "on",
+      "in front of"
+     ],
+     "a": 0,
+     "exp": "in the classroom: trong lớp."
+    },
+    {
+     "q": "The window is ___ the big door.",
+     "opts": [
+      "behind",
+      "next to",
+      "under"
+     ],
+     "a": 1,
+     "exp": "Trong tranh, cửa sổ ở cạnh cánh cửa lớn."
+    },
+    {
+     "q": "A girl ___ her book now.",
+     "opts": [
+      "reads",
+      "reading",
+      "is reading"
+     ],
+     "a": 2,
+     "exp": "now → hiện tại tiếp diễn."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Review 1 – Grammar 6",
+   "skill": "grammar",
+   "title": "Complete the sentences with the present simple or the present continuous form of the verbs in brackets.",
+   "titleVi": "Chia động từ ở thì hiện tại đơn hoặc hiện tại tiếp diễn.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "We can't go out now. It ___.",
+     "a": [
+      "is raining",
+      "'s raining"
+     ],
+     "exp": "now → tiếp diễn.",
+     "hint": "rain"
+    },
+    {
+     "q": "What time ___ breakfast every day?",
+     "a": [
+      "do you have"
+     ],
+     "exp": "every day → hiện tại đơn: What time do you have...?",
+     "hint": "you / have"
+    },
+    {
+     "q": "– ___ English now? – No, she isn't.",
+     "a": [
+      "Is she studying"
+     ],
+     "exp": "now → tiếp diễn.",
+     "hint": "she / study"
+    },
+    {
+     "q": "My dog ___ my bed very much.",
+     "a": [
+      "likes"
+     ],
+     "exp": "like → hiện tại đơn.",
+     "hint": "like"
+    },
+    {
+     "q": "My mother ___ now.",
+     "a": [
+      "isn't cooking",
+      "is not cooking"
+     ],
+     "exp": "now → tiếp diễn, phủ định.",
+     "hint": "not cook"
+    },
+    {
+     "q": "My mother isn't cooking now. She ___ a book.",
+     "a": [
+      "is reading",
+      "'s reading"
+     ],
+     "exp": "tiếp diễn.",
+     "hint": "read"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Review 1 – Reading 1",
+   "skill": "reading",
+   "title": "Choose A, B, or C for each blank in the email below.",
+   "titleVi": "Chọn A, B hoặc C cho mỗi chỗ trống trong email.",
+   "type": "mcq",
+   "passage": {
+    "title": "My best friend",
+    "en": "From: an@fastmail.com\nTo: nick@fastmail.com\nSubject: My best friend\nHi Nick,\nIt's great to hear from you. I want to tell you about my best friend.\nMy grandma is my best friend. She is 68 years old. She (1) ___ with our family.\nShe was a maths teacher (2) ___ a secondary school. She likes (3) ___ up early and watering the flowers in our garden. She usually helps (4) ___ with my homework. In the evening, she tells me interesting stories. She also listens (5) ___ me when I'm sad. I love my grandma very much.\nWhat about you? Who's your best friend?\nBye bye,\nAn",
+    "vi": "Chào Nick,\nThật vui khi nhận được thư của bạn. Mình muốn kể cho bạn về người bạn thân nhất của mình.\nBà mình là bạn thân nhất của mình. Bà 68 tuổi. Bà sống cùng gia đình mình.\nBà từng là giáo viên dạy toán ở một trường trung học. Bà thích dậy sớm và tưới hoa trong vườn. Bà thường giúp mình làm bài tập về nhà. Buổi tối, bà kể cho mình nghe những câu chuyện thú vị. Bà cũng lắng nghe mình khi mình buồn. Mình yêu bà rất nhiều.\nCòn bạn thì sao? Bạn thân nhất của bạn là ai?\nTạm biệt,\nAn"
+   },
+   "items": [
+    {
+     "q": "She (1) ___ with our family.",
+     "opts": [
+      "lives",
+      "works",
+      "goes"
+     ],
+     "a": 0,
+     "exp": "lives with: sống cùng."
+    },
+    {
+     "q": "She was a maths teacher (2) ___ a secondary school.",
+     "opts": [
+      "for",
+      "on",
+      "at"
+     ],
+     "a": 2,
+     "exp": "a teacher at a school: giáo viên ở trường."
+    },
+    {
+     "q": "She likes (3) ___ up early.",
+     "opts": [
+      "going",
+      "staying",
+      "getting"
+     ],
+     "a": 2,
+     "exp": "get up: thức dậy → likes getting up."
+    },
+    {
+     "q": "She usually helps (4) ___ with my homework.",
+     "opts": [
+      "I",
+      "me",
+      "my"
+     ],
+     "a": 1,
+     "exp": "help + tân ngữ (me)."
+    },
+    {
+     "q": "She also listens (5) ___ me when I'm sad.",
+     "opts": [
+      "with",
+      "to",
+      "for"
+     ],
+     "a": 1,
+     "exp": "listen to: lắng nghe."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Review 1 – Reading 2",
+   "skill": "reading",
+   "title": "Read the text and answer the questions.",
+   "titleVi": "Đọc bài 'My School' và trả lời câu hỏi.",
+   "type": "fill",
+   "passage": {
+    "title": "MY SCHOOL",
+    "en": "My new school is in a quiet place not far from the city centre. It has three buildings and a large yard. This year there are 26 classes with more than 1,000 students at my school. Most students are hard-working and kind. The school has about 40 teachers. They are all helpful and friendly. My school has different clubs: Dance, English, Arts, Football and Basketball. I like English, so I am in the English club. I love my school because it is a good school.",
+    "vi": "Ngôi trường mới của mình nằm ở một nơi yên tĩnh không xa trung tâm thành phố. Trường có ba tòa nhà và một sân rộng. Năm nay trường mình có 26 lớp với hơn 1.000 học sinh. Hầu hết học sinh đều chăm chỉ và tốt bụng. Trường có khoảng 40 giáo viên. Tất cả thầy cô đều nhiệt tình giúp đỡ và thân thiện. Trường mình có nhiều câu lạc bộ: Nhảy, Tiếng Anh, Mỹ thuật, Bóng đá và Bóng rổ. Mình thích tiếng Anh nên mình ở trong câu lạc bộ tiếng Anh. Mình yêu trường mình vì đó là một ngôi trường tốt."
+   },
+   "items": [
+    {
+     "q": "Where is the writer's new school? – It's in a quiet place not far from the ___.",
+     "a": [
+      "city centre"
+     ],
+     "exp": "'...in a quiet place not far from the city centre.'"
+    },
+    {
+     "q": "What are the students like? – Most students are hard-working and ___.",
+     "a": [
+      "kind"
+     ],
+     "exp": "'Most students are hard-working and kind.'"
+    },
+    {
+     "q": "What are the teachers like? – They are all helpful and ___.",
+     "a": [
+      "friendly"
+     ],
+     "exp": "'They are all helpful and friendly.'"
+    },
+    {
+     "q": "How many clubs are there in the school? – There are ___ clubs.",
+     "a": [
+      "five",
+      "5"
+     ],
+     "exp": "Dance, English, Arts, Football, Basketball = 5."
+    },
+    {
+     "q": "Why does the writer love the school? – Because it is a ___ school.",
+     "a": [
+      "good"
+     ],
+     "exp": "'...because it is a good school.'"
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Review 1 – Speaking 3 & Writing 5",
+   "skill": "speaking",
+   "title": "Interview your classmates. Write an email about a family member.",
+   "titleVi": "Phỏng vấn bạn về điều thích/không thích ở trường; viết email khoảng 50 từ về một người thân.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "Interview two classmates: What do you like / dislike about our school? Why?",
+     "model": [
+      {
+       "en": "A: What do you like about our school?",
+       "vi": "A: Bạn thích gì ở trường mình?"
+      },
+      {
+       "en": "B: I like the library because it has a lot of books.",
+       "vi": "B: Mình thích thư viện vì có rất nhiều sách."
+      },
+      {
+       "en": "A: What do you dislike about it?",
+       "vi": "A: Bạn không thích gì?"
+      },
+      {
+       "en": "B: I don't like the canteen because it's small and noisy.",
+       "vi": "B: Mình không thích căng-tin vì nó nhỏ và ồn."
+      }
+     ],
+     "tipVi": "Báo cáo lại: Lan likes ... because ... She doesn't like ... because ..."
+    },
+    {
+     "q": "Write an email of about 50 words to your friend about a family member. (Who? How old? What does he / she look like? What is he / she like?)",
+     "model": [
+      {
+       "en": "Hi Nam, Thanks for your email. Now I'll tell you about my father.",
+       "vi": "Chào Nam, cảm ơn email của bạn. Bây giờ mình kể về bố mình nhé."
+      },
+      {
+       "en": "He is 40 years old. He is tall and slim with short black hair. He is kind and hard-working.",
+       "vi": "Bố 40 tuổi. Bố cao, gầy, tóc đen ngắn. Bố tốt bụng và chăm chỉ."
+      },
+      {
+       "en": "Write me soon and tell me about a member in your family. Best, Minh",
+       "vi": "Viết thư sớm và kể mình nghe về một người trong nhà bạn nhé. Thân, Minh"
+      }
+     ],
+     "tipVi": "Trả lời 4 câu hỏi gợi ý: Ai? Bao nhiêu tuổi? Trông thế nào? Tính cách ra sao?"
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "Test yourself 1 – Bài 1",
+   "skill": "pron",
+   "title": "Find the word which has a different sound in the part underlined.",
+   "titleVi": "Chọn từ có phần gạch chân phát âm khác.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "write<u>s</u>",
+      "make<u>s</u>",
+      "take<u>s</u>",
+      "drive<u>s</u>"
+     ],
+     "a": 3,
+     "exp": "drives: /z/; còn lại /s/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "n<u>u</u>mber",
+      "calc<u>u</u>lator",
+      "r<u>u</u>bber",
+      "s<u>u</u>bject"
+     ],
+     "a": 1,
+     "exp": "calculator: u đọc /jʊ/ – /jə/; còn lại /ʌ/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "cup<u>b</u>oard",
+      "<u>b</u>oarding",
+      "<u>b</u>iscuit",
+      "clim<u>b</u>ing"
+     ],
+     "a": 3,
+     "exp": "climbing: b câm (không đọc); còn lại đọc /b/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "cl<u>a</u>ssroom",
+      "f<u>a</u>ther",
+      "c<u>a</u>nteen",
+      "p<u>a</u>ss"
+     ],
+     "a": 2,
+     "exp": "canteen: a đọc /æ/; còn lại /ɑː/."
+    },
+    {
+     "q": "Choose the different one.",
+     "opts": [
+      "play<u>s</u>",
+      "talk<u>s</u>",
+      "remember<u>s</u>",
+      "interview<u>s</u>"
+     ],
+     "a": 1,
+     "exp": "talks: /s/; còn lại /z/."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "Test yourself 1 – Bài 2",
+   "skill": "vocab",
+   "title": "Name these activities.",
+   "titleVi": "Gọi tên các hoạt động trong tranh. (Ví dụ: skipping)",
+   "type": "fill",
+   "bank": [
+    "cleaning the house",
+    "doing exercise",
+    "reading",
+    "studying new words",
+    "playing chess"
+   ],
+   "items": [
+    {
+     "q": "1. ___ (bạn gái chỉ vào bảng có các từ cleaning, studying, playing)",
+     "a": [
+      "studying new words"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "2. ___ (bạn nhỏ đeo kính chăm chú nhìn vào quyển sách)",
+     "a": [
+      "reading"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "3. ___ (hai người hút bụi, lau dọn phòng khách)",
+     "a": [
+      "cleaning the house"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "4. ___ (hai cậu bé ngồi chơi cờ vua)",
+     "a": [
+      "playing chess"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "5. ___ (mọi người đạp xe trong phòng tập)",
+     "a": [
+      "doing exercise"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "Test yourself 1 – Bài 3",
+   "skill": "reading",
+   "title": "Read the following passage and decide if the sentences are true (T) or false (F).",
+   "titleVi": "Đọc đoạn văn và chọn Đúng (T) / Sai (F).",
+   "type": "tf",
+   "passage": {
+    "title": "Colours for your rooms",
+    "en": "The colours you paint the rooms in your house can make you more comfortable. The following colours can help you to eat, sleep, study and relax in your own home.\nThe dining room: The colour orange can make you feel hungrier at mealtime. It also encourages more interesting talk between family members.\nThe bedroom: The perfect colour for your bedroom is blue. It is a very relaxing colour, and can make you feel happier and more positive when you wake up in the morning.\nThe study: Yellow is a good colour for this room: it makes you feel happier and helps you to think. It also makes dark spaces a little brighter.\nThe living room: The perfect colour for your living room is pink. Don't use such colours as red, purple, and black because they don't help you to relax.",
+    "vi": "Màu sơn các phòng trong nhà có thể làm bạn thấy thoải mái hơn. Những màu sau giúp bạn ăn, ngủ, học và thư giãn trong chính ngôi nhà của mình.\nPhòng ăn: Màu cam có thể làm bạn thấy đói hơn vào bữa ăn. Nó cũng khuyến khích các thành viên trong gia đình trò chuyện thú vị hơn.\nPhòng ngủ: Màu hoàn hảo cho phòng ngủ là xanh dương. Đó là màu rất thư giãn, có thể làm bạn thấy vui hơn và tích cực hơn khi thức dậy buổi sáng.\nPhòng học: Màu vàng là màu tốt cho căn phòng này: nó làm bạn vui hơn và giúp bạn suy nghĩ. Nó còn làm những chỗ tối sáng hơn một chút.\nPhòng khách: Màu hoàn hảo cho phòng khách là màu hồng. Đừng dùng các màu như đỏ, tím và đen vì chúng không giúp bạn thư giãn."
+   },
+   "items": [
+    {
+     "q": "Orange in the dining room makes people eat and talk more.",
+     "a": true,
+     "exp": "Orange makes you feel hungrier and encourages more interesting talk."
+    },
+    {
+     "q": "Blue is not a good colour for a bedroom.",
+     "a": false,
+     "exp": "'The perfect colour for your bedroom is blue.'"
+    },
+    {
+     "q": "A yellow study helps you to work better.",
+     "a": true,
+     "exp": "Yellow 'makes you feel happier and helps you to think'."
+    },
+    {
+     "q": "You feel relaxed in a red or black living room.",
+     "a": false,
+     "exp": "Red, purple, black 'don't help you to relax'."
+    },
+    {
+     "q": "Different colours are good for different rooms in your house.",
+     "a": true,
+     "exp": "Mỗi phòng hợp một màu khác nhau."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "Test yourself 1 – Bài 4",
+   "skill": "grammar",
+   "title": "Choose A, B, or C for each gap in the following sentences.",
+   "titleVi": "Chọn A, B hoặc C.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "– Whose is this calculator? – It's ___.",
+     "opts": [
+      "of Trung",
+      "Trung's",
+      "Trungs'"
+     ],
+     "a": 1,
+     "exp": "Sở hữu cách: Trung's."
+    },
+    {
+     "q": "___ bored in the English lessons.",
+     "opts": [
+      "I am never",
+      "I never am",
+      "Never I am"
+     ],
+     "a": 0,
+     "exp": "Trạng từ tần suất đứng SAU động từ to be: I am never."
+    },
+    {
+     "q": "She is a good student. She ___ does her homework on time.",
+     "opts": [
+      "never",
+      "rarely",
+      "usually"
+     ],
+     "a": 2,
+     "exp": "Học sinh giỏi → usually (thường xuyên)."
+    },
+    {
+     "q": "There are some pictures ___ the wall in the living room of my house.",
+     "opts": [
+      "in",
+      "at",
+      "on"
+     ],
+     "a": 2,
+     "exp": "on the wall."
+    },
+    {
+     "q": "Laura is very ___. She always entertains us with jokes and stories.",
+     "opts": [
+      "confident",
+      "funny",
+      "caring"
+     ],
+     "a": 1,
+     "exp": "Kể chuyện cười → funny."
+    },
+    {
+     "q": "It's cold. The students ___ warm clothes.",
+     "opts": [
+      "wear",
+      "wears",
+      "are wearing"
+     ],
+     "a": 2,
+     "exp": "Đang mặc lúc này → tiếp diễn."
+    },
+    {
+     "q": "Phuong is very good at English and history, but she ___ maths much.",
+     "opts": [
+      "doesn't like",
+      "not like",
+      "don't like"
+     ],
+     "a": 0,
+     "exp": "she → doesn't like."
+    },
+    {
+     "q": "My friend Tania is very ___. She is good at learning things.",
+     "opts": [
+      "creative",
+      "smart",
+      "patient"
+     ],
+     "a": 1,
+     "exp": "Học giỏi → smart."
+    },
+    {
+     "q": "Look! The girls are ___ rope in the playground.",
+     "opts": [
+      "dancing",
+      "playing",
+      "skipping"
+     ],
+     "a": 2,
+     "exp": "skip rope: nhảy dây."
+    },
+    {
+     "q": "– What are you doing this afternoon? – I don't know, but I'd like to ___ music.",
+     "opts": [
+      "go",
+      "do",
+      "play"
+     ],
+     "a": 2,
+     "exp": "play music: chơi nhạc."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "Test yourself 1 – Bài 5",
+   "skill": "grammar",
+   "title": "Put a word in each gap in the following dialogue, then practise it with a partner.",
+   "titleVi": "Điền một từ vào mỗi chỗ trống trong hội thoại.",
+   "type": "fill",
+   "passage": {
+    "title": "Making a movie",
+    "en": "Duong: What are you doing, girls?\nChau: We're (1) ___ a movie for our English class. It's going to be an old story, you know, like a fairy tale.\nDuong: Cool! Who's (2) ___ to be in the movie?\nChau: Well, I'm going to be a princess, and Khang will be a prince.\nDuong: That's a good choice. Khang looks like a prince. (3) ___ else will be in the movie?\nChau: Let's see ... Phong's going to (4) ___ a poor farmer.\nDuong: Phong? A farmer? I don't know. Don't you think he's a little too young?\nChau: But no one is older than him. Ah ... there's also a bear (5) ___ the story. Would you like to be a bear?\nDuong: Wow! Can I? That's wonderful! Let me have a try.",
+    "vi": "Dương: Các bạn đang làm gì thế?\nChâu: Bọn mình đang làm một bộ phim cho lớp tiếng Anh. Đó sẽ là một câu chuyện xưa, kiểu như truyện cổ tích ấy.\nDương: Hay quá! Ai sẽ đóng phim?\nChâu: À, mình sẽ đóng công chúa, còn Khang sẽ là hoàng tử.\nDương: Chọn hay đấy. Khang trông giống hoàng tử thật. Còn ai nữa?\nChâu: Để xem... Phong sẽ đóng vai một bác nông dân nghèo.\nDương: Phong á? Nông dân? Mình không chắc. Cậu không thấy cậu ấy hơi trẻ quá à?\nChâu: Nhưng không ai lớn tuổi hơn cậu ấy cả. À... trong truyện còn có một con gấu. Cậu có muốn đóng con gấu không?\nDương: Ồ! Mình được à? Tuyệt quá! Để mình thử nhé."
+   },
+   "items": [
+    {
+     "q": "We're ___ a movie for our English class.",
+     "a": [
+      "making"
+     ],
+     "exp": "make a movie → We're making."
+    },
+    {
+     "q": "Cool! Who's ___ to be in the movie?",
+     "a": [
+      "going"
+     ],
+     "exp": "be going to: sẽ."
+    },
+    {
+     "q": "Khang looks like a prince. ___ else will be in the movie?",
+     "a": [
+      "Who"
+     ],
+     "exp": "Who else: còn ai nữa."
+    },
+    {
+     "q": "Phong's going to ___ a poor farmer.",
+     "a": [
+      "be"
+     ],
+     "exp": "be going to + V nguyên mẫu: be (đóng vai)."
+    },
+    {
+     "q": "There's also a bear ___ the story.",
+     "a": [
+      "in"
+     ],
+     "exp": "in the story: trong câu chuyện."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "Test yourself 1 – Bài 6",
+   "skill": "grammar",
+   "title": "Match the first halves in column A with the second ones in column B to make sentences.",
+   "titleVi": "Nối nửa câu cột A với cột B.",
+   "type": "match",
+   "pairs": [
+    [
+     "Tam is washing the dishes,",
+     "and Hien is helping her."
+    ],
+    [
+     "My friends are going away for holiday this summer,",
+     "but I'm not."
+    ],
+    [
+     "My uncle has got a small car,",
+     "and he drives it to work every day."
+    ],
+    [
+     "My father likes raw fish,",
+     "but my mother doesn't."
+    ],
+    [
+     "There are three bedrooms in my new house,",
+     "but there is only one bathroom."
+    ]
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "Test yourself 1 – Bài 7",
+   "skill": "writing",
+   "title": "Look at the picture and read the description of Phuc's pen friend, then find five mistakes. Write the correct words.",
+   "titleVi": "Đọc đoạn tả bạn qua thư của Phúc (tranh: cậu bé tóc vàng, không đeo kính, đi giày thể thao, cầm bóng bầu dục) và sửa năm lỗi sai. (Ví dụ: dark hair → fair hair)",
+   "type": "fill",
+   "passage": {
+    "title": "Phuc's pen friend",
+    "en": "This is my pen friend – Simon. He live in Liverpool, England. He is thirteen years old. Simon is good-looking boy. He is short, straight dark hair and blue eyes. He has a round face. As you can see, he is slim and very tall. He wears glasses. He likes to do sport. At the moment he is wearing black shoes, and he is going to play rugby in the playground.",
+    "vi": "Đây là bạn qua thư của mình – Simon. Bạn ấy sống ở Liverpool, nước Anh. Bạn ấy mười ba tuổi. Simon là một cậu bé ưa nhìn. Bạn ấy có mái tóc thẳng ngắn màu vàng và đôi mắt xanh. Bạn ấy có khuôn mặt tròn. Như bạn thấy, bạn ấy mảnh khảnh và rất cao. Bạn ấy không đeo kính. Bạn ấy thích chơi thể thao. Lúc này bạn ấy đang đi giày thể thao và chuẩn bị chơi bóng bầu dục ở sân chơi."
+   },
+   "items": [
+    {
+     "q": "He ___ in Liverpool, England.",
+     "a": [
+      "lives"
+     ],
+     "exp": "live → lives (chủ ngữ He).",
+     "hint": "sửa: live"
+    },
+    {
+     "q": "Simon is ___ boy.",
+     "a": [
+      "a good-looking"
+     ],
+     "exp": "Thiếu mạo từ: a good-looking boy.",
+     "hint": "sửa: good-looking boy"
+    },
+    {
+     "q": "He ___ short, straight fair hair and blue eyes.",
+     "a": [
+      "has"
+     ],
+     "exp": "Tả tóc, mắt dùng has: is short ... → has short ...",
+     "hint": "sửa: is"
+    },
+    {
+     "q": "He ___ glasses.",
+     "a": [
+      "doesn't wear",
+      "does not wear"
+     ],
+     "exp": "Trong tranh Simon không đeo kính.",
+     "hint": "sửa: wears"
+    },
+    {
+     "q": "At the moment he is wearing ___.",
+     "a": [
+      "sports shoes",
+      "trainers"
+     ],
+     "exp": "Trong tranh Simon đi giày thể thao, không phải giày đen.",
+     "hint": "sửa: black shoes"
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "Test yourself 1 – Bài 8",
+   "skill": "writing",
+   "title": "Write full sentences to make a paragraph, using the suggested words / phrases given.",
+   "titleVi": "Viết câu hoàn chỉnh từ gợi ý để tạo thành đoạn văn.",
+   "type": "rewrite",
+   "items": [
+    {
+     "q": "Annette Walkers / my pen friend.",
+     "cue": "Annette Walkers ...",
+     "a": [
+      "Annette Walkers is my pen friend."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "she / live / Sydney / Australia.",
+     "cue": "She ...",
+     "a": [
+      "She lives in Sydney, Australia."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "she / 13 years old / and / grade 8.",
+     "cue": "She ...",
+     "a": [
+      "She is 13 years old, and she is now in grade 8.",
+      "She is 13 years old and she is in grade 8.",
+      "She's 13 years old, and she's in grade 8."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "she / have / fair hair / blue eyes / very lovely.",
+     "cue": "She ...",
+     "a": [
+      "She has fair hair, blue eyes, and she is very lovely.",
+      "She has fair hair and blue eyes, and she is very lovely."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "like / music / swimming / and / the cinema.",
+     "cue": "She ...",
+     "a": [
+      "She likes music, swimming, and the cinema.",
+      "She likes music, swimming and the cinema."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "have / younger brother / name / Bruce Walkers.",
+     "cue": "She ...",
+     "a": [
+      "She has a younger brother, and his name is Bruce Walkers."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "we / first meet / last summer / when / come to Ha Noi / her parents.",
+     "cue": "We ...",
+     "a": [
+      "We first met last summer when she came to Ha Noi with her parents."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "often email / each other / have a chat.",
+     "cue": "We ...",
+     "a": [
+      "We often email each other to have a chat.",
+      "We often email each other and have a chat.",
+      "We often email to each other to have a chat."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "come / Ha Noi / again / a tour / next summer.",
+     "cue": "She ...",
+     "a": [
+      "She is coming to Ha Noi again on a tour next summer.",
+      "She's coming to Ha Noi again on a tour next summer."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "hope / have a good time / together / then.",
+     "cue": "I ...",
+     "a": [
+      "I hope we will have a good time together then.",
+      "I hope we'll have a good time together then."
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Ôn tập tổng hợp",
+   "skill": "grammar",
+   "title": "Choose the correct answer.",
+   "titleVi": "Chọn đáp án đúng (ôn Unit 1–3).",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "We ___ physics and maths on Mondays.",
+     "opts": [
+      "play",
+      "study",
+      "do"
+     ],
+     "a": 1,
+     "exp": "study + môn học (Unit 1)."
+    },
+    {
+     "q": "My brother often ___ judo after school.",
+     "opts": [
+      "does",
+      "plays",
+      "has"
+     ],
+     "a": 0,
+     "exp": "do judo (Unit 1)."
+    },
+    {
+     "q": "Nam ___ goes to school late. He's always on time.",
+     "opts": [
+      "always",
+      "never",
+      "usually"
+     ],
+     "a": 1,
+     "exp": "always on time → never late."
+    },
+    {
+     "q": "There ___ two bedrooms and a kitchen in my flat.",
+     "opts": [
+      "is",
+      "are",
+      "am"
+     ],
+     "a": 1,
+     "exp": "There are + danh từ số nhiều (Unit 2)."
+    },
+    {
+     "q": "The cat is ___ the sofa and the TV.",
+     "opts": [
+      "between",
+      "next",
+      "in front"
+     ],
+     "a": 0,
+     "exp": "between ... and ...: ở giữa (Unit 2)."
+    },
+    {
+     "q": "This is ___ bedroom. It's very tidy.",
+     "opts": [
+      "Mai",
+      "Mai's",
+      "Mais'"
+     ],
+     "a": 1,
+     "exp": "Sở hữu cách: Mai's (Unit 2)."
+    },
+    {
+     "q": "Be quiet! The baby ___.",
+     "opts": [
+      "sleeps",
+      "is sleeping",
+      "sleep"
+     ],
+     "a": 1,
+     "exp": "Be quiet! → tiếp diễn (Unit 3)."
+    },
+    {
+     "q": "– What's your best friend like? – ___",
+     "opts": [
+      "She's tall.",
+      "She's kind and funny.",
+      "She has long hair."
+     ],
+     "a": 1,
+     "exp": "What's ... like? hỏi tính cách (Unit 3)."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Chia động từ",
+   "skill": "grammar",
+   "title": "Put the verbs in the correct form.",
+   "titleVi": "Chia động từ đúng (hiện tại đơn / tiếp diễn / there is-are).",
+   "type": "fill",
+   "items": [
+    {
+     "q": "My sister ___ to school by bike every day.",
+     "a": [
+      "goes"
+     ],
+     "exp": "every day → hiện tại đơn.",
+     "hint": "go"
+    },
+    {
+     "q": "Look! Phong and Nick ___ in the playground.",
+     "a": [
+      "are running",
+      "'re running"
+     ],
+     "exp": "Look! → tiếp diễn.",
+     "hint": "run"
+    },
+    {
+     "q": "___ a lamp on your desk?",
+     "a": [
+      "Is there"
+     ],
+     "exp": "Is there + danh từ số ít?",
+     "hint": "there / be"
+    },
+    {
+     "q": "Mi ___ her homework now. She's watching TV.",
+     "a": [
+      "isn't doing",
+      "is not doing"
+     ],
+     "exp": "now → tiếp diễn, phủ định.",
+     "hint": "not do"
+    },
+    {
+     "q": "We usually ___ lunch at the school canteen.",
+     "a": [
+      "have"
+     ],
+     "exp": "have lunch.",
+     "hint": "have"
+    },
+    {
+     "q": "Where ___ the posters? – They're on the wall.",
+     "a": [
+      "are"
+     ],
+     "exp": "the posters (số nhiều) → are.",
+     "hint": "be"
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Sắp xếp câu",
+   "skill": "grammar",
+   "title": "Put the words in the correct order.",
+   "titleVi": "Sắp xếp các từ thành câu đúng.",
+   "type": "order",
+   "items": [
+    {
+     "a": "I always do my homework after dinner.",
+     "vi": "Mình luôn làm bài tập sau bữa tối."
+    },
+    {
+     "a": "There is a big wardrobe in my bedroom.",
+     "vi": "Có một tủ quần áo lớn trong phòng ngủ của mình."
+    },
+    {
+     "a": "My best friend has short curly hair.",
+     "vi": "Bạn thân của mình có tóc xoăn ngắn."
+    },
+    {
+     "a": "What are you doing at the moment?",
+     "vi": "Lúc này bạn đang làm gì?"
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Thêm – Nối từ với nhóm",
+   "skill": "vocab",
+   "title": "Match the words with the correct group.",
+   "titleVi": "Nối từ với chủ đề phù hợp.",
+   "type": "match",
+   "pairs": [
+    [
+     "compass",
+     "school things"
+    ],
+    [
+     "wardrobe",
+     "furniture"
+    ],
+    [
+     "shoulder",
+     "body parts"
+    ],
+    [
+     "kitchen",
+     "rooms"
+    ],
+    [
+     "confident",
+     "personality"
+    ],
+    [
+     "judo",
+     "activities"
+    ]
+   ]
+  }
+ ]
+}

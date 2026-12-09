@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English 6 – Học tiếng Anh lớp 6</title>
+<meta name="description" content="Học tiếng Anh lớp 6 (Global Success): từ vựng có phát âm, sơ đồ tư duy, ngữ pháp dễ hiểu, luyện viết, bài tập SGK – SBT và bài tập bổ sung.">
+<meta name="theme-color" content="#2f6fed">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="English 6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="nav-back" id="navBack" hidden aria-label="Quay lại">‹</button>
+  <a class="brand" href="#/">
+    <span class="logo">E6</span>
+    <span class="brand-txt"><b>English 6</b><small>Global Success</small></span>
+  </a>
+  <div class="crumb" id="crumb"></div>
+  <div class="top-right">
+    <span class="pill streak" id="streak" title="Số ngày học liên tiếp">🔥 0</span>
+    <span class="pill xp" id="xp" title="Điểm kinh nghiệm">⭐ 0</span>
+  </div>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<nav class="bottom-nav" id="bottomNav">
+  <a href="#/" data-nav="home"><span>🏠</span>Trang chủ</a>
+  <a href="#/srs" data-nav="srs"><span>🃏</span>Ôn từ<b class="badge" id="dueBadge" hidden></b></a>
+  <a href="#/dict" data-nav="dict"><span>🔎</span>Tra từ</a>
+  <a href="#/grammar" data-nav="grammar"><span>📐</span>Ngữ pháp</a>
+  <a href="#/me" data-nav="me"><span>📊</span>Tiến độ</a>
+</nav>
+
+<div class="player" id="player" hidden>
+  <button class="pl-btn" id="plToggle" aria-label="Phát / tạm dừng">▶</button>
+  <div class="pl-main">
+    <div class="pl-title" id="plTitle"></div>
+    <input type="range" id="plSeek" min="0" max="1000" value="0" aria-label="Tua">
+    <div class="pl-time"><span id="plCur">0:00</span><span id="plDur">0:00</span></div>
+  </div>
+  <button class="pl-btn sm" id="plBack" title="Lùi 5 giây">↺5</button>
+  <button class="pl-btn sm" id="plRate" title="Tốc độ">1×</button>
+  <button class="pl-btn sm" id="plLoop" title="Lặp lại">🔁</button>
+  <button class="pl-btn sm" id="plClose" title="Đóng">✕</button>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true">
+    <div class="modal-bar"><span class="modal-title" id="modalTitle"></span><button class="icon-btn" data-close aria-label="Đóng">✕</button></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="data/index.js"></script>
+<script src="js/core.js"></script>
+<script src="js/mindmap.js"></script>
+<script src="js/exercises.js"></script>
+<script src="js/practice.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

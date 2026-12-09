@@ -1,0 +1,4128 @@
+{
+ "id": 12,
+ "vol": 2,
+ "title": "Robots",
+ "titleVi": "Người máy",
+ "introVi": "Chào mừng em đến Triển lãm Rô-bốt Quốc tế! Trong bài này, em sẽ làm quen với rô-bốt gia đình, rô-bốt công nhân, rô-bốt bác sĩ… và học cách nói chúng làm được gì. Em còn học so sánh nhất với tính từ ngắn (the tallest, the smartest) và cách nói đồng ý / không đồng ý.",
+ "goalsVi": [
+  "Từ vựng: các hoạt động hằng ngày (do the dishes, iron clothes, water plants, put toys away...) và các loại rô-bốt",
+  "Phát âm: ngữ điệu xuống ở cuối câu trần thuật",
+  "Ngữ pháp: so sánh nhất của tính từ ngắn (the + adj-est)",
+  "Giao tiếp: bày tỏ sự đồng ý và không đồng ý (I agree with you. / I don't agree with him.)",
+  "Kỹ năng: đọc về triển lãm rô-bốt quốc tế, nói và nghe về việc rô-bốt có thể làm, viết đoạn văn về rô-bốt em muốn có"
+ ],
+ "mindmap": {
+  "center": "ROBOTS",
+  "branches": [
+   {
+    "label": "Daily activities",
+    "labelVi": "Hoạt động hằng ngày",
+    "emoji": "🧹",
+    "items": [
+     "do the dishes",
+     "do the washing",
+     "iron clothes",
+     "make meals",
+     "put toys away",
+     "water plants",
+     "pick fruit",
+     "repair broken machines",
+     "work as a guard"
+    ]
+   },
+   {
+    "label": "Types of robots",
+    "labelVi": "Các loại rô-bốt",
+    "emoji": "🤖",
+    "items": [
+     "home robot",
+     "worker robot",
+     "doctor robot",
+     "teacher robot",
+     "space robot",
+     "space station"
+    ]
+   },
+   {
+    "label": "Describing robots",
+    "labelVi": "Miêu tả rô-bốt",
+    "emoji": "✨",
+    "items": [
+     "useful",
+     "smart",
+     "strong",
+     "fast",
+     "heavy",
+     "broken",
+     "international"
+    ]
+   },
+   {
+    "label": "Robot facts",
+    "labelVi": "Thông tin rô-bốt",
+    "emoji": "📊",
+    "items": [
+     "age",
+     "weight",
+     "height",
+     "price",
+     "choice",
+     "feelings"
+    ]
+   },
+   {
+    "label": "Opinions",
+    "labelVi": "Bày tỏ ý kiến",
+    "emoji": "💬",
+    "items": [
+     "I agree with you.",
+     "I don't agree with him.",
+     "What do you think?"
+    ]
+   },
+   {
+    "label": "Grammar: Superlatives",
+    "labelVi": "So sánh nhất (tính từ ngắn)",
+    "emoji": "🏆",
+    "items": [
+     "the + adj-est: the tallest",
+     "big → the biggest",
+     "heavy → the heaviest",
+     "nice → the nicest",
+     "good → the best"
+    ]
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "w": "do the dishes",
+   "ipa": "/duː ðə ˈdɪʃɪz/",
+   "pos": "phr",
+   "vi": "rửa bát đĩa",
+   "emoji": "🍽️",
+   "topic": "Daily activities",
+   "mem": "dish = cái đĩa → do the dishes = 'làm' đống đĩa = rửa bát. Dùng DO chứ không dùng make!",
+   "ex": [
+    {
+     "en": "It can do the dishes, iron clothes, put toys away ...",
+     "vi": "Nó có thể rửa bát, là quần áo, cất đồ chơi…"
+    },
+    {
+     "en": "It's your turn to do the dishes, Nick!",
+     "vi": "Đến lượt bạn rửa bát rồi đấy, Nick!"
+    },
+    {
+     "en": "I do the dishes after dinner.",
+     "vi": "Mình rửa bát sau bữa tối."
+    },
+    {
+     "en": "We hate doing the housework, so I want it to do the dishes after we have a meal.",
+     "vi": "Chúng tôi ghét làm việc nhà nên tôi muốn nó rửa bát sau khi ăn xong."
+    }
+   ],
+   "col": [
+    "do the dishes after meals",
+    "help Mum do the dishes"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "do the washing",
+   "ipa": "/duː ðə ˈwɒʃɪŋ/",
+   "pos": "phr",
+   "vi": "giặt giũ quần áo",
+   "emoji": "🧺",
+   "topic": "Daily activities",
+   "mem": "wash = giặt, rửa → do the washing = giặt quần áo.",
+   "ex": [
+    {
+     "en": "I can pick fruit but I can't do the washing.",
+     "vi": "Mình có thể hái quả nhưng không biết giặt quần áo."
+    },
+    {
+     "en": "Can V10 do the washing? – Yes, it can.",
+     "vi": "V10 có thể giặt quần áo không? – Có."
+    },
+    {
+     "en": "Home robots can do the washing and iron clothes.",
+     "vi": "Rô-bốt gia đình có thể giặt và là quần áo."
+    },
+    {
+     "en": "My mum does the washing on Sundays.",
+     "vi": "Mẹ mình giặt quần áo vào Chủ nhật."
+    }
+   ],
+   "col": [
+    "do the washing",
+    "do the housework"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "iron",
+   "ipa": "/ˈaɪən/",
+   "pos": "v",
+   "vi": "là, ủi (quần áo)",
+   "emoji": "👔",
+   "topic": "Daily activities",
+   "mem": "Đọc /ˈaɪən/ ('ai-ơn'), chữ r câm! iron vừa là 'sắt', 'bàn là' vừa là 'là quần áo'.",
+   "ex": [
+    {
+     "en": "It can iron clothes.",
+     "vi": "Nó có thể là quần áo."
+    },
+    {
+     "en": "I want it to iron the clothes before I can wear them.",
+     "vi": "Tôi muốn nó là quần áo trước khi tôi mặc."
+    },
+    {
+     "en": "My dad irons his shirts every morning.",
+     "vi": "Bố mình là áo sơ mi mỗi sáng."
+    }
+   ],
+   "col": [
+    "iron clothes",
+    "iron a shirt"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "put away",
+   "ipa": "/pʊt əˈweɪ/",
+   "pos": "v",
+   "vi": "cất, dọn (đi)",
+   "emoji": "🧸",
+   "topic": "Daily activities",
+   "mem": "put = đặt, away = ra chỗ khác → đặt vào chỗ cũ = cất đi. put toys away = cất đồ chơi.",
+   "ex": [
+    {
+     "en": "It can put toys away.",
+     "vi": "Nó có thể cất đồ chơi."
+    },
+    {
+     "en": "Can it put my toys away for me every evening?",
+     "vi": "Nó có thể cất đồ chơi giúp mình mỗi tối không?"
+    },
+    {
+     "en": "Please put your books away.",
+     "vi": "Hãy cất sách của con đi."
+    }
+   ],
+   "col": [
+    "put toys away",
+    "put something away"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "make meals",
+   "ipa": "/meɪk miːlz/",
+   "pos": "phr",
+   "vi": "nấu bữa ăn",
+   "emoji": "🍳",
+   "topic": "Daily activities",
+   "mem": "meal = bữa ăn. make meals = làm (nấu) bữa ăn. Dùng MAKE với meals, DO với dishes.",
+   "ex": [
+    {
+     "en": "Yes, it can even make meals.",
+     "vi": "Đúng, nó thậm chí còn nấu được bữa ăn."
+    },
+    {
+     "en": "My dad makes delicious meals at weekends.",
+     "vi": "Bố mình nấu những bữa ăn ngon vào cuối tuần."
+    },
+    {
+     "en": "Home robots can make meals for us.",
+     "vi": "Rô-bốt gia đình có thể nấu ăn cho chúng ta."
+    }
+   ],
+   "col": [
+    "make delicious meals",
+    "make breakfast"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "repair",
+   "ipa": "/rɪˈpeə/",
+   "pos": "v",
+   "vi": "sửa chữa",
+   "emoji": "🔧",
+   "topic": "Daily activities",
+   "mem": "re- (lại) + pair (cặp) → ghép lại cho đúng cặp = sửa chữa. repair = fix.",
+   "ex": [
+    {
+     "en": "It can move heavy things or repair broken machines.",
+     "vi": "Nó có thể di chuyển đồ nặng hoặc sửa máy móc bị hỏng."
+    },
+    {
+     "en": "Can you repair my broken clock?",
+     "vi": "Bạn có thể sửa cái đồng hồ hỏng của mình không?"
+    },
+    {
+     "en": "My robot helped me repair the broken cooker.",
+     "vi": "Rô-bốt của mình đã giúp mình sửa cái nồi cơm hỏng."
+    }
+   ],
+   "col": [
+    "repair a broken machine",
+    "repair a bike"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "move",
+   "ipa": "/muːv/",
+   "pos": "v",
+   "vi": "di chuyển, dời đi",
+   "emoji": "📦",
+   "topic": "Daily activities",
+   "mem": "move = 'mút' (đọc /muːv/) – di chuyển. move heavy things = khiêng đồ nặng.",
+   "ex": [
+    {
+     "en": "It can move heavy things.",
+     "vi": "Nó có thể di chuyển đồ nặng."
+    },
+    {
+     "en": "He's very strong. He can move a big car!",
+     "vi": "Anh ấy rất khỏe. Anh ấy có thể di chuyển cả một chiếc ô tô lớn!"
+    },
+    {
+     "en": "Can you help me move this table?",
+     "vi": "Bạn giúp mình di chuyển cái bàn này nhé?"
+    }
+   ],
+   "col": [
+    "move heavy things",
+    "move a table"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "water",
+   "ipa": "/ˈwɔːtə/",
+   "pos": "v",
+   "vi": "tưới nước",
+   "emoji": "🪴",
+   "topic": "Daily activities",
+   "mem": "water là danh từ 'nước', nhưng cũng là động từ 'tưới nước': water plants = tưới cây.",
+   "ex": [
+    {
+     "en": "I often water plants after school.",
+     "vi": "Mình thường tưới cây sau giờ học."
+    },
+    {
+     "en": "My father and I water the plants in our garden every morning.",
+     "vi": "Bố và mình tưới cây trong vườn mỗi sáng."
+    },
+    {
+     "en": "It can also water plants and pick fruit.",
+     "vi": "Nó cũng có thể tưới cây và hái quả."
+    }
+   ],
+   "col": [
+    "water plants",
+    "water the flowers"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "pick",
+   "ipa": "/pɪk/",
+   "pos": "v",
+   "vi": "hái, thu hoạch (hoa, quả…)",
+   "emoji": "🍎",
+   "topic": "Daily activities",
+   "mem": "pick = hái. pick fruit = hái quả. (pick up = nhặt lên)",
+   "ex": [
+    {
+     "en": "I can pick fruit but I can't understand your feelings.",
+     "vi": "Mình có thể hái quả nhưng không thể hiểu cảm xúc của bạn."
+    },
+    {
+     "en": "We pick apples in the garden.",
+     "vi": "Chúng mình hái táo trong vườn."
+    },
+    {
+     "en": "My robot can water plants and pick fruit.",
+     "vi": "Rô-bốt của mình có thể tưới cây và hái quả."
+    }
+   ],
+   "col": [
+    "pick fruit",
+    "pick flowers"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "guard",
+   "ipa": "/ɡɑːd/",
+   "pos": "n",
+   "vi": "người bảo vệ, người canh gác; (v) canh gác, bảo vệ",
+   "emoji": "💂",
+   "topic": "Daily activities",
+   "mem": "Chữ u câm: đọc /ɡɑːd/ ('gát'). work as a guard = làm bảo vệ.",
+   "ex": [
+    {
+     "en": "It can work as a guard.",
+     "vi": "Nó có thể làm bảo vệ."
+    },
+    {
+     "en": "A robot works as a guard to keep their house safe.",
+     "vi": "Một rô-bốt làm bảo vệ để giữ an toàn cho ngôi nhà của họ."
+    },
+    {
+     "en": "Robots can work as guards when we're away.",
+     "vi": "Rô-bốt có thể làm bảo vệ khi chúng ta đi vắng."
+    },
+    {
+     "en": "Two dogs guard the farm at night.",
+     "vi": "Hai con chó canh gác trang trại vào ban đêm."
+    }
+   ],
+   "col": [
+    "work as a guard",
+    "security guard"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "understand",
+   "ipa": "/ˌʌndəˈstænd/",
+   "pos": "v",
+   "vi": "hiểu",
+   "emoji": "🧠",
+   "topic": "Daily activities",
+   "mem": "under (dưới) + stand (đứng) → đứng dưới nhìn lên mới thấy hết = hiểu.",
+   "ex": [
+    {
+     "en": "This robot can understand all of what we say.",
+     "vi": "Rô-bốt này có thể hiểu tất cả những gì chúng ta nói."
+    },
+    {
+     "en": "Can robots understand our feelings?",
+     "vi": "Rô-bốt có thể hiểu cảm xúc của chúng ta không?"
+    },
+    {
+     "en": "I don't understand this word.",
+     "vi": "Mình không hiểu từ này."
+    }
+   ],
+   "col": [
+    "understand what we say",
+    "understand our feelings"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "housework",
+   "ipa": "/ˈhaʊswɜːk/",
+   "pos": "n",
+   "vi": "việc nhà",
+   "emoji": "🧹",
+   "topic": "Daily activities",
+   "mem": "house (nhà) + work (việc) = việc nhà. Không đếm được: do the housework.",
+   "ex": [
+    {
+     "en": "Home robots are useful for housework.",
+     "vi": "Rô-bốt gia đình rất hữu ích cho việc nhà."
+    },
+    {
+     "en": "It can do the housework.",
+     "vi": "Nó có thể làm việc nhà."
+    },
+    {
+     "en": "I help my parents with the housework.",
+     "vi": "Mình giúp bố mẹ làm việc nhà."
+    }
+   ],
+   "col": [
+    "do the housework",
+    "help with the housework"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "look after",
+   "ipa": "/lʊk ˈɑːftə/",
+   "pos": "v",
+   "vi": "chăm sóc, trông nom",
+   "emoji": "🤱",
+   "topic": "Daily activities",
+   "mem": "look after = take care of = chăm sóc.",
+   "ex": [
+    {
+     "en": "Doctor robots can look after sick people.",
+     "vi": "Rô-bốt bác sĩ có thể chăm sóc người bệnh."
+    },
+    {
+     "en": "They can even look after your babies when you're away.",
+     "vi": "Chúng thậm chí có thể trông em bé khi bạn đi vắng."
+    },
+    {
+     "en": "I look after my little brother after school.",
+     "vi": "Mình trông em trai sau giờ học."
+    }
+   ],
+   "col": [
+    "look after children",
+    "look after sick people"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "build",
+   "ipa": "/bɪld/",
+   "pos": "v",
+   "vi": "xây dựng",
+   "emoji": "🏗️",
+   "topic": "Daily activities",
+   "mem": "Đọc /bɪld/ ('bin-đ'), chữ u câm. build houses = xây nhà.",
+   "ex": [
+    {
+     "en": "Worker robots can build houses and move heavy things.",
+     "vi": "Rô-bốt công nhân có thể xây nhà và di chuyển đồ nặng."
+    },
+    {
+     "en": "Space robots can build space stations on the Moon.",
+     "vi": "Rô-bốt không gian có thể xây trạm vũ trụ trên Mặt Trăng."
+    },
+    {
+     "en": "They are building a new bridge.",
+     "vi": "Họ đang xây một cây cầu mới."
+    }
+   ],
+   "col": [
+    "build houses",
+    "build space stations"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "robot",
+   "ipa": "/ˈrəʊbɒt/",
+   "pos": "n",
+   "vi": "người máy, rô-bốt",
+   "emoji": "🤖",
+   "topic": "Types of robots",
+   "mem": "Đọc /ˈrəʊbɒt/ ('râu-bọt'), nhấn âm đầu – gần giống 'rô-bốt' tiếng Việt!",
+   "ex": [
+    {
+     "en": "Can you tell us about the robots in the show, please?",
+     "vi": "Ông có thể kể cho chúng cháu về các rô-bốt trong buổi triển lãm không ạ?"
+    },
+    {
+     "en": "That's the biggest robot in the show.",
+     "vi": "Đó là rô-bốt lớn nhất trong buổi triển lãm."
+    },
+    {
+     "en": "My robot is my best friend.",
+     "vi": "Rô-bốt là bạn thân nhất của mình."
+    }
+   ],
+   "col": [
+    "a robot show",
+    "a home robot"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "home robot",
+   "ipa": "/həʊm ˈrəʊbɒt/",
+   "pos": "n",
+   "vi": "rô-bốt gia đình",
+   "emoji": "🏠",
+   "topic": "Types of robots",
+   "mem": "home = nhà → rô-bốt làm việc nhà.",
+   "ex": [
+    {
+     "en": "This is H8, a home robot.",
+     "vi": "Đây là H8, một rô-bốt gia đình."
+    },
+    {
+     "en": "Home robots are useful for housework.",
+     "vi": "Rô-bốt gia đình hữu ích cho việc nhà."
+    },
+    {
+     "en": "My dad bought me a very useful home robot last week.",
+     "vi": "Tuần trước bố mua cho mình một rô-bốt gia đình rất hữu ích."
+    }
+   ],
+   "col": [
+    "a useful home robot"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "worker robot",
+   "ipa": "/ˈwɜːkə ˈrəʊbɒt/",
+   "pos": "n",
+   "vi": "rô-bốt công nhân",
+   "emoji": "👷",
+   "topic": "Types of robots",
+   "mem": "worker = công nhân → rô-bốt làm việc nặng ở công trường, nhà máy.",
+   "ex": [
+    {
+     "en": "It's WB2, a worker robot.",
+     "vi": "Đó là WB2, một rô-bốt công nhân."
+    },
+    {
+     "en": "Worker robots can build houses and move heavy things.",
+     "vi": "Rô-bốt công nhân có thể xây nhà và chuyển đồ nặng."
+    },
+    {
+     "en": "Worker robots work in factories.",
+     "vi": "Rô-bốt công nhân làm việc trong các nhà máy."
+    }
+   ],
+   "col": [
+    "a strong worker robot"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "doctor robot",
+   "ipa": "/ˈdɒktə ˈrəʊbɒt/",
+   "pos": "n",
+   "vi": "rô-bốt bác sĩ",
+   "emoji": "🩺",
+   "topic": "Types of robots",
+   "mem": "doctor = bác sĩ → rô-bốt giúp chữa bệnh, chăm sóc người ốm.",
+   "ex": [
+    {
+     "en": "It's Shifa, a doctor robot.",
+     "vi": "Đó là Shifa, một rô-bốt bác sĩ."
+    },
+    {
+     "en": "Doctor robots can look after sick people.",
+     "vi": "Rô-bốt bác sĩ có thể chăm sóc người bệnh."
+    },
+    {
+     "en": "Doctor robots can help us to find and repair problems in our bodies.",
+     "vi": "Rô-bốt bác sĩ có thể giúp tìm và chữa các vấn đề trong cơ thể chúng ta."
+    }
+   ],
+   "col": [
+    "a smart doctor robot"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "teacher robot",
+   "ipa": "/ˈtiːtʃə ˈrəʊbɒt/",
+   "pos": "n",
+   "vi": "rô-bốt giáo viên",
+   "emoji": "👩‍🏫",
+   "topic": "Types of robots",
+   "mem": "teacher = giáo viên → rô-bốt dạy học.",
+   "ex": [
+    {
+     "en": "Teacher robots are the best choice for children.",
+     "vi": "Rô-bốt giáo viên là lựa chọn tốt nhất cho trẻ em."
+    },
+    {
+     "en": "They can help children to improve their English pronunciation.",
+     "vi": "Chúng có thể giúp trẻ cải thiện phát âm tiếng Anh."
+    },
+    {
+     "en": "Teacher robots can teach on the internet.",
+     "vi": "Rô-bốt giáo viên có thể dạy qua mạng."
+    }
+   ],
+   "col": [
+    "teacher robots"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "space robot",
+   "ipa": "/speɪs ˈrəʊbɒt/",
+   "pos": "n",
+   "vi": "rô-bốt không gian",
+   "emoji": "🚀",
+   "topic": "Types of robots",
+   "mem": "space = không gian, vũ trụ → rô-bốt làm việc ngoài vũ trụ.",
+   "ex": [
+    {
+     "en": "Space robots can build space stations on the Moon and on planets.",
+     "vi": "Rô-bốt không gian có thể xây trạm vũ trụ trên Mặt Trăng và các hành tinh."
+    },
+    {
+     "en": "Space robots work far away from the Earth.",
+     "vi": "Rô-bốt không gian làm việc ở rất xa Trái Đất."
+    },
+    {
+     "en": "I want to design a space robot.",
+     "vi": "Mình muốn thiết kế một rô-bốt không gian."
+    }
+   ],
+   "col": [
+    "space robots"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "space station",
+   "ipa": "/speɪs ˈsteɪʃn/",
+   "pos": "n",
+   "vi": "trạm vũ trụ",
+   "emoji": "🛰️",
+   "topic": "Types of robots",
+   "mem": "station = trạm (bus station, space station). Trạm ở ngoài vũ trụ.",
+   "ex": [
+    {
+     "en": "Space robots can build space stations on the Moon.",
+     "vi": "Rô-bốt không gian có thể xây trạm vũ trụ trên Mặt Trăng."
+    },
+    {
+     "en": "Astronauts live on the space station.",
+     "vi": "Các phi hành gia sống trên trạm vũ trụ."
+    },
+    {
+     "en": "They can build space stations on the Moon and other planets.",
+     "vi": "Chúng có thể xây trạm vũ trụ trên Mặt Trăng và các hành tinh khác."
+    }
+   ],
+   "col": [
+    "build a space station"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "planet",
+   "ipa": "/ˈplænɪt/",
+   "pos": "n",
+   "vi": "hành tinh",
+   "emoji": "🪐",
+   "topic": "Types of robots",
+   "mem": "'Plé-nít' – hành tinh. Trái Đất là a planet; Sao Hỏa (Mars) cũng vậy.",
+   "ex": [
+    {
+     "en": "Space robots can build space stations on the Moon and on planets.",
+     "vi": "Rô-bốt không gian có thể xây trạm vũ trụ trên Mặt Trăng và các hành tinh."
+    },
+    {
+     "en": "The Earth is the third planet from the Sun.",
+     "vi": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời."
+    },
+    {
+     "en": "Venus is the hottest planet in the solar system.",
+     "vi": "Sao Kim là hành tinh nóng nhất trong hệ Mặt Trời."
+    }
+   ],
+   "col": [
+    "other planets",
+    "live on another planet"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "machine",
+   "ipa": "/məˈʃiːn/",
+   "pos": "n",
+   "vi": "máy móc",
+   "emoji": "⚙️",
+   "topic": "Types of robots",
+   "mem": "'Mờ-sin' – nhấn âm 2. washing machine = máy giặt.",
+   "ex": [
+    {
+     "en": "It can repair broken machines.",
+     "vi": "Nó có thể sửa máy móc bị hỏng."
+    },
+    {
+     "en": "Can robots talk to other machines in our house?",
+     "vi": "Rô-bốt có thể nói chuyện với các máy khác trong nhà không?"
+    },
+    {
+     "en": "Our washing machine is broken.",
+     "vi": "Máy giặt nhà mình bị hỏng."
+    }
+   ],
+   "col": [
+    "a broken machine",
+    "washing machine"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "human",
+   "ipa": "/ˈhjuːmən/",
+   "pos": "n",
+   "vi": "con người",
+   "emoji": "🧑",
+   "topic": "Types of robots",
+   "mem": "human = con người (phân biệt với robot, animal).",
+   "ex": [
+    {
+     "en": "It can help sick people and do many things like humans.",
+     "vi": "Nó có thể giúp người bệnh và làm nhiều việc giống như con người."
+    },
+    {
+     "en": "Peter says robots can do everything like humans.",
+     "vi": "Peter nói rô-bốt có thể làm mọi thứ như con người."
+    },
+    {
+     "en": "Robots can talk to humans.",
+     "vi": "Rô-bốt có thể nói chuyện với con người."
+    }
+   ],
+   "col": [
+    "like humans",
+    "human teachers"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "useful",
+   "ipa": "/ˈjuːsfl/",
+   "pos": "adj",
+   "vi": "hữu ích",
+   "emoji": "👍",
+   "topic": "Describing robots",
+   "mem": "use (dùng) + -ful (đầy) → dùng được nhiều = hữu ích.",
+   "ex": [
+    {
+     "en": "It looks very useful!",
+     "vi": "Nó trông rất hữu ích!"
+    },
+    {
+     "en": "My robot is very useful. It helps me a lot.",
+     "vi": "Rô-bốt của mình rất hữu ích. Nó giúp mình rất nhiều."
+    },
+    {
+     "en": "Home robots are the most useful of all types of robots.",
+     "vi": "Rô-bốt gia đình là loại hữu ích nhất trong các loại rô-bốt."
+    }
+   ],
+   "col": [
+    "very useful",
+    "useful for ..."
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "broken",
+   "ipa": "/ˈbrəʊkən/",
+   "pos": "adj",
+   "vi": "bị hỏng, bị vỡ",
+   "emoji": "💔",
+   "topic": "Describing robots",
+   "mem": "break (làm vỡ) → broken (bị vỡ, bị hỏng).",
+   "ex": [
+    {
+     "en": "It can repair broken machines.",
+     "vi": "Nó có thể sửa máy móc bị hỏng."
+    },
+    {
+     "en": "Can you repair my broken clock?",
+     "vi": "Bạn có thể sửa cái đồng hồ hỏng của mình không?"
+    },
+    {
+     "en": "My robot helped me repair the broken cooker.",
+     "vi": "Rô-bốt giúp mình sửa cái nồi hỏng."
+    }
+   ],
+   "col": [
+    "a broken machine",
+    "a broken clock"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "smart",
+   "ipa": "/smɑːt/",
+   "pos": "adj",
+   "vi": "thông minh",
+   "emoji": "🤓",
+   "topic": "Describing robots",
+   "mem": "smart → smarter → the smartest. Smartphone = điện thoại 'thông minh'!",
+   "ex": [
+    {
+     "en": "It's the smartest robot.",
+     "vi": "Nó là rô-bốt thông minh nhất."
+    },
+    {
+     "en": "They're making a very smart robot. It can understand 30 languages.",
+     "vi": "Họ đang làm một rô-bốt rất thông minh. Nó có thể hiểu 30 thứ tiếng."
+    },
+    {
+     "en": "I think dogs are smarter than cats.",
+     "vi": "Mình nghĩ chó thông minh hơn mèo."
+    }
+   ],
+   "col": [
+    "a smart robot",
+    "the smartest"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "strong",
+   "ipa": "/strɒŋ/",
+   "pos": "adj",
+   "vi": "khỏe, mạnh",
+   "emoji": "💪",
+   "topic": "Describing robots",
+   "mem": "strong → stronger → the strongest.",
+   "ex": [
+    {
+     "en": "It's the strongest and fastest robot here.",
+     "vi": "Nó là rô-bốt khỏe nhất và nhanh nhất ở đây."
+    },
+    {
+     "en": "He's very strong. He can move a big car!",
+     "vi": "Anh ấy rất khỏe. Anh ấy có thể di chuyển một chiếc ô tô lớn!"
+    },
+    {
+     "en": "Bonbon can move 10 tons; it's the strongest of all.",
+     "vi": "Bonbon có thể di chuyển 10 tấn; nó khỏe nhất."
+    }
+   ],
+   "col": [
+    "the strongest robot"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "fast",
+   "ipa": "/fɑːst/",
+   "pos": "adj",
+   "vi": "nhanh",
+   "emoji": "⚡",
+   "topic": "Describing robots",
+   "mem": "fast → faster → the fastest.",
+   "ex": [
+    {
+     "en": "This is a very fast car. It can travel at a speed of 300 km per hour.",
+     "vi": "Đây là một chiếc xe rất nhanh. Nó có thể đi với tốc độ 300 km/giờ."
+    },
+    {
+     "en": "WB2 is the fastest robot in the show.",
+     "vi": "WB2 là rô-bốt nhanh nhất trong buổi triển lãm."
+    },
+    {
+     "en": "Travelling by plane is faster than going by car.",
+     "vi": "Đi máy bay nhanh hơn đi ô tô."
+    }
+   ],
+   "col": [
+    "a fast car",
+    "the fastest"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "heavy",
+   "ipa": "/ˈhevi/",
+   "pos": "adj",
+   "vi": "nặng",
+   "emoji": "🏋️",
+   "topic": "Describing robots",
+   "mem": "heavy → heavier → the heaviest (đổi y thành i).",
+   "ex": [
+    {
+     "en": "The table is too heavy for me to move on my own.",
+     "vi": "Cái bàn quá nặng để mình tự di chuyển."
+    },
+    {
+     "en": "It can move heavy things.",
+     "vi": "Nó có thể di chuyển đồ nặng."
+    },
+    {
+     "en": "A3 is the heaviest of the three robots.",
+     "vi": "A3 là rô-bốt nặng nhất trong ba rô-bốt."
+    }
+   ],
+   "col": [
+    "heavy things",
+    "too heavy"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "international",
+   "ipa": "/ˌɪntəˈnæʃnəl/",
+   "pos": "adj",
+   "vi": "quốc tế",
+   "emoji": "🌐",
+   "topic": "Describing robots",
+   "mem": "inter (giữa) + national (quốc gia) → giữa các quốc gia = quốc tế.",
+   "ex": [
+    {
+     "en": "At an International Robot Show.",
+     "vi": "Tại một Triển lãm Rô-bốt Quốc tế."
+    },
+    {
+     "en": "Today there is an international robot show in Ha Noi.",
+     "vi": "Hôm nay có một triển lãm rô-bốt quốc tế ở Hà Nội."
+    },
+    {
+     "en": "English is an international language.",
+     "vi": "Tiếng Anh là một ngôn ngữ quốc tế."
+    }
+   ],
+   "col": [
+    "an international robot show",
+    "an international school"
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "age",
+   "ipa": "/eɪdʒ/",
+   "pos": "n",
+   "vi": "tuổi, độ tuổi",
+   "emoji": "🎂",
+   "topic": "Robot facts",
+   "mem": "age đọc 'ây-dʒ'. What's your age? = Bạn bao nhiêu tuổi?",
+   "ex": [
+    {
+     "en": "Look at the information of the three robots: age, weight, height and price.",
+     "vi": "Hãy xem thông tin về ba rô-bốt: tuổi, cân nặng, chiều cao và giá."
+    },
+    {
+     "en": "M10 is the youngest of the three robots. Its age is 5.",
+     "vi": "M10 là rô-bốt trẻ nhất trong ba rô-bốt. Nó 5 tuổi."
+    },
+    {
+     "en": "Children at the age of 11 are in grade 6.",
+     "vi": "Trẻ 11 tuổi học lớp 6."
+    }
+   ],
+   "col": [
+    "at the age of ...",
+    "the same age"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "weight",
+   "ipa": "/weɪt/",
+   "pos": "n",
+   "vi": "cân nặng, trọng lượng",
+   "emoji": "⚖️",
+   "topic": "Robot facts",
+   "mem": "Chữ gh câm: đọc /weɪt/ giống 'wait'. weigh (cân) → weight (cân nặng).",
+   "ex": [
+    {
+     "en": "Robot H9's weight is 45 kg.",
+     "vi": "Cân nặng của rô-bốt H9 là 45 kg."
+    },
+    {
+     "en": "Decide what your robot is like: weight, height, etc.",
+     "vi": "Hãy quyết định rô-bốt của nhóm trông thế nào: cân nặng, chiều cao…"
+    },
+    {
+     "en": "What's your weight?",
+     "vi": "Bạn nặng bao nhiêu?"
+    }
+   ],
+   "col": [
+    "weight and height"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "height",
+   "ipa": "/haɪt/",
+   "pos": "n",
+   "vi": "chiều cao",
+   "emoji": "📏",
+   "topic": "Robot facts",
+   "mem": "high (cao) → height (chiều cao). Đọc /haɪt/ như 'hai-t'.",
+   "ex": [
+    {
+     "en": "A3's height is 150 cm. It's the tallest.",
+     "vi": "Chiều cao của A3 là 150 cm. Nó cao nhất."
+    },
+    {
+     "en": "My height is 1.45 metres.",
+     "vi": "Chiều cao của mình là 1,45 mét."
+    },
+    {
+     "en": "Write the robot's weight and height.",
+     "vi": "Hãy viết cân nặng và chiều cao của rô-bốt."
+    }
+   ],
+   "col": [
+    "height and weight"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "price",
+   "ipa": "/praɪs/",
+   "pos": "n",
+   "vi": "giá cả",
+   "emoji": "🏷️",
+   "topic": "Robot facts",
+   "mem": "price = giá tiền. What's the price? = Giá bao nhiêu?",
+   "ex": [
+    {
+     "en": "The price of M10 is $1,800. It's the most expensive.",
+     "vi": "Giá của M10 là 1.800 đô-la. Nó đắt nhất."
+    },
+    {
+     "en": "H9 has the lowest price.",
+     "vi": "H9 có giá thấp nhất."
+    },
+    {
+     "en": "What's the price of this robot?",
+     "vi": "Con rô-bốt này giá bao nhiêu?"
+    }
+   ],
+   "col": [
+    "the price of ...",
+    "a low price"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "choice",
+   "ipa": "/tʃɔɪs/",
+   "pos": "n",
+   "vi": "sự lựa chọn",
+   "emoji": "✅",
+   "topic": "Robot facts",
+   "mem": "choose (chọn) → choice (sự lựa chọn).",
+   "ex": [
+    {
+     "en": "Teacher robots are the best choice for children.",
+     "vi": "Rô-bốt giáo viên là lựa chọn tốt nhất cho trẻ em."
+    },
+    {
+     "en": "You have two choices.",
+     "vi": "Bạn có hai lựa chọn."
+    },
+    {
+     "en": "It's a good choice!",
+     "vi": "Đó là một lựa chọn tốt!"
+    }
+   ],
+   "col": [
+    "the best choice",
+    "a good choice"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "feelings",
+   "ipa": "/ˈfiːlɪŋz/",
+   "pos": "n",
+   "vi": "cảm xúc, tình cảm",
+   "emoji": "💗",
+   "topic": "Robot facts",
+   "mem": "feel (cảm thấy) → feelings (cảm xúc). Thường dùng số nhiều.",
+   "ex": [
+    {
+     "en": "I can't understand your feelings.",
+     "vi": "Mình không thể hiểu cảm xúc của bạn."
+    },
+    {
+     "en": "It can also understand my feelings.",
+     "vi": "Nó cũng có thể hiểu cảm xúc của mình."
+    },
+    {
+     "en": "He didn't understand her feelings.",
+     "vi": "Cậu ấy không hiểu cảm xúc của cô ấy."
+    }
+   ],
+   "col": [
+    "understand our feelings",
+    "hurt someone's feelings"
+   ],
+   "src": "Glossary"
+  },
+  {
+   "w": "agree",
+   "ipa": "/əˈɡriː/",
+   "pos": "v",
+   "vi": "đồng ý",
+   "emoji": "🙆",
+   "topic": "Opinions",
+   "mem": "agree = đồng ý. I agree with you. = Mình đồng ý với bạn.",
+   "ex": [
+    {
+     "en": "I agree with you.",
+     "vi": "Mình đồng ý với bạn."
+    },
+    {
+     "en": "I agree with this.",
+     "vi": "Mình đồng ý với điều này."
+    },
+    {
+     "en": "Do you agree with that?",
+     "vi": "Bạn có đồng ý với điều đó không?"
+    }
+   ],
+   "col": [
+    "agree with somebody",
+    "I agree."
+   ],
+   "src": "SGK"
+  },
+  {
+   "w": "disagree",
+   "ipa": "/ˌdɪsəˈɡriː/",
+   "pos": "v",
+   "vi": "không đồng ý",
+   "emoji": "🙅",
+   "topic": "Opinions",
+   "mem": "dis- (không) + agree → không đồng ý. Nói lịch sự: I don't agree with him.",
+   "ex": [
+    {
+     "en": "I don't agree with him.",
+     "vi": "Mình không đồng ý với cậu ấy."
+    },
+    {
+     "en": "I'm sorry, I don't agree.",
+     "vi": "Xin lỗi, mình không đồng ý."
+    },
+    {
+     "en": "Do you agree or disagree with these statements?",
+     "vi": "Bạn đồng ý hay không đồng ý với những ý kiến này?"
+    }
+   ],
+   "col": [
+    "disagree with somebody"
+   ],
+   "src": "SGK"
+  }
+ ],
+ "phrases": [
+  {
+   "en": "I agree with you.",
+   "vi": "Mình đồng ý với bạn.",
+   "noteVi": "bày tỏ sự đồng ý"
+  },
+  {
+   "en": "I don't agree with him.",
+   "vi": "Mình không đồng ý với cậu ấy.",
+   "noteVi": "bày tỏ sự không đồng ý"
+  },
+  {
+   "en": "I'm sorry, I don't agree.",
+   "vi": "Xin lỗi, mình không đồng ý.",
+   "noteVi": "không đồng ý một cách lịch sự"
+  },
+  {
+   "en": "Yes, definitely. / No, definitely not.",
+   "vi": "Chắc chắn rồi. / Chắc chắn là không.",
+   "noteVi": "đồng ý / phản đối mạnh"
+  },
+  {
+   "en": "What do you think?",
+   "vi": "Bạn nghĩ sao?",
+   "noteVi": "hỏi ý kiến"
+  },
+  {
+   "en": "Do you agree with that?",
+   "vi": "Bạn có đồng ý với điều đó không?",
+   "noteVi": "hỏi ý kiến"
+  },
+  {
+   "en": "What can it do?",
+   "vi": "Nó có thể làm gì?",
+   "noteVi": "hỏi về khả năng của rô-bốt"
+  },
+  {
+   "en": "It looks very useful!",
+   "vi": "Nó trông rất hữu ích!",
+   "noteVi": "khen một đồ vật"
+  },
+  {
+   "en": "What am I doing? – You're doing the dishes.",
+   "vi": "Mình đang làm gì? – Bạn đang rửa bát.",
+   "noteVi": "trò chơi đoán hành động"
+  }
+ ],
+ "pron": {
+  "sounds": [
+   {
+    "ipa": "↘ (falling tone)",
+    "tipVi": "Trong câu trần thuật (câu kể), giọng thường đi XUỐNG ở cuối câu, nhất là ở âm tiết nhấn cuối cùng. Giống như khi em nói chắc chắn một điều gì đó.",
+    "spellVi": "Đánh dấu ↘ ở từ cuối: We go to school every MORNing ↘.",
+    "words": [
+     "plants",
+     "humans",
+     "weekends",
+     "robots",
+     "robot"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I often water plants after school. ↘",
+    "vi": "Mình thường tưới cây sau giờ học."
+   },
+   {
+    "en": "Shifa can do many things like humans. ↘",
+    "vi": "Shifa có thể làm nhiều việc như con người."
+   },
+   {
+    "en": "My dad makes delicious meals at weekends. ↘",
+    "vi": "Bố mình nấu những bữa ăn ngon vào cuối tuần."
+   },
+   {
+    "en": "WB2 is the strongest of all the robots. ↘",
+    "vi": "WB2 là rô-bốt khỏe nhất trong tất cả các rô-bốt."
+   },
+   {
+    "en": "H8 is a home robot. ↘",
+    "vi": "H8 là một rô-bốt gia đình."
+   }
+  ],
+  "tongueTwister": {
+   "en": "I've got a robot toy, a robot toy. He can run, jump and climb. He's such a good boy, such a good boy. He's my best toy at all times.",
+   "vi": "Mình có một rô-bốt đồ chơi, một rô-bốt đồ chơi. Cậu ấy biết chạy, nhảy và leo trèo. Cậu ấy thật ngoan, thật ngoan. Cậu ấy là đồ chơi tuyệt nhất của mình mọi lúc. (bài chant trong SBT)"
+  }
+ },
+ "grammar": [
+  {
+   "id": "superlatives-short",
+   "title": "Superlative adjectives: short adjectives",
+   "titleVi": "So sánh nhất với tính từ ngắn",
+   "emoji": "🏆",
+   "explainVi": "Dùng **so sánh nhất** để so sánh **ba người / vật trở lên**, nói ai/cái gì **nhất** trong nhóm.\nVới **tính từ ngắn** (1 âm tiết, hoặc 2 âm tiết tận cùng -y): **the + tính từ + -est**.\nVD: tall → **the tallest**, big → **the biggest**, heavy → **the heaviest**.",
+   "forms": [
+    {
+     "label": "Cấu trúc",
+     "pattern": "S + be + the + adj-est (+ N) + of / in ...",
+     "ex": {
+      "en": "Tom is the tallest in his class.",
+      "vi": "Tom cao nhất lớp."
+     }
+    },
+    {
+     "label": "Với 'of'",
+     "pattern": "the + adj-est + of + (the three / all ...)",
+     "ex": {
+      "en": "This is the biggest of the three bags.",
+      "vi": "Đây là cái túi to nhất trong ba cái túi."
+     }
+    },
+    {
+     "label": "Với 'in'",
+     "pattern": "the + adj-est + N + in + (nơi chốn / nhóm)",
+     "ex": {
+      "en": "That's the biggest robot in the show.",
+      "vi": "Đó là rô-bốt lớn nhất trong buổi triển lãm."
+     }
+    },
+    {
+     "label": "Câu hỏi",
+     "pattern": "Who / What is the + adj-est ...?",
+     "ex": {
+      "en": "Who is the tallest in your family?",
+      "vi": "Ai cao nhất trong gia đình bạn?"
+     }
+    }
+   ],
+   "uses": [
+    {
+     "vi": "So sánh từ 3 người / vật trở lên",
+     "ex": {
+      "en": "A3 is the tallest of the three robots.",
+      "vi": "A3 cao nhất trong ba rô-bốt."
+     }
+    },
+    {
+     "vi": "Nói về điều 'nhất' trong một nơi / nhóm",
+     "ex": {
+      "en": "The hottest desert of all is the Sahara.",
+      "vi": "Sa mạc nóng nhất là Sahara."
+     }
+    }
+   ],
+   "signals": [
+    "the ... -est",
+    "of all",
+    "of the three",
+    "in the world",
+    "in my class"
+   ],
+   "notesVi": [
+    "Thêm -est: tall → tallest, fast → fastest, small → smallest, cheap → cheapest.",
+    "Tận cùng -e: chỉ thêm -st: nice → nicest, large → largest.",
+    "1 nguyên âm + 1 phụ âm cuối → gấp đôi phụ âm: big → biggest, hot → hottest, wet → wettest.",
+    "Tận cùng phụ âm + y: đổi y → i + est: heavy → heaviest, noisy → noisiest, tidy → tidiest.",
+    "Bất quy tắc: good → the best, bad → the worst.",
+    "Luôn có 'the' trước tính từ so sánh nhất.",
+    "So sánh hơn (2 vật): adj-er + than: tidier than, faster than."
+   ],
+   "mistakes": [
+    {
+     "wrong": "Tom is tallest in his class.",
+     "right": "Tom is the tallest in his class.",
+     "whyVi": "So sánh nhất phải có 'the'."
+    },
+    {
+     "wrong": "This is the bigest bag.",
+     "right": "This is the biggest bag.",
+     "whyVi": "big: 1 nguyên âm + 1 phụ âm → gấp đôi g."
+    },
+    {
+     "wrong": "It's the heavyest robot.",
+     "right": "It's the heaviest robot.",
+     "whyVi": "heavy: đổi y → i rồi thêm -est."
+    },
+    {
+     "wrong": "He is the most tall boy.",
+     "right": "He is the tallest boy.",
+     "whyVi": "tall là tính từ ngắn → dùng -est, không dùng most."
+    }
+   ],
+   "tipVi": "Thần chú: 'Ba người trở lên – THE và EST liền tay; Y đổi I, phụ âm gấp đôi – big, hot nhớ ngay!'",
+   "table": {
+    "head": [
+     "Quy tắc",
+     "Tính từ",
+     "So sánh nhất"
+    ],
+    "rows": [
+     [
+      "+ est",
+      "fast, tall, small, cheap, light, quiet",
+      "the fastest, the tallest, the smallest, the cheapest, the lightest, the quietest"
+     ],
+     [
+      "-e + st",
+      "nice, large",
+      "the nicest, the largest"
+     ],
+     [
+      "gấp đôi phụ âm + est",
+      "big, hot, wet",
+      "the biggest, the hottest, the wettest"
+     ],
+     [
+      "y → i + est",
+      "heavy, noisy, tidy",
+      "the heaviest, the noisiest, the tidiest"
+     ],
+     [
+      "bất quy tắc",
+      "good, bad",
+      "the best, the worst"
+     ]
+    ]
+   },
+   "practice": [
+    {
+     "src": "Thêm",
+     "sec": "Ngữ pháp – So sánh nhất",
+     "skill": "grammar",
+     "title": "Write the superlative form.",
+     "titleVi": "Viết dạng so sánh nhất (có the).",
+     "type": "fill",
+     "items": [
+      {
+       "q": "small → ___",
+       "a": [
+        "the smallest"
+       ],
+       "exp": ""
+      },
+      {
+       "q": "big → ___",
+       "a": [
+        "the biggest"
+       ],
+       "exp": ""
+      },
+      {
+       "q": "happy → ___",
+       "a": [
+        "the happiest"
+       ],
+       "exp": ""
+      },
+      {
+       "q": "large → ___",
+       "a": [
+        "the largest"
+       ],
+       "exp": ""
+      },
+      {
+       "q": "thin → ___",
+       "a": [
+        "the thinnest"
+       ],
+       "exp": ""
+      },
+      {
+       "q": "easy → ___",
+       "a": [
+        "the easiest"
+       ],
+       "exp": ""
+      },
+      {
+       "q": "strong → ___",
+       "a": [
+        "the strongest"
+       ],
+       "exp": ""
+      },
+      {
+       "q": "good → ___",
+       "a": [
+        "the best"
+       ],
+       "exp": ""
+      }
+     ]
+    },
+    {
+     "src": "Thêm",
+     "sec": "Ngữ pháp – So sánh nhất",
+     "skill": "grammar",
+     "title": "Choose the correct answer.",
+     "titleVi": "Chọn đáp án đúng.",
+     "type": "mcq",
+     "items": [
+      {
+       "q": "Mount Everest is ___ mountain in the world.",
+       "opts": [
+        "the highest",
+        "higher",
+        "the higher"
+       ],
+       "a": 0,
+       "exp": "So sánh với cả thế giới → so sánh nhất."
+      },
+      {
+       "q": "My robot is ___ than yours.",
+       "opts": [
+        "the smartest",
+        "smarter",
+        "smart"
+       ],
+       "a": 1,
+       "exp": "Có 'than' → so sánh hơn."
+      },
+      {
+       "q": "This is ___ day of the year.",
+       "opts": [
+        "the hotest",
+        "the hottest",
+        "hottest"
+       ],
+       "a": 1,
+       "exp": "hot → hottest, có the."
+      },
+      {
+       "q": "H9 is ___ of the three robots.",
+       "opts": [
+        "the cheapest",
+        "cheaper",
+        "the cheaper"
+       ],
+       "a": 0,
+       "exp": "of the three → so sánh nhất."
+      },
+      {
+       "q": "Who is ___ student in your class?",
+       "opts": [
+        "the funniest",
+        "the funnyest",
+        "funnier"
+       ],
+       "a": 0,
+       "exp": "funny → funniest."
+      },
+      {
+       "q": "Nam is the ___ boy in our team.",
+       "opts": [
+        "fast",
+        "faster",
+        "fastest"
+       ],
+       "a": 2,
+       "exp": "the + fastest."
+      },
+      {
+       "q": "This is the ___ cake I've ever eaten.",
+       "opts": [
+        "goodest",
+        "best",
+        "better"
+       ],
+       "a": 1,
+       "exp": "good → the best (bất quy tắc)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "sec": "Getting Started",
+   "title": "At an International Robot Show",
+   "page": 58,
+   "summaryVi": "Nick và Phong tham quan Triển lãm Rô-bốt Quốc tế, được tiến sĩ Adams giới thiệu rô-bốt gia đình H8, rô-bốt công nhân WB2 và rô-bốt bác sĩ Shifa.",
+   "blocks": [
+    {
+     "kind": "dialogue",
+     "track": 37,
+     "label": "1. Listen and read.",
+     "lines": [
+      {
+       "sp": "Nick",
+       "en": "Dr Adams! Can you tell us about the robots in the show, please?",
+       "vi": "Tiến sĩ Adams! Ông có thể kể cho chúng cháu về các rô-bốt trong triển lãm được không ạ?"
+      },
+      {
+       "sp": "Dr Adams",
+       "en": "Sure. This is H8, a home robot. It can do the dishes, iron clothes, put toys away ...",
+       "vi": "Được chứ. Đây là H8, một rô-bốt gia đình. Nó có thể rửa bát, là quần áo, cất đồ chơi…"
+      },
+      {
+       "sp": "Nick",
+       "en": "It looks very useful!",
+       "vi": "Nó trông rất hữu ích!"
+      },
+      {
+       "sp": "Dr Adams",
+       "en": "Yes, it can even make meals.",
+       "vi": "Đúng vậy, nó thậm chí còn nấu được bữa ăn."
+      },
+      {
+       "sp": "Phong",
+       "en": "Look! That's the biggest robot in the show.",
+       "vi": "Nhìn kìa! Đó là rô-bốt lớn nhất trong triển lãm."
+      },
+      {
+       "sp": "Dr Adams",
+       "en": "Right, it's WB2, a worker robot. It's the strongest and fastest robot here.",
+       "vi": "Đúng rồi, đó là WB2, một rô-bốt công nhân. Nó là rô-bốt khỏe nhất và nhanh nhất ở đây."
+      },
+      {
+       "sp": "Nick",
+       "en": "What can it do?",
+       "vi": "Nó có thể làm gì ạ?"
+      },
+      {
+       "sp": "Dr Adams",
+       "en": "It can move heavy things or repair broken machines.",
+       "vi": "Nó có thể di chuyển đồ nặng hoặc sửa máy móc bị hỏng."
+      },
+      {
+       "sp": "Nick",
+       "en": "And what is this?",
+       "vi": "Còn đây là gì ạ?"
+      },
+      {
+       "sp": "Dr Adams",
+       "en": "It's Shifa, a doctor robot. It's the smartest robot. It can help sick people and do many things like humans.",
+       "vi": "Đó là Shifa, một rô-bốt bác sĩ. Nó là rô-bốt thông minh nhất. Nó có thể giúp người bệnh và làm nhiều việc giống như con người."
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "label": "4. Match the following activities with the pictures.",
+     "items": [
+      {
+       "en": "iron clothes",
+       "vi": "là quần áo"
+      },
+      {
+       "en": "make meals",
+       "vi": "nấu bữa ăn"
+      },
+      {
+       "en": "move heavy things",
+       "vi": "di chuyển đồ nặng"
+      },
+      {
+       "en": "do the dishes",
+       "vi": "rửa bát đĩa"
+      },
+      {
+       "en": "repair a broken machine",
+       "vi": "sửa máy bị hỏng"
+      },
+      {
+       "en": "put toys away",
+       "vi": "cất đồ chơi"
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "5. GAME: Miming",
+     "en": "A: What am I doing?\nB: You're doing the dishes.\nA: Yes, that's right. / No, try again.",
+     "vi": "A: Mình đang làm gì?\nB: Bạn đang rửa bát.\nA: Đúng rồi. / Không, đoán lại đi.\n→ Một bạn diễn tả bằng hành động, các bạn khác đoán."
+    }
+   ]
+  },
+  {
+   "sec": "A Closer Look 1",
+   "title": "Vocabulary & Pronunciation",
+   "page": 60,
+   "summaryVi": "Học các cụm động từ chỉ hoạt động hằng ngày và ngữ điệu xuống ở cuối câu trần thuật.",
+   "blocks": [
+    {
+     "kind": "list",
+     "track": 38,
+     "label": "1. Match the verbs in column A to the words or phrases in column B. Then listen, check and repeat them.",
+     "items": [
+      {
+       "en": "understand our feelings",
+       "vi": "hiểu cảm xúc của chúng ta"
+      },
+      {
+       "en": "pick fruit",
+       "vi": "hái quả"
+      },
+      {
+       "en": "do the washing",
+       "vi": "giặt quần áo"
+      },
+      {
+       "en": "water plants",
+       "vi": "tưới cây"
+      },
+      {
+       "en": "work as a guard",
+       "vi": "làm bảo vệ"
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "2. Tell your partner the activities in 1 you can or can't do now.",
+     "en": "Example: I can pick fruit but I can't understand your feelings.",
+     "vi": "VD: Mình có thể hái quả nhưng mình không thể hiểu cảm xúc của bạn."
+    },
+    {
+     "kind": "box",
+     "label": "3. Read the information about V10, a robot, can or can't do. Ask and answer questions.",
+     "en": "Skills of V10 – Can: do the washing, work as a guard, water plants. Can't: repair a broken machine, read our moods, understand what we say.\nA: Can V10 do the washing?\nB: Yes, it can.",
+     "vi": "Kỹ năng của V10 – Có thể: giặt quần áo, làm bảo vệ, tưới cây. Không thể: sửa máy hỏng, đọc tâm trạng của chúng ta, hiểu điều chúng ta nói.\nA: V10 có giặt quần áo được không?\nB: Có, nó làm được."
+    },
+    {
+     "kind": "list",
+     "track": 39,
+     "label": "Pronunciation – Falling tone in statements. 4. Listen and repeat the following sentences.",
+     "items": [
+      {
+       "en": "I often water plants after school. ↘",
+       "vi": "Mình thường tưới cây sau giờ học."
+      },
+      {
+       "en": "Shifa can do many things like humans. ↘",
+       "vi": "Shifa có thể làm nhiều việc như con người."
+      },
+      {
+       "en": "My dad makes delicious meals at weekends. ↘",
+       "vi": "Bố mình nấu những bữa ăn ngon vào cuối tuần."
+      },
+      {
+       "en": "WB2 is the strongest of all the robots. ↘",
+       "vi": "WB2 là rô-bốt khỏe nhất trong tất cả các rô-bốt."
+      },
+      {
+       "en": "H8 is a home robot. ↘",
+       "vi": "H8 là một rô-bốt gia đình."
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "Remember!",
+     "en": "Our voice often goes down at the end of a statement.\nExample: We go to school every morning. ↘",
+     "vi": "Giọng của chúng ta thường đi xuống ở cuối câu trần thuật.\nVD: Chúng mình đi học mỗi sáng. ↘"
+    },
+    {
+     "kind": "text",
+     "track": 40,
+     "label": "5. Practise saying the statements in the following paragraph. Then listen and repeat.",
+     "paras": [
+      {
+       "en": "My robot is Jimba. It's a home robot. It's very helpful. It can do the housework. It can also water plants and pick fruit. It can work as a guard. I love my robot very much.",
+       "vi": "Rô-bốt của mình là Jimba. Nó là một rô-bốt gia đình. Nó rất hay giúp đỡ. Nó có thể làm việc nhà. Nó cũng có thể tưới cây và hái quả. Nó có thể làm bảo vệ. Mình rất yêu rô-bốt của mình."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "A Closer Look 2",
+   "title": "Grammar: Superlative adjectives (short adjectives)",
+   "page": 61,
+   "summaryVi": "Học so sánh nhất với tính từ ngắn để so sánh ba người / vật trở lên.",
+   "blocks": [
+    {
+     "kind": "box",
+     "label": "Remember! – Superlative adjectives: short adjectives",
+     "en": "We use superlative adjectives to compare three or more people or things.\nExamples:\n– Tom is the tallest in his class.\n– This is the biggest of the three bags.",
+     "vi": "Chúng ta dùng tính từ so sánh nhất để so sánh ba người hoặc vật trở lên.\nVí dụ:\n– Tom cao nhất lớp.\n– Đây là cái túi to nhất trong ba cái túi."
+    },
+    {
+     "kind": "text",
+     "label": "4. Look at the information of the three robots: M10, H9, and A3.",
+     "paras": [
+      {
+       "en": "M10: age 5, weight 20 kg, height 80 cm, price $1,800.",
+       "vi": "M10: 5 tuổi, nặng 20 kg, cao 80 cm, giá 1.800 đô-la."
+      },
+      {
+       "en": "H9: age 7, weight 45 kg, height 120 cm, price $1,000.",
+       "vi": "H9: 7 tuổi, nặng 45 kg, cao 120 cm, giá 1.000 đô-la."
+      },
+      {
+       "en": "A3: age 10, weight 50 kg, height 150 cm, price $1,500.",
+       "vi": "A3: 10 tuổi, nặng 50 kg, cao 150 cm, giá 1.500 đô-la."
+      },
+      {
+       "en": "A: A3 is the tallest of the three robots. B: M10 is the youngest of the three robots.",
+       "vi": "A: A3 cao nhất trong ba rô-bốt. B: M10 trẻ nhất trong ba rô-bốt."
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "5. GAME: Find someone who ...",
+     "en": "Ask your partner to find in your class someone who is the tallest / the shortest / the oldest / the biggest / the smartest / the smallest.",
+     "vi": "Hỏi bạn cặp để tìm trong lớp ai là người cao nhất / thấp nhất / lớn tuổi nhất / to con nhất / thông minh nhất / nhỏ nhất."
+    }
+   ]
+  },
+  {
+   "sec": "Communication",
+   "title": "Expressing agreement and disagreement & My robot's abilities",
+   "page": 63,
+   "summaryVi": "Học cách nói đồng ý / không đồng ý và nghe chương trình radio về khả năng của rô-bốt.",
+   "blocks": [
+    {
+     "kind": "dialogue",
+     "track": 41,
+     "label": "Everyday English – 1. Listen and read the dialogues. Pay attention to the highlighted sentences.",
+     "lines": [
+      {
+       "sp": "A",
+       "en": "I think robots can help us a lot in our daily life.",
+       "vi": "Mình nghĩ rô-bốt có thể giúp chúng ta rất nhiều trong cuộc sống hằng ngày."
+      },
+      {
+       "sp": "B",
+       "en": "I agree with you.",
+       "vi": "Mình đồng ý với bạn."
+      },
+      {
+       "sp": "A",
+       "en": "Peter says robots can do everything like humans.",
+       "vi": "Peter nói rô-bốt có thể làm mọi thứ như con người."
+      },
+      {
+       "sp": "B",
+       "en": "I don't agree with him.",
+       "vi": "Mình không đồng ý với cậu ấy."
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "label": "2. Express your opinions about the following statements.",
+     "items": [
+      {
+       "en": "Home robots are the most useful of all types of robots.",
+       "vi": "Rô-bốt gia đình là loại hữu ích nhất trong các loại rô-bốt."
+      },
+      {
+       "en": "Some people can use robots to do bad things.",
+       "vi": "Một số người có thể dùng rô-bốt để làm việc xấu."
+      },
+      {
+       "en": "Robots will use too much electricity in the future.",
+       "vi": "Trong tương lai rô-bốt sẽ dùng quá nhiều điện."
+      }
+     ]
+    },
+    {
+     "kind": "dialogue",
+     "track": 42,
+     "label": "My robot's abilities – 3. Listen to the radio programme from 4Teen News. Then fill the blanks with the words you hear.",
+     "lines": [
+      {
+       "sp": "Speaker",
+       "en": "Today we ask our friends: Tom from Australia, Linh from Viet Nam and Nobita from Japan to tell us about their robots. Tom, would you like to start?",
+       "vi": "Hôm nay chúng ta hỏi các bạn: Tom đến từ Úc, Linh đến từ Việt Nam và Nobita đến từ Nhật Bản kể về rô-bốt của mình. Tom, bạn có muốn bắt đầu không?"
+      },
+      {
+       "sp": "Tom",
+       "en": "Well, my robot can (1) ___ what I say. It can also understand my feelings. It's the (2) ___ robot.",
+       "vi": "À, rô-bốt của mình có thể (1)… điều mình nói. Nó cũng có thể hiểu cảm xúc của mình. Nó là rô-bốt (2)… nhất."
+      },
+      {
+       "sp": "Speaker",
+       "en": "Linh?",
+       "vi": "Linh thì sao?"
+      },
+      {
+       "sp": "Linh",
+       "en": "My robot is my best friend. It does a lot for me: clean the floor, (3) ___ my toys away, and ...",
+       "vi": "Rô-bốt là bạn thân nhất của mình. Nó làm nhiều việc cho mình: lau nhà, (3)… đồ chơi, và…"
+      },
+      {
+       "sp": "Speaker",
+       "en": "And Nobita?",
+       "vi": "Còn Nobita?"
+      },
+      {
+       "sp": "Nobita",
+       "en": "My robot is very useful. It helps me a lot. It can (4) ___ my plants and even work as a (5) ___.",
+       "vi": "Rô-bốt của mình rất hữu ích. Nó giúp mình rất nhiều. Nó có thể (4)… cây của mình và thậm chí làm (5)…."
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "4–5. Interview three friends about what abilities they want their robots to have. Report your results to the class.",
+     "en": "A: What do you want your robot to do?\nB: I want my robot to do the dishes and help me with my homework.\nReport: Lan wants her robot to do the dishes and help her with her homework.",
+     "vi": "A: Bạn muốn rô-bốt của bạn làm gì?\nB: Mình muốn rô-bốt rửa bát và giúp mình làm bài tập.\nBáo cáo: Lan muốn rô-bốt của bạn ấy rửa bát và giúp bạn ấy làm bài tập."
+    }
+   ]
+  },
+  {
+   "sec": "Skills 1",
+   "title": "Reading & Speaking: An international robot show",
+   "page": 64,
+   "summaryVi": "Đọc bài về triển lãm rô-bốt quốc tế ở Hà Nội và các loại rô-bốt; nói về việc rô-bốt có thể làm ở những nơi khác nhau.",
+   "blocks": [
+    {
+     "kind": "list",
+     "label": "1. Work in pairs. Discuss the following questions.",
+     "items": [
+      {
+       "en": "What types of robots are there?",
+       "vi": "Có những loại rô-bốt nào?"
+      },
+      {
+       "en": "What robots are children interested in?",
+       "vi": "Trẻ em thích những loại rô-bốt nào?"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "2. Read the text and choose the best answer to each of the questions.",
+     "paras": [
+      {
+       "en": "Today there is an international robot show in Ha Noi. People can see many types of robots there.",
+       "vi": "Hôm nay có một triển lãm rô-bốt quốc tế ở Hà Nội. Mọi người có thể xem nhiều loại rô-bốt ở đó."
+      },
+      {
+       "en": "Home robots are useful for housework. They can do most of the housework: cook meals, clean the house, do the washing, and iron clothes.",
+       "vi": "Rô-bốt gia đình rất hữu ích cho việc nhà. Chúng có thể làm hầu hết việc nhà: nấu ăn, dọn nhà, giặt giũ và là quần áo."
+      },
+      {
+       "en": "Teacher robots are the best choice for children. They can help them to study. They can teach them English, literature, maths and other subjects. They can also help children to improve their English pronunciation.",
+       "vi": "Rô-bốt giáo viên là lựa chọn tốt nhất cho trẻ em. Chúng có thể giúp trẻ học. Chúng có thể dạy tiếng Anh, văn, toán và các môn khác. Chúng cũng có thể giúp trẻ cải thiện phát âm tiếng Anh."
+      },
+      {
+       "en": "People are also interested in other types of robots at the show. Worker robots can build houses and move heavy things; doctor robots can look after sick people and space robots can build space stations on the Moon and on planets.",
+       "vi": "Mọi người cũng quan tâm đến các loại rô-bốt khác ở triển lãm. Rô-bốt công nhân có thể xây nhà và di chuyển đồ nặng; rô-bốt bác sĩ có thể chăm sóc người bệnh và rô-bốt không gian có thể xây trạm vũ trụ trên Mặt Trăng và các hành tinh."
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "4. Work in pairs. Discuss what you think robots can do in the following places.",
+     "en": "Home: take care of children, cook meals\nSchool: teach students, help them study\nFactory: build cars, move heavy things\nHospital: look after sick people\nGarden: water plants, pick fruit\nExample: A: What can robots do at home? B: They can take care of children.",
+     "vi": "Ở nhà: trông trẻ, nấu ăn\nỞ trường: dạy học sinh, giúp học sinh học\nỞ nhà máy: lắp ráp ô tô, di chuyển đồ nặng\nỞ bệnh viện: chăm sóc người bệnh\nỞ vườn: tưới cây, hái quả\nVD: A: Rô-bốt có thể làm gì ở nhà? B: Chúng có thể trông trẻ. (gợi ý)"
+    }
+   ]
+  },
+  {
+   "sec": "Skills 2",
+   "title": "Listening & Writing: What robots can do",
+   "page": 65,
+   "summaryVi": "Nghe cuộc trò chuyện giữa Khang và tiến sĩ Adams về những việc rô-bốt có thể làm; viết đoạn văn về rô-bốt em muốn có.",
+   "blocks": [
+    {
+     "kind": "audio",
+     "track": 43,
+     "label": "1. Listen to the conversation between Khang and Dr Adams and tick (✓) the phrases you hear.",
+     "noteVi": "Nghe và đánh dấu các cụm từ nghe được: look after sick people (chăm sóc người bệnh); understand what we say (hiểu điều chúng ta nói); build the very high buildings (xây nhà rất cao); teach many subjects (dạy nhiều môn học); move heavy things (di chuyển đồ nặng)."
+    },
+    {
+     "kind": "audio",
+     "track": 44,
+     "label": "2. Listen to the conversation again and tick (✓) T (True) or F (False).",
+     "noteVi": "Nghe lại và chọn Đúng/Sai: 1. Ngày nay rô-bốt không làm được nhiều việc. 2. Rô-bốt công nhân có thể xây những tòa nhà rất cao. 3. Rô-bốt giáo viên có thể dạy qua mạng. 4. Rô-bốt có thể nói chuyện với con người. 5. Rô-bốt có thể làm mọi thứ như con người."
+    },
+    {
+     "kind": "list",
+     "label": "3. Imagine a robot you would like to have. Make notes about it.",
+     "items": [
+      {
+       "en": "1. Name of your robot",
+       "vi": "Tên rô-bốt của em"
+      },
+      {
+       "en": "2. Type of robot",
+       "vi": "Loại rô-bốt"
+      },
+      {
+       "en": "3. Where it can work",
+       "vi": "Nơi nó có thể làm việc"
+      },
+      {
+       "en": "4. What it can do for you",
+       "vi": "Nó có thể làm gì cho em"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "label": "4. Write a paragraph of 50–60 words about the robot you would like to have (mẫu tham khảo).",
+     "paras": [
+      {
+       "en": "My robot's name is Tin Tin. It is a home robot. It can work in my house and in the garden. It can do many things for me. It can cook meals, do the dishes and iron my clothes. It can also water the plants and pick fruit in the garden. It is the smartest robot in the world. I love it very much.",
+       "vi": "Rô-bốt của mình tên là Tin Tin. Nó là một rô-bốt gia đình. Nó có thể làm việc trong nhà và ngoài vườn. Nó có thể làm nhiều việc cho mình. Nó có thể nấu ăn, rửa bát và là quần áo cho mình. Nó cũng có thể tưới cây và hái quả trong vườn. Nó là rô-bốt thông minh nhất thế giới. Mình rất yêu nó."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "Looking Back",
+   "title": "Vocabulary & Grammar review",
+   "page": 66,
+   "summaryVi": "Ôn lại các cụm từ chỉ hoạt động hằng ngày và so sánh nhất của tính từ ngắn.",
+   "blocks": [
+    {
+     "kind": "box",
+     "label": "4. Do you know the answers?",
+     "en": "The highest mountain in the world is Mount Everest.\nThe widest river in the world is the Amazon.\nThe hottest desert in the world is the Sahara.",
+     "vi": "Núi cao nhất thế giới là đỉnh Everest.\nCon sông rộng nhất thế giới là sông Amazon.\nSa mạc nóng nhất thế giới là sa mạc Sahara."
+    }
+   ]
+  },
+  {
+   "sec": "Project",
+   "title": "Robot Design Competition",
+   "page": 67,
+   "summaryVi": "Làm việc nhóm thiết kế một rô-bốt: tên, ngoại hình (cân nặng, chiều cao…), nơi làm việc, việc nó có thể làm; vẽ và giới thiệu trước lớp, bình chọn rô-bốt hay nhất.",
+   "blocks": [
+    {
+     "kind": "list",
+     "label": "1. You are taking part in a robot design competition. Decide what your robot is like and complete this table.",
+     "items": [
+      {
+       "en": "Robot name: Robo Green",
+       "vi": "Tên rô-bốt: Robo Green"
+      },
+      {
+       "en": "Appearance (weight, height, etc.): 30 kg, 1.2 m tall, green and white",
+       "vi": "Ngoại hình: nặng 30 kg, cao 1,2 m, màu xanh lá và trắng"
+      },
+      {
+       "en": "Where it can work: at school and in the park",
+       "vi": "Nơi làm việc: ở trường và trong công viên"
+      },
+      {
+       "en": "What it can do: pick up rubbish, water plants, put rubbish in the recycling bins",
+       "vi": "Việc có thể làm: nhặt rác, tưới cây, bỏ rác vào thùng tái chế"
+      }
+     ]
+    },
+    {
+     "kind": "box",
+     "label": "2. Present your designs to other groups. Vote on the best robot.",
+     "en": "Our robot is Robo Green. It weighs 30 kg and it is 1.2 metres tall. It can work at school and in the park. It can pick up rubbish and water plants. It's the greenest robot in the competition!",
+     "vi": "Rô-bốt của nhóm mình là Robo Green. Nó nặng 30 kg và cao 1,2 mét. Nó có thể làm việc ở trường và trong công viên. Nó có thể nhặt rác và tưới cây. Nó là rô-bốt 'xanh' nhất cuộc thi! (bài trình bày mẫu)"
+    },
+    {
+     "kind": "box",
+     "label": "Now I can ...",
+     "en": "• use the words for daily activities.\n• say statements with correct tones.\n• compare people and things using superlative adjectives.\n• express agreement and disagreement about something.\n• read about a robot show.\n• talk about what robots can do.\n• listen about what robots can do.\n• write a paragraph about a robot.",
+     "vi": "• dùng từ chỉ hoạt động hằng ngày.\n• nói câu trần thuật với ngữ điệu đúng.\n• so sánh người và vật bằng tính từ so sánh nhất.\n• bày tỏ đồng ý và không đồng ý.\n• đọc về một triển lãm rô-bốt.\n• nói về việc rô-bốt có thể làm.\n• nghe về việc rô-bốt có thể làm.\n• viết đoạn văn về một rô-bốt."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "src": "SGK",
+   "sec": "Getting Started – Bài 2",
+   "skill": "reading",
+   "title": "Read the conversation again and tick (✓) T (True) or F (False).",
+   "titleVi": "Đọc lại hội thoại và chọn Đúng (T) hoặc Sai (F).",
+   "type": "tf",
+   "items": [
+    {
+     "q": "H8 is a very useful robot.",
+     "a": true,
+     "exp": "Nick: It looks very useful!"
+    },
+    {
+     "q": "WB2 can't repair broken machines.",
+     "a": false,
+     "exp": "WB2 can move heavy things or repair broken machines."
+    },
+    {
+     "q": "Shifa is a doctor robot.",
+     "a": true,
+     "exp": "It's Shifa, a doctor robot."
+    },
+    {
+     "q": "H8 is the fastest in the robot show.",
+     "a": false,
+     "exp": "WB2 mới là rô-bốt nhanh nhất."
+    },
+    {
+     "q": "Shifa is very smart.",
+     "a": true,
+     "exp": "It's the smartest robot."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Getting Started – Bài 3",
+   "skill": "vocab",
+   "title": "Complete the following sentences, using the adjectives in the box.",
+   "titleVi": "Hoàn thành câu bằng các tính từ trong khung.",
+   "type": "fill",
+   "bank": [
+    "fast",
+    "smart",
+    "useful",
+    "heavy",
+    "strong"
+   ],
+   "items": [
+    {
+     "q": "My dad bought me a very ___ home robot last week. It helps me to do many household chores.",
+     "a": [
+      "useful"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "This is a very ___ car. It can travel at a speed of 300 km per hour.",
+     "a": [
+      "fast"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "He's very ___. He can move a big car!",
+     "a": [
+      "strong"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "They're making a very ___ robot. It can understand 30 languages.",
+     "a": [
+      "smart"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "The table is too ___ for me to move on my own.",
+     "a": [
+      "heavy"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Getting Started – Bài 4",
+   "skill": "vocab",
+   "title": "Match the following activities with the pictures.",
+   "titleVi": "Nối các hoạt động với tranh.",
+   "type": "match",
+   "pairs": [
+    [
+     "Picture 1: a woman cooking in the kitchen",
+     "make meals"
+    ],
+    [
+     "Picture 2: a man lifting a big suitcase",
+     "move heavy things"
+    ],
+    [
+     "Picture 3: a man fixing a washing machine",
+     "repair a broken machine"
+    ],
+    [
+     "Picture 4: a boy washing a plate at the sink",
+     "do the dishes"
+    ],
+    [
+     "Picture 5: a little boy tidying his toys",
+     "put toys away"
+    ],
+    [
+     "Picture 6: a woman ironing a shirt",
+     "iron clothes"
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 1 – Bài 1",
+   "skill": "vocab",
+   "title": "Match the verbs in column A to the words or phrases in column B.",
+   "titleVi": "Nối động từ ở cột A với từ / cụm từ ở cột B.",
+   "type": "match",
+   "track": 38,
+   "pairs": [
+    [
+     "understand",
+     "our feelings"
+    ],
+    [
+     "pick",
+     "fruit"
+    ],
+    [
+     "do",
+     "the washing"
+    ],
+    [
+     "water",
+     "plants"
+    ],
+    [
+     "work",
+     "as a guard"
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 1 – Bài 3",
+   "skill": "vocab",
+   "title": "Read the information about what V10, a robot, can or can't do. Ask and answer questions.",
+   "titleVi": "Đọc thông tin V10 có thể / không thể làm gì rồi trả lời câu hỏi.",
+   "type": "mcq",
+   "passage": {
+    "title": "Skills of V10",
+    "en": "Can: do the washing, work as a guard, water plants.\nCan't: repair a broken machine, read our moods, understand what we say.",
+    "vi": "Có thể: giặt quần áo, làm bảo vệ, tưới cây.\nKhông thể: sửa máy hỏng, đọc tâm trạng, hiểu điều chúng ta nói."
+   },
+   "items": [
+    {
+     "q": "Can V10 do the washing?",
+     "opts": [
+      "Yes, it can.",
+      "No, it can't."
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "Can V10 repair a broken machine?",
+     "opts": [
+      "Yes, it can.",
+      "No, it can't."
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "Can V10 work as a guard?",
+     "opts": [
+      "Yes, it can.",
+      "No, it can't."
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "Can V10 read our moods?",
+     "opts": [
+      "Yes, it can.",
+      "No, it can't."
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "Can V10 water plants?",
+     "opts": [
+      "Yes, it can.",
+      "No, it can't."
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "Can V10 understand what we say?",
+     "opts": [
+      "Yes, it can.",
+      "No, it can't."
+     ],
+     "a": 1,
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 1",
+   "skill": "grammar",
+   "title": "Write the superlative form of the adjectives in the table below.",
+   "titleVi": "Viết dạng so sánh nhất của các tính từ.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "fast → ___",
+     "a": [
+      "fastest",
+      "the fastest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "tall → ___",
+     "a": [
+      "tallest",
+      "the tallest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "noisy → ___",
+     "a": [
+      "noisiest",
+      "the noisiest"
+     ],
+     "exp": "y → i + est."
+    },
+    {
+     "q": "nice → ___",
+     "a": [
+      "nicest",
+      "the nicest"
+     ],
+     "exp": "Tận cùng e → + st."
+    },
+    {
+     "q": "hot → ___",
+     "a": [
+      "hottest",
+      "the hottest"
+     ],
+     "exp": "Gấp đôi t."
+    },
+    {
+     "q": "light → ___",
+     "a": [
+      "lightest",
+      "the lightest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "quiet → ___",
+     "a": [
+      "quietest",
+      "the quietest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "heavy → ___",
+     "a": [
+      "heaviest",
+      "the heaviest"
+     ],
+     "exp": "y → i + est."
+    },
+    {
+     "q": "large → ___",
+     "a": [
+      "largest",
+      "the largest"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 2",
+   "skill": "grammar",
+   "title": "Complete the following sentences with superlative form of the adjectives in brackets.",
+   "titleVi": "Hoàn thành câu với dạng so sánh nhất của tính từ trong ngoặc.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "This robot can understand all of what we say. It's the ___ in the robot show. (smart)",
+     "a": [
+      "smartest"
+     ],
+     "exp": "So sánh nhất tính từ ngắn: the + adj-est."
+    },
+    {
+     "q": "He is the ___ in our class; he is about 1.8 m tall. (tall)",
+     "a": [
+      "tallest"
+     ],
+     "exp": "So sánh nhất tính từ ngắn: the + adj-est."
+    },
+    {
+     "q": "This is the ___ of all home robots; we can put it in our bag. (small)",
+     "a": [
+      "smallest"
+     ],
+     "exp": "So sánh nhất tính từ ngắn: the + adj-est."
+    },
+    {
+     "q": "This robot is only 200 dollars. It's the ___ in our shop. (cheap)",
+     "a": [
+      "cheapest"
+     ],
+     "exp": "So sánh nhất tính từ ngắn: the + adj-est."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 3",
+   "skill": "grammar",
+   "title": "Complete the following sentences with comparative or superlative form of the adjectives in brackets.",
+   "titleVi": "Hoàn thành câu với dạng so sánh hơn hoặc so sánh nhất của tính từ trong ngoặc.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "My brother's room is ___ than mine. (tidy)",
+     "a": [
+      "tidier"
+     ],
+     "exp": "Có 'than' → so sánh hơn; y → i + er."
+    },
+    {
+     "q": "The ___ desert of all is the Sahara and it's in Africa. (hot)",
+     "a": [
+      "hottest"
+     ],
+     "exp": "of all → so sánh nhất; gấp đôi t."
+    },
+    {
+     "q": "Travelling by plane is ___ than going by car. (fast)",
+     "a": [
+      "faster"
+     ],
+     "exp": "Có 'than' → so sánh hơn."
+    },
+    {
+     "q": "Who is the ___ in your family? (tall)",
+     "a": [
+      "tallest"
+     ],
+     "exp": "the ... in your family → so sánh nhất."
+    },
+    {
+     "q": "I think dogs are ___ than cats. (smart)",
+     "a": [
+      "smarter"
+     ],
+     "exp": "Có 'than' → so sánh hơn."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "A Closer Look 2 – Bài 4",
+   "skill": "grammar",
+   "title": "Look at the information of the three robots: M10, H9, and A3 and talk about each of them, using superlative adjectives.",
+   "titleVi": "Xem thông tin ba rô-bốt M10, H9, A3 và chọn câu đúng.",
+   "type": "mcq",
+   "passage": {
+    "title": "M10, H9 and A3",
+    "en": "M10: age 5, weight 20 kg, height 80 cm, price $1,800.\nH9: age 7, weight 45 kg, height 120 cm, price $1,000.\nA3: age 10, weight 50 kg, height 150 cm, price $1,500.",
+    "vi": "M10: 5 tuổi, 20 kg, cao 80 cm, giá 1.800 đô-la.\nH9: 7 tuổi, 45 kg, cao 120 cm, giá 1.000 đô-la.\nA3: 10 tuổi, 50 kg, cao 150 cm, giá 1.500 đô-la."
+   },
+   "items": [
+    {
+     "q": "___ is the tallest of the three robots.",
+     "opts": [
+      "M10",
+      "H9",
+      "A3"
+     ],
+     "a": 2,
+     "exp": "A3 cao 150 cm."
+    },
+    {
+     "q": "___ is the youngest of the three robots.",
+     "opts": [
+      "M10",
+      "H9",
+      "A3"
+     ],
+     "a": 0,
+     "exp": "M10 mới 5 tuổi."
+    },
+    {
+     "q": "___ is the oldest of the three robots.",
+     "opts": [
+      "M10",
+      "H9",
+      "A3"
+     ],
+     "a": 2,
+     "exp": "A3 10 tuổi."
+    },
+    {
+     "q": "___ is the lightest of the three robots.",
+     "opts": [
+      "M10",
+      "H9",
+      "A3"
+     ],
+     "a": 0,
+     "exp": "M10 nặng 20 kg."
+    },
+    {
+     "q": "___ is the heaviest of the three robots.",
+     "opts": [
+      "M10",
+      "H9",
+      "A3"
+     ],
+     "a": 2,
+     "exp": "A3 nặng 50 kg."
+    },
+    {
+     "q": "___ is the cheapest of the three robots.",
+     "opts": [
+      "M10",
+      "H9",
+      "A3"
+     ],
+     "a": 1,
+     "exp": "H9 giá 1.000 đô-la."
+    },
+    {
+     "q": "___ is the shortest of the three robots.",
+     "opts": [
+      "M10",
+      "H9",
+      "A3"
+     ],
+     "a": 0,
+     "exp": "M10 cao 80 cm."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Communication – Bài 3",
+   "skill": "listening",
+   "title": "Listen to the radio programme from 4Teen News. Then fill the blanks with the words you hear.",
+   "titleVi": "Nghe chương trình radio của 4Teen News và điền từ nghe được.",
+   "type": "fill",
+   "track": 42,
+   "items": [
+    {
+     "q": "Tom: Well, my robot can (1) ___ what I say.",
+     "a": [
+      "understand"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Tom: It's the (2) ___ robot.",
+     "a": [
+      "smartest",
+      "best"
+     ],
+     "exp": "Đáp án theo SGV: smartest."
+    },
+    {
+     "q": "Linh: It does a lot for me: clean the floor, (3) ___ my toys away, and ...",
+     "a": [
+      "put"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Nobita: It can (4) ___ my plants.",
+     "a": [
+      "water"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Nobita: It can even work as a (5) ___.",
+     "a": [
+      "guard"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Skills 1 – Bài 2",
+   "skill": "reading",
+   "title": "Read the text and choose the best answer to each of the questions.",
+   "titleVi": "Đọc bài và chọn câu trả lời đúng nhất.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "What show is on in Ha Noi now?",
+     "opts": [
+      "A fashion show",
+      "A robot show",
+      "A pet show"
+     ],
+     "a": 1,
+     "exp": "Today there is an international robot show in Ha Noi."
+    },
+    {
+     "q": "Which type of robots can help children in their study?",
+     "opts": [
+      "Home robots",
+      "Worker robots",
+      "Teacher robots"
+     ],
+     "a": 2,
+     "exp": "Teacher robots ... can help them to study."
+    },
+    {
+     "q": "Doctor robots can ___.",
+     "opts": [
+      "help children to study",
+      "build houses",
+      "take care of sick people"
+     ],
+     "a": 2,
+     "exp": "doctor robots can look after sick people."
+    },
+    {
+     "q": "Which of the following sentences is NOT true according to the passage?",
+     "opts": [
+      "Worker robots can build houses and move heavy things.",
+      "Space robots can build space stations on the Moon.",
+      "Home robots can't do much of the housework."
+     ],
+     "a": 2,
+     "exp": "Bài viết: They can do most of the housework → câu C sai."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Skills 1 – Bài 3",
+   "skill": "reading",
+   "title": "Read the text again and fill the table below.",
+   "titleVi": "Đọc lại bài và nối loại rô-bốt với việc chúng có thể làm.",
+   "type": "match",
+   "pairs": [
+    [
+     "Home robots",
+     "cook meals, clean the house, do the washing, iron clothes"
+    ],
+    [
+     "Teacher robots",
+     "help children to study, teach English, literature, maths, improve pronunciation"
+    ],
+    [
+     "Worker robots",
+     "build houses, move heavy things"
+    ],
+    [
+     "Doctor robots",
+     "look after sick people"
+    ],
+    [
+     "Space robots",
+     "build space stations on the Moon and on planets"
+    ]
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 1",
+   "skill": "vocab",
+   "title": "Write the correct words to complete the phrases.",
+   "titleVi": "Viết từ đúng để hoàn thành cụm từ.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "(Picture: a woman with an iron) ___ the clothes",
+     "a": [
+      "iron"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "(Picture: a robot carrying a steel bar) ___ heavy things",
+     "a": [
+      "move"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "(Picture: a boy picking apples) ___ fruit",
+     "a": [
+      "pick"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "(Picture: people washing clothes) do the ___",
+     "a": [
+      "washing"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "(Picture: a woman washing plates) ___ the dishes",
+     "a": [
+      "do"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 2",
+   "skill": "vocab",
+   "title": "Fill the blanks with the verbs from the box.",
+   "titleVi": "Điền động từ trong khung vào chỗ trống.",
+   "type": "fill",
+   "bank": [
+    "water",
+    "make",
+    "repair",
+    "work",
+    "understand"
+   ],
+   "items": [
+    {
+     "q": "Robots can ___ as guards when we're away.",
+     "a": [
+      "work"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "We rarely go to restaurants because my father can ___ delicious meals at home.",
+     "a": [
+      "make"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Can you ___ my broken clock?",
+     "a": [
+      "repair"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Can robots ___ our feelings?",
+     "a": [
+      "understand"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "My father and I ___ the plants in our garden every morning.",
+     "a": [
+      "water"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 3",
+   "skill": "grammar",
+   "title": "Use the correct form of the adjectives in brackets to complete the paragraph.",
+   "titleVi": "Dùng dạng đúng của tính từ trong ngoặc để hoàn thành đoạn văn.",
+   "type": "fill",
+   "passage": {
+    "title": "",
+    "en": "Welcome to our company. We've made the (1. smart) ___ robot in the world. It's the (2. small) ___ and the (3. light) ___ we've made but it can do many things in your house. It can even fly to clean the ceilings. It can teach children all school subjects. It's also the (4. strong) ___ in our lab because it can move more than 200 kg. It's not difficult to own a robot like this because it's one of the (5. cheap) ___ robots in the world.",
+    "vi": "Chào mừng đến với công ty chúng tôi. Chúng tôi đã làm ra rô-bốt thông minh nhất thế giới. Nó là rô-bốt nhỏ nhất và nhẹ nhất mà chúng tôi từng làm nhưng nó có thể làm nhiều việc trong nhà bạn. Nó thậm chí có thể bay lên lau trần nhà. Nó có thể dạy trẻ em tất cả các môn học. Nó cũng là rô-bốt khỏe nhất trong phòng thí nghiệm vì nó có thể di chuyển hơn 200 kg. Không khó để sở hữu một rô-bốt như thế này vì nó là một trong những rô-bốt rẻ nhất thế giới."
+   },
+   "items": [
+    {
+     "q": "We've made the (smart) ___ robot in the world.",
+     "a": [
+      "smartest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "It's the (small) ___ and the lightest we've made.",
+     "a": [
+      "smallest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "It's the smallest and the (light) ___ we've made.",
+     "a": [
+      "lightest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "It's also the (strong) ___ in our lab.",
+     "a": [
+      "strongest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "It's one of the (cheap) ___ robots in the world.",
+     "a": [
+      "cheapest"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Looking Back – Bài 4",
+   "skill": "grammar",
+   "title": "Complete the following sentences with superlative form of the adjectives in brackets.",
+   "titleVi": "Hoàn thành câu với dạng so sánh nhất của tính từ trong ngoặc.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "What is the (high) ___ mountain in the world?",
+     "a": [
+      "highest"
+     ],
+     "exp": "Đỉnh Everest."
+    },
+    {
+     "q": "What is the (large) ___ lake in Viet Nam?",
+     "a": [
+      "largest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "What is the (long) ___ beach in Viet Nam?",
+     "a": [
+      "longest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "What is the (wide) ___ river in the world?",
+     "a": [
+      "widest"
+     ],
+     "exp": "Sông Amazon."
+    },
+    {
+     "q": "What is the (hot) ___ desert in the world?",
+     "a": [
+      "hottest"
+     ],
+     "exp": "Sa mạc Sahara."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Communication – Bài 2",
+   "skill": "speaking",
+   "title": "Work in pairs. Express your opinions about the following statements. Use the highlighted phrases in the dialogues above.",
+   "titleVi": "Làm việc theo cặp, bày tỏ ý kiến về các câu sau.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "Home robots are the most useful of all types of robots.",
+     "model": [
+      {
+       "en": "I agree with this. Home robots can do the housework for us.",
+       "vi": "Mình đồng ý. Rô-bốt gia đình có thể làm việc nhà cho chúng ta."
+      }
+     ],
+     "tipVi": "Dùng I agree with ... / I don't agree with ... và nêu lý do."
+    },
+    {
+     "q": "Some people can use robots to do bad things.",
+     "model": [
+      {
+       "en": "I agree with you. Bad people can use robots to steal things.",
+       "vi": "Mình đồng ý với bạn. Kẻ xấu có thể dùng rô-bốt để ăn trộm."
+      }
+     ],
+     "tipVi": "Thêm một ví dụ để ý kiến rõ hơn."
+    },
+    {
+     "q": "Robots will use too much electricity in the future.",
+     "model": [
+      {
+       "en": "I don't agree with this. Robots in the future will use solar energy.",
+       "vi": "Mình không đồng ý. Rô-bốt trong tương lai sẽ dùng năng lượng mặt trời."
+      }
+     ],
+     "tipVi": "Không đồng ý lịch sự: I'm sorry, I don't agree."
+    }
+   ]
+  },
+  {
+   "src": "SGK",
+   "sec": "Skills 2 – Bài 4",
+   "skill": "writing",
+   "title": "Now write a paragraph of 50-60 words about the robot you would like to have.",
+   "titleVi": "Viết đoạn văn 50–60 từ về rô-bốt em muốn có.",
+   "type": "speak",
+   "items": [
+    {
+     "q": "My robot's name is ... It is a ...",
+     "model": [
+      {
+       "en": "My robot's name is Bibo. It is a teacher robot. It can work at home and at school. It can help me with my homework and teach me English. It can also understand what I say and talk to me when I'm sad. It is the smartest and the nicest robot in the world. I love it very much.",
+       "vi": "Rô-bốt của mình tên là Bibo. Nó là một rô-bốt giáo viên. Nó có thể làm việc ở nhà và ở trường. Nó có thể giúp mình làm bài tập và dạy mình tiếng Anh. Nó cũng có thể hiểu điều mình nói và trò chuyện với mình khi mình buồn. Nó là rô-bốt thông minh nhất và dễ thương nhất thế giới. Mình rất yêu nó."
+      }
+     ],
+     "tipVi": "Dùng 4 ý ở bài 3: tên, loại, nơi làm việc, việc nó làm được. Thêm một câu so sánh nhất."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "B. Vocabulary & Grammar – Bài 1",
+   "skill": "vocab",
+   "title": "Match the verbs 1 – 5 to the phrases a – e.",
+   "titleVi": "Nối động từ 1–5 với cụm từ a–e.",
+   "type": "match",
+   "pairs": [
+    [
+     "do",
+     "the dishes"
+    ],
+    [
+     "repair",
+     "broken machines"
+    ],
+    [
+     "iron",
+     "the clothes"
+    ],
+    [
+     "work",
+     "as a guard"
+    ],
+    [
+     "put",
+     "my toys away"
+    ]
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "B. Vocabulary & Grammar – Bài 2",
+   "skill": "vocab",
+   "title": "Fill each gap with a phrase in 1. (What work would you like your robot to do?)",
+   "titleVi": "Điền cụm từ ở bài 1 vào chỗ trống.",
+   "type": "fill",
+   "bank": [
+    "do the dishes",
+    "work as a guard",
+    "repair broken machines",
+    "iron the clothes",
+    "put my toys away"
+   ],
+   "items": [
+    {
+     "q": "We hate doing the housework so I want it to (1) ___ after we have a meal.",
+     "a": [
+      "do the dishes"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Can it (2) ___ when I'm not home? I'm often away on business.",
+     "a": [
+      "work as a guard"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "I want it to help me to (3) ___ in my workshop because I can't do it alone.",
+     "a": [
+      "repair broken machines"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "I'm too busy with my studies. I want it to (4) ___ before I can wear them.",
+     "a": [
+      "iron the clothes"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "I have a lot of toys and often play with them. Can it (5) ___ for me every evening?",
+     "a": [
+      "put my toys away"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "B. Vocabulary & Grammar – Bài 4",
+   "skill": "vocab",
+   "title": "Match the sentences 1 – 5 to the phrases a – e.",
+   "titleVi": "Nối câu 1–5 với loại rô-bốt a–e.",
+   "type": "match",
+   "pairs": [
+    [
+     "They can cook, make tea or coffee, and clean our houses.",
+     "home robots"
+    ],
+    [
+     "They can teach children instead of human teachers.",
+     "teacher robots"
+    ],
+    [
+     "They can build buildings, bridges and roads.",
+     "worker robots"
+    ],
+    [
+     "They can help us to find and repair problems in our bodies.",
+     "doctor robots"
+    ],
+    [
+     "They can build space stations on the Moon and other planets.",
+     "space robots"
+    ]
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "B. Vocabulary & Grammar – Bài 5",
+   "skill": "writing",
+   "title": "Read the English Language Ability Questionnaire and write sentences about Phong's ability in English.",
+   "titleVi": "Đọc bảng khảo sát và viết câu về khả năng tiếng Anh của Phong.",
+   "type": "rewrite",
+   "passage": {
+    "title": "English Language Ability Questionnaire – Hoang Thanh Phong",
+    "en": "Can: understand conversational English; read an English newspaper; write a social letter in English; write an article in English.\nCan't: speak English on the phone; read an English novel; speak with a group of people in English; give a presentation on social issues in English.",
+    "vi": "Có thể: hiểu tiếng Anh giao tiếp; đọc báo tiếng Anh; viết thư xã giao bằng tiếng Anh; viết bài báo bằng tiếng Anh.\nKhông thể: nói tiếng Anh qua điện thoại; đọc tiểu thuyết tiếng Anh; nói tiếng Anh với một nhóm người; thuyết trình về các vấn đề xã hội bằng tiếng Anh."
+   },
+   "items": [
+    {
+     "q": "3. read an English newspaper (✓ Can)",
+     "cue": "Phong ...",
+     "a": [
+      "Phong can read an English newspaper."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "4. read an English novel (✓ Can't)",
+     "cue": "Phong ...",
+     "a": [
+      "Phong can't read an English novel.",
+      "Phong cannot read an English novel."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "5. speak with a group of people in English (✓ Can't)",
+     "cue": "Phong ...",
+     "a": [
+      "Phong can't speak with a group of people in English.",
+      "Phong cannot speak with a group of people in English."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "6. write a social letter in English (✓ Can)",
+     "cue": "Phong ...",
+     "a": [
+      "Phong can write a social letter in English."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "7. write an article in English (✓ Can)",
+     "cue": "Phong ...",
+     "a": [
+      "Phong can write an article in English."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "8. give a presentation on social issues in English (✓ Can't)",
+     "cue": "Phong ...",
+     "a": [
+      "Phong can't give a presentation on social issues in English.",
+      "Phong cannot give a presentation on social issues in English."
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "B. Vocabulary & Grammar – Bài 6",
+   "skill": "grammar",
+   "title": "Complete the following sentences with the correct form of the adjectives in brackets.",
+   "titleVi": "Hoàn thành câu với dạng đúng của tính từ trong ngoặc.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "My sister thinks she's (smart) ___ than me but I don't agree.",
+     "a": [
+      "smarter"
+     ],
+     "exp": "Có 'than' → so sánh hơn."
+    },
+    {
+     "q": "What is the (wet) ___ month of the year in Viet Nam?",
+     "a": [
+      "wettest"
+     ],
+     "exp": "Gấp đôi t."
+    },
+    {
+     "q": "V100 is the (strong) ___ robot in our factory.",
+     "a": [
+      "strongest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "My mum's robot is not very fast. She wants a (fast) ___ one.",
+     "a": [
+      "faster"
+     ],
+     "exp": "So sánh với robot hiện tại → so sánh hơn."
+    },
+    {
+     "q": "Venus is the (hot) ___ in the solar system.",
+     "a": [
+      "hottest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Mary is the (nice) ___ person that I know.",
+     "a": [
+      "nicest"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "C. Speaking – Bài 1a",
+   "skill": "speaking",
+   "title": "Read these phrases a – h and put them into groups.",
+   "titleVi": "Xếp các cụm từ vào đúng nhóm.",
+   "type": "sort",
+   "groups": [
+    "Asking for opinions",
+    "Expressing agreement",
+    "Expressing disagreement"
+   ],
+   "items": [
+    [
+     "What do you think ...?",
+     "Asking for opinions"
+    ],
+    [
+     "What about you, (Nick)?",
+     "Asking for opinions"
+    ],
+    [
+     "Do you agree (with that)?",
+     "Asking for opinions"
+    ],
+    [
+     "Yes, definitely.",
+     "Expressing agreement"
+    ],
+    [
+     "I agree (with this / Nick).",
+     "Expressing agreement"
+    ],
+    [
+     "I'm sorry, I don't agree.",
+     "Expressing disagreement"
+    ],
+    [
+     "I don't agree (with this / Nick).",
+     "Expressing disagreement"
+    ],
+    [
+     "No, definitely not.",
+     "Expressing disagreement"
+    ]
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "C. Speaking – Bài 1b",
+   "skill": "speaking",
+   "title": "Complete the conversation with these phrases.",
+   "titleVi": "Hoàn thành hội thoại với các cụm từ cho sẵn.",
+   "type": "fill",
+   "bank": [
+    "I'm sorry, I don't agree",
+    "No, definitely not",
+    "Do you agree with that",
+    "What about you",
+    "I agree with"
+   ],
+   "items": [
+    {
+     "q": "Duy: I don't think we should have robots in our lives.\nNick: (1) ___. Robots are helping us a lot in industry, education, and even in our house.",
+     "a": [
+      "I'm sorry, I don't agree"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Nick: (2) ___, Duy?",
+     "a": [
+      "Do you agree with that"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Duy: (3) ___. They're a complete waste of time and money.",
+     "a": [
+      "No, definitely not"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Duy: In the future robots will take over the world. I saw a film about that once. (4) ___, Phong?",
+     "a": [
+      "What about you"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "Phong: Oh, (5) ___ Nick. Robots are never smarter than humans.",
+     "a": [
+      "I agree with"
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "D. Reading – Bài 1",
+   "skill": "reading",
+   "title": "Read the conversation between an interviewer and Dr Brown, a robot expert. Tick (✓) T (True) or F (False).",
+   "titleVi": "Đọc cuộc phỏng vấn tiến sĩ Brown và chọn Đúng (T) / Sai (F).",
+   "type": "tf",
+   "passage": {
+    "title": "An interview with Dr Brown",
+    "en": "Interviewer: Good morning, Dr Brown. Welcome to our programme.\nDr Brown: Good morning.\nInterviewer: Could you tell us what robots can do now, please?\nDr Brown: Well, they can do a lot of things in many fields now. But they can't understand our feelings or can't do quite a lot of complicated things.\nInterviewer: What can home robots do for us in our houses?\nDr Brown: A lot. They can work as guards in your house and even look after your babies when you're away.\nInterviewer: Great! Can they do more complicated things like play football or drive a car?\nDr Brown: They can't play football now but they can drive a car only in streets with few vehicles.\nInterviewer: Really? Can they talk to humans?\nDr Brown: Yes. The smartest robots can understand and speak more than 30 languages.",
+    "vi": "Người phỏng vấn: Chào tiến sĩ Brown. Chào mừng ông đến với chương trình.\nTiến sĩ Brown: Xin chào.\nNgười phỏng vấn: Ông có thể cho biết hiện nay rô-bốt có thể làm gì không ạ?\nTiến sĩ Brown: À, hiện nay chúng có thể làm rất nhiều việc trong nhiều lĩnh vực. Nhưng chúng không thể hiểu cảm xúc của chúng ta hoặc không thể làm khá nhiều việc phức tạp.\nNgười phỏng vấn: Rô-bốt gia đình có thể làm gì cho chúng ta trong nhà?\nTiến sĩ Brown: Rất nhiều. Chúng có thể làm bảo vệ trong nhà và thậm chí trông em bé khi bạn đi vắng.\nNgười phỏng vấn: Tuyệt! Chúng có thể làm việc phức tạp hơn như chơi bóng đá hay lái xe không?\nTiến sĩ Brown: Hiện nay chúng chưa chơi bóng đá được nhưng chúng có thể lái xe, chỉ trên những con đường ít xe cộ.\nNgười phỏng vấn: Thật sao? Chúng có thể nói chuyện với con người không?\nTiến sĩ Brown: Có. Những rô-bốt thông minh nhất có thể hiểu và nói hơn 30 ngôn ngữ."
+   },
+   "items": [
+    {
+     "q": "Robots can understand our feelings.",
+     "a": false,
+     "exp": "They can't understand our feelings."
+    },
+    {
+     "q": "Home robots can do a lot of things in our houses.",
+     "a": true,
+     "exp": "A lot. They can work as guards..."
+    },
+    {
+     "q": "Robots cannot play football.",
+     "a": true,
+     "exp": "They can't play football now."
+    },
+    {
+     "q": "Robots can drive a car in every street.",
+     "a": false,
+     "exp": "Only in streets with few vehicles."
+    },
+    {
+     "q": "Robots can talk to people.",
+     "a": true,
+     "exp": "The smartest robots can understand and speak more than 30 languages."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "D. Reading – Bài 2",
+   "skill": "reading",
+   "title": "Read Mark Huge's blog and choose the correct answer A, B, C, or D for each gap.",
+   "titleVi": "Đọc blog của Mark Huge và chọn đáp án đúng cho mỗi chỗ trống.",
+   "type": "mcq",
+   "passage": {
+    "title": "Mark Huge's blog",
+    "en": "Do we have smart robots now? (Sarah, London, England)\nYes, we do. Scientists have worked (1) ___ them. Their robots can interact with people. They can watch people and react to them.\nWho is working in this field? (Jeremy, Sydney, Australia)\nPeople like Cynthia Breazeal and David Hanson. David has designed a robot head called K-Bot. It has cameras (2) ___ its eyes and it can make some (3) ___ with its face.\nCan we buy home robots? (Nubira, Tokyo, Japan)\nYes, we can. Sanyo has developed a security robot called B45. It can work as a guard in your house and (4) ___ messages to your mobile phone. We have many home robots in the shops now. Sony has produced the S3MK2. It can work as a guard for your houses and do the gardening. It'll (5) ___ in our shops next week.",
+    "vi": "Hiện nay chúng ta có rô-bốt thông minh chưa? (Sarah, London, Anh)\nCó. Các nhà khoa học đã nghiên cứu về chúng. Rô-bốt của họ có thể tương tác với con người. Chúng có thể quan sát con người và phản ứng lại.\nAi đang làm việc trong lĩnh vực này? (Jeremy, Sydney, Úc)\nNhững người như Cynthia Breazeal và David Hanson. David đã thiết kế một cái đầu rô-bốt tên là K-Bot. Nó có camera trong mắt và có thể làm một số biểu cảm trên khuôn mặt.\nChúng ta có thể mua rô-bốt gia đình không? (Nubira, Tokyo, Nhật Bản)\nCó. Sanyo đã phát triển rô-bốt an ninh B45. Nó có thể làm bảo vệ trong nhà bạn và gửi tin nhắn đến điện thoại di động của bạn. Hiện có nhiều rô-bốt gia đình trong cửa hàng. Sony đã sản xuất S3MK2. Nó có thể làm bảo vệ và làm vườn. Nó sẽ xuất hiện trong cửa hàng vào tuần tới."
+   },
+   "items": [
+    {
+     "q": "(1) Scientists have worked ___ them.",
+     "opts": [
+      "on",
+      "in",
+      "at",
+      "to"
+     ],
+     "a": 0,
+     "exp": "work on something = nghiên cứu, làm việc về cái gì."
+    },
+    {
+     "q": "(2) It has cameras ___ its eyes.",
+     "opts": [
+      "on",
+      "into",
+      "in",
+      "to"
+     ],
+     "a": 2,
+     "exp": "cameras in its eyes = camera trong mắt."
+    },
+    {
+     "q": "(3) It can make some ___ with its face.",
+     "opts": [
+      "looks",
+      "feelings",
+      "expressions",
+      "shows"
+     ],
+     "a": 2,
+     "exp": "make expressions = làm biểu cảm."
+    },
+    {
+     "q": "(4) ... and ___ messages to your mobile phone.",
+     "opts": [
+      "bring",
+      "take",
+      "pass",
+      "send"
+     ],
+     "a": 3,
+     "exp": "send messages = gửi tin nhắn."
+    },
+    {
+     "q": "(5) It'll ___ in our shops next week.",
+     "opts": [
+      "appear",
+      "go",
+      "have",
+      "buy"
+     ],
+     "a": 0,
+     "exp": "appear = xuất hiện."
+    }
+   ]
+  },
+  {
+   "src": "SBT",
+   "sec": "D. Reading – Bài 3",
+   "skill": "reading",
+   "title": "Read the text and choose the correct answer (A, B, C, or D) for each of the questions from 1 to 5.",
+   "titleVi": "Đọc bài và chọn đáp án đúng.",
+   "type": "mcq",
+   "passage": {
+    "title": "Robots",
+    "en": "A robot cannot think or do things alone. People use a computer to control it. Today, robots are becoming useful in our lives. They can help us to save a lot of time and work. A robot can do the same work for 24 hours, and yet, it does not complain or get tired. In the US, people use robots as security guards in some important places. These robots can listen for certain noises and send signals for help if there's trouble or danger. In Japan, people use robots in factories to build cars. In the future, scientists will design many types of intelligent robots. Their robots will help us to do many more complicated things. However, some people do not like robots. They fear that one day robots will be too powerful.",
+    "vi": "Rô-bốt không thể tự suy nghĩ hay tự làm việc. Con người dùng máy tính để điều khiển nó. Ngày nay, rô-bốt đang trở nên hữu ích trong cuộc sống. Chúng giúp chúng ta tiết kiệm nhiều thời gian và công sức. Một rô-bốt có thể làm cùng một việc suốt 24 giờ mà không phàn nàn hay mệt mỏi. Ở Mỹ, người ta dùng rô-bốt làm bảo vệ ở một số nơi quan trọng. Những rô-bốt này có thể nghe một số tiếng động nhất định và gửi tín hiệu cầu cứu nếu có rắc rối hay nguy hiểm. Ở Nhật Bản, người ta dùng rô-bốt trong nhà máy để lắp ráp ô tô. Trong tương lai, các nhà khoa học sẽ thiết kế nhiều loại rô-bốt thông minh. Rô-bốt của họ sẽ giúp chúng ta làm nhiều việc phức tạp hơn. Tuy nhiên, một số người không thích rô-bốt. Họ lo sợ một ngày nào đó rô-bốt sẽ trở nên quá mạnh."
+   },
+   "items": [
+    {
+     "q": "Why do people use a computer to control a robot?",
+     "opts": [
+      "Because it can save time and work.",
+      "Because it cannot think or do things alone.",
+      "Because it is too expensive.",
+      "Because it is very useful."
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "Which of the following statements is NOT TRUE according to the text?",
+     "opts": [
+      "People use computers to control robots.",
+      "Robots cannot do the same work for 24 hours.",
+      "Robots do not get tired of working.",
+      "People use robots as security guards in some important places in the US."
+     ],
+     "a": 1,
+     "exp": "Bài viết: A robot can do the same work for 24 hours."
+    },
+    {
+     "q": "The word \"it\" in the text (\"it does not complain or get tired\") refers to ___.",
+     "opts": [
+      "a robot",
+      "a computer",
+      "work",
+      "the US"
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "In Japan, people use robots in factories to ___.",
+     "opts": [
+      "guard important places",
+      "do many more complicated things",
+      "build cars",
+      "listen to certain noises"
+     ],
+     "a": 2,
+     "exp": ""
+    },
+    {
+     "q": "Some people fear that one day robots ___.",
+     "opts": [
+      "will be busier than humans",
+      "will do complicated things",
+      "will have too much power",
+      "will make too much noise"
+     ],
+     "a": 2,
+     "exp": "too powerful = có quá nhiều sức mạnh."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Nghĩa của từ",
+   "skill": "vocab",
+   "title": "Choose the correct meaning.",
+   "titleVi": "Chọn nghĩa đúng của từ.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "iron (v)",
+     "opts": [
+      "là, ủi",
+      "sửa chữa",
+      "tưới nước"
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "repair",
+     "opts": [
+      "di chuyển",
+      "sửa chữa",
+      "hái"
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "guard",
+     "opts": [
+      "người bảo vệ",
+      "hành tinh",
+      "cân nặng"
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "weight",
+     "opts": [
+      "chiều cao",
+      "giá cả",
+      "cân nặng"
+     ],
+     "a": 2,
+     "exp": ""
+    },
+    {
+     "q": "height",
+     "opts": [
+      "chiều cao",
+      "tuổi",
+      "lựa chọn"
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "feelings",
+     "opts": [
+      "máy móc",
+      "cảm xúc",
+      "việc nhà"
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "broken",
+     "opts": [
+      "hữu ích",
+      "mạnh mẽ",
+      "bị hỏng"
+     ],
+     "a": 2,
+     "exp": ""
+    },
+    {
+     "q": "put away",
+     "opts": [
+      "cất đi",
+      "vứt đi",
+      "nhặt lên"
+     ],
+     "a": 0,
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Từ vựng",
+   "skill": "vocab",
+   "title": "Complete the words. The first letter is given.",
+   "titleVi": "Hoàn thành từ, chữ cái đầu đã cho sẵn.",
+   "type": "fill",
+   "items": [
+    {
+     "q": "I often w___ the plants after school.",
+     "a": [
+      "water"
+     ],
+     "hint": "w _ _ _ _ (tưới)",
+     "exp": ""
+    },
+    {
+     "q": "My robot can p___ fruit in the garden.",
+     "a": [
+      "pick"
+     ],
+     "hint": "p _ _ _ (hái)",
+     "exp": ""
+    },
+    {
+     "q": "Our robot is very u___. It helps us a lot.",
+     "a": [
+      "useful"
+     ],
+     "hint": "u _ _ _ _ _ (hữu ích)",
+     "exp": ""
+    },
+    {
+     "q": "Can you r___ my broken bike?",
+     "a": [
+      "repair"
+     ],
+     "hint": "r _ _ _ _ _ (sửa)",
+     "exp": ""
+    },
+    {
+     "q": "A robot can't understand our f___.",
+     "a": [
+      "feelings"
+     ],
+     "hint": "f _ _ _ _ _ _ _ (cảm xúc)",
+     "exp": ""
+    },
+    {
+     "q": "Mars is a p___.",
+     "a": [
+      "planet"
+     ],
+     "hint": "p _ _ _ _ _ (hành tinh)",
+     "exp": ""
+    },
+    {
+     "q": "What's the p___ of this robot? – $500.",
+     "a": [
+      "price"
+     ],
+     "hint": "p _ _ _ _ (giá)",
+     "exp": ""
+    },
+    {
+     "q": "I do the d___ after dinner.",
+     "a": [
+      "dishes"
+     ],
+     "hint": "d _ _ _ _ _ (bát đĩa)",
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Từ khác loại",
+   "skill": "vocab",
+   "title": "Choose the odd one out.",
+   "titleVi": "Chọn từ khác loại.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Odd one out (1)",
+     "opts": [
+      "smart",
+      "strong",
+      "fast",
+      "repair"
+     ],
+     "a": 3,
+     "exp": "repair là động từ; còn lại là tính từ."
+    },
+    {
+     "q": "Odd one out (2)",
+     "opts": [
+      "weight",
+      "height",
+      "price",
+      "iron"
+     ],
+     "a": 3,
+     "exp": "iron (v) là động từ; còn lại là danh từ chỉ thông tin."
+    },
+    {
+     "q": "Odd one out (3)",
+     "opts": [
+      "home robot",
+      "doctor robot",
+      "space station",
+      "worker robot"
+     ],
+     "a": 2,
+     "exp": "space station là trạm vũ trụ, không phải loại rô-bốt."
+    },
+    {
+     "q": "Odd one out (4)",
+     "opts": [
+      "tallest",
+      "biggest",
+      "smarter",
+      "heaviest"
+     ],
+     "a": 2,
+     "exp": "smarter là so sánh hơn; còn lại là so sánh nhất."
+    },
+    {
+     "q": "Odd one out (5)",
+     "opts": [
+      "do the dishes",
+      "iron clothes",
+      "make meals",
+      "planet"
+     ],
+     "a": 3,
+     "exp": "planet là danh từ, không phải việc nhà."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Trọng âm",
+   "skill": "pron",
+   "title": "Choose the word with a different stress pattern.",
+   "titleVi": "Chọn từ có trọng âm khác.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Stress (1)",
+     "opts": [
+      "robot",
+      "planet",
+      "repair",
+      "useful"
+     ],
+     "a": 2,
+     "exp": "repair /rɪˈpeə/ nhấn âm 2; còn lại nhấn âm 1."
+    },
+    {
+     "q": "Stress (2)",
+     "opts": [
+      "machine",
+      "broken",
+      "feelings",
+      "heavy"
+     ],
+     "a": 0,
+     "exp": "machine /məˈʃiːn/ nhấn âm 2."
+    },
+    {
+     "q": "Stress (3)",
+     "opts": [
+      "agree",
+      "human",
+      "station",
+      "doctor"
+     ],
+     "a": 0,
+     "exp": "agree /əˈɡriː/ nhấn âm 2."
+    },
+    {
+     "q": "Stress (4)",
+     "opts": [
+      "teacher",
+      "worker",
+      "away",
+      "housework"
+     ],
+     "a": 2,
+     "exp": "away /əˈweɪ/ nhấn âm 2."
+    },
+    {
+     "q": "Stress (5)",
+     "opts": [
+      "understand",
+      "international",
+      "disagree",
+      "washing"
+     ],
+     "a": 3,
+     "exp": "washing nhấn âm 1; ba từ còn lại nhấn âm 3."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Nối cụm từ",
+   "skill": "vocab",
+   "title": "Match the verbs with the words to make phrases.",
+   "titleVi": "Nối động từ với từ để tạo cụm từ đúng.",
+   "type": "match",
+   "pairs": [
+    [
+     "make",
+     "meals"
+    ],
+    [
+     "iron",
+     "the clothes"
+    ],
+    [
+     "water",
+     "the plants"
+    ],
+    [
+     "pick",
+     "fruit"
+    ],
+    [
+     "move",
+     "heavy things"
+    ],
+    [
+     "understand",
+     "what we say"
+    ],
+    [
+     "look after",
+     "sick people"
+    ],
+    [
+     "build",
+     "space stations"
+    ]
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Phân loại",
+   "skill": "grammar",
+   "title": "Put the adjectives into the correct group by how they form the superlative.",
+   "titleVi": "Xếp tính từ vào nhóm theo cách tạo so sánh nhất.",
+   "type": "sort",
+   "groups": [
+    "+ est",
+    "+ st",
+    "double consonant + est",
+    "y → i + est"
+   ],
+   "items": [
+    [
+     "fast",
+     "+ est"
+    ],
+    [
+     "cheap",
+     "+ est"
+    ],
+    [
+     "nice",
+     "+ st"
+    ],
+    [
+     "large",
+     "+ st"
+    ],
+    [
+     "big",
+     "double consonant + est"
+    ],
+    [
+     "hot",
+     "double consonant + est"
+    ],
+    [
+     "heavy",
+     "y → i + est"
+    ],
+    [
+     "noisy",
+     "y → i + est"
+    ]
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Sắp xếp câu",
+   "skill": "grammar",
+   "title": "Put the words in the correct order.",
+   "titleVi": "Sắp xếp các từ thành câu đúng.",
+   "type": "order",
+   "items": [
+    {
+     "a": "My robot can do the dishes.",
+     "vi": "Rô-bốt của mình có thể rửa bát."
+    },
+    {
+     "a": "This is the smallest robot in the shop.",
+     "vi": "Đây là rô-bốt nhỏ nhất trong cửa hàng."
+    },
+    {
+     "a": "Tom is the tallest boy in his class.",
+     "vi": "Tom là cậu bé cao nhất lớp."
+    },
+    {
+     "a": "Robots can't understand our feelings.",
+     "vi": "Rô-bốt không thể hiểu cảm xúc của chúng ta."
+    },
+    {
+     "a": "I don't agree with him.",
+     "vi": "Mình không đồng ý với cậu ấy."
+    },
+    {
+     "a": "Doctor robots can look after sick people.",
+     "vi": "Rô-bốt bác sĩ có thể chăm sóc người bệnh."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Tìm lỗi sai",
+   "skill": "grammar",
+   "title": "Which part is wrong? Choose the wrong word.",
+   "titleVi": "Phần nào sai? Chọn từ sai.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Lan is tallest girl in my class.",
+     "opts": [
+      "is",
+      "tallest",
+      "girl",
+      "my"
+     ],
+     "a": 1,
+     "exp": "Thiếu the: the tallest."
+    },
+    {
+     "q": "This is the bigest robot in the show.",
+     "opts": [
+      "This",
+      "bigest",
+      "robot",
+      "show"
+     ],
+     "a": 1,
+     "exp": "big → biggest."
+    },
+    {
+     "q": "A3 is the heavyest of the three robots.",
+     "opts": [
+      "is",
+      "heavyest",
+      "of",
+      "three"
+     ],
+     "a": 1,
+     "exp": "heavy → heaviest."
+    },
+    {
+     "q": "My robot can irons clothes.",
+     "opts": [
+      "My",
+      "can",
+      "irons",
+      "clothes"
+     ],
+     "a": 2,
+     "exp": "Sau can là V nguyên mẫu: iron."
+    },
+    {
+     "q": "Who is the smarter student in your class?",
+     "opts": [
+      "Who",
+      "the smarter",
+      "student",
+      "your"
+     ],
+     "a": 1,
+     "exp": "So sánh trong cả lớp → the smartest."
+    },
+    {
+     "q": "I agree for you.",
+     "opts": [
+      "I",
+      "agree",
+      "for",
+      "you"
+     ],
+     "a": 2,
+     "exp": "agree with somebody."
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Viết lại câu",
+   "skill": "writing",
+   "title": "Rewrite the sentences using the superlative.",
+   "titleVi": "Viết lại câu dùng so sánh nhất.",
+   "type": "rewrite",
+   "items": [
+    {
+     "q": "No one in my class is taller than Tom.",
+     "cue": "Tom is ...",
+     "a": [
+      "Tom is the tallest in my class.",
+      "Tom is the tallest student in my class.",
+      "Tom is the tallest person in my class."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "No robot in the show is stronger than WB2.",
+     "cue": "WB2 is ...",
+     "a": [
+      "WB2 is the strongest robot in the show.",
+      "WB2 is the strongest in the show."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "No river in the world is longer than the Nile.",
+     "cue": "The Nile is ...",
+     "a": [
+      "The Nile is the longest river in the world."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "H9 is cheaper than M10 and A3.",
+     "cue": "H9 is ...",
+     "a": [
+      "H9 is the cheapest of the three robots.",
+      "H9 is the cheapest robot.",
+      "H9 is the cheapest."
+     ],
+     "exp": ""
+    },
+    {
+     "q": "No planet in the solar system is hotter than Venus.",
+     "cue": "Venus is ...",
+     "a": [
+      "Venus is the hottest planet in the solar system.",
+      "Venus is the hottest in the solar system."
+     ],
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Hoàn thành hội thoại",
+   "skill": "speaking",
+   "title": "Complete the dialogue. Choose the best answer.",
+   "titleVi": "Hoàn thành hội thoại – chọn câu đáp phù hợp.",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "A: I think robots can help us a lot.\nB: ___ They can do the housework.",
+     "opts": [
+      "I agree with you.",
+      "I don't agree with him.",
+      "No, thanks."
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "A: Robots can do everything like humans.\nB: ___ They can't understand our feelings.",
+     "opts": [
+      "Yes, definitely.",
+      "I don't agree.",
+      "I agree with you."
+     ],
+     "a": 1,
+     "exp": ""
+    },
+    {
+     "q": "A: What can your robot do?\nB: ___",
+     "opts": [
+      "It can water the plants.",
+      "It's 50 kg.",
+      "Yes, it can."
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "A: Can it iron clothes?\nB: ___",
+     "opts": [
+      "No, it can't.",
+      "No, it doesn't.",
+      "Yes, it is."
+     ],
+     "a": 0,
+     "exp": ""
+    },
+    {
+     "q": "A: What am I doing?\nB: ___",
+     "opts": [
+      "You're doing the dishes.",
+      "You do the dishes.",
+      "You can do the dishes."
+     ],
+     "a": 0,
+     "exp": ""
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Đọc hiểu",
+   "skill": "reading",
+   "title": "Read the passage and decide if the statements are True or False.",
+   "titleVi": "Đọc đoạn văn và chọn Đúng (True) hay Sai (False).",
+   "type": "tf",
+   "passage": {
+    "title": "At the robot show",
+    "en": "Hello! I'm Minh. I'm in grade 6. Last week, my class went to a robot show. There were many robots there. The biggest robot was a worker robot. It was very strong. It could move heavy boxes. My favourite robot was Kiki, a home robot. It is the smallest robot in the show, but it can do many things. It can make meals, do the dishes and water plants. It can't understand our feelings. I want to have a robot like Kiki because I don't like doing the dishes!",
+    "vi": "Xin chào! Mình là Minh. Mình học lớp 6. Tuần trước, lớp mình đi xem một triển lãm rô-bốt. Ở đó có rất nhiều rô-bốt. Rô-bốt lớn nhất là một rô-bốt công nhân. Nó rất khỏe. Nó có thể di chuyển những chiếc hộp nặng. Rô-bốt mình thích nhất là Kiki, một rô-bốt gia đình. Nó là rô-bốt nhỏ nhất trong triển lãm, nhưng nó làm được nhiều việc. Nó có thể nấu ăn, rửa bát và tưới cây. Nó không thể hiểu cảm xúc của chúng ta. Mình muốn có một rô-bốt như Kiki vì mình không thích rửa bát!"
+   },
+   "items": [
+    {
+     "q": "Minh's class went to a robot show last week.",
+     "a": true,
+     "exp": ""
+    },
+    {
+     "q": "The biggest robot was a home robot.",
+     "a": false,
+     "exp": "Đó là rô-bốt công nhân."
+    },
+    {
+     "q": "Kiki is the smallest robot in the show.",
+     "a": true,
+     "exp": ""
+    },
+    {
+     "q": "Kiki can understand our feelings.",
+     "a": false,
+     "exp": "It can't understand our feelings."
+    },
+    {
+     "q": "Minh likes doing the dishes.",
+     "a": false,
+     "exp": "I don't like doing the dishes!"
+    }
+   ]
+  },
+  {
+   "src": "Thêm",
+   "sec": "Luyện thêm – Đọc điền từ",
+   "skill": "reading",
+   "title": "Read and fill in each blank with ONE word.",
+   "titleVi": "Đọc và điền MỘT từ vào mỗi chỗ trống.",
+   "type": "fill",
+   "passage": {
+    "title": "My robot Robi",
+    "en": "I have a robot. Its name is Robi. It is a home robot. Robi is 1.2 metres tall. It is the (1) ___ (tall) robot in my street! Every morning, it (2) ___ the plants in the garden. After lunch, it does the (3) ___. In the evening, it (4) ___ my clothes. It can also work as a (5) ___ at night. Robi is very (6) ___. I love it!",
+    "vi": "Mình có một rô-bốt. Tên nó là Robi. Nó là một rô-bốt gia đình. Robi cao 1,2 mét. Nó là rô-bốt cao nhất trên phố mình! Mỗi sáng, nó tưới cây trong vườn. Sau bữa trưa, nó rửa bát. Buổi tối, nó là quần áo cho mình. Nó cũng có thể làm bảo vệ vào ban đêm. Robi rất hữu ích. Mình yêu nó!"
+   },
+   "bank": [
+    "tallest",
+    "waters",
+    "dishes",
+    "irons",
+    "guard",
+    "useful"
+   ],
+   "items": [
+    {
+     "q": "(1) It is the ___ robot in my street!",
+     "a": [
+      "tallest"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "(2) Every morning, it ___ the plants.",
+     "a": [
+      "waters"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "(3) After lunch, it does the ___.",
+     "a": [
+      "dishes"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "(4) In the evening, it ___ my clothes.",
+     "a": [
+      "irons"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "(5) It can also work as a ___ at night.",
+     "a": [
+      "guard"
+     ],
+     "exp": ""
+    },
+    {
+     "q": "(6) Robi is very ___.",
+     "a": [
+      "useful"
+     ],
+     "exp": ""
+    }
+   ]
+  }
+ ]
+}

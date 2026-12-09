@@ -1,0 +1,17 @@
+{
+  "name": "English 6 – Học tiếng Anh lớp 6",
+  "short_name": "English 6",
+  "description": "Học tiếng Anh lớp 6 (Global Success): từ vựng có phát âm, sơ đồ tư duy, ngữ pháp, luyện viết, bài tập.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fc",
+  "theme_color": "#2f6fed",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
