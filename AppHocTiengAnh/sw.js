@@ -1,6 +1,6 @@
 // Service worker: chạy offline & cài được lên điện thoại.
 // Khi phát hành bản mới: tăng VERSION để người dùng nhận bản cập nhật.
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.1.0';
 const APP_CACHE = 'e6-app-' + VERSION;
 const MEDIA_CACHE = 'e6-media';     // âm thanh (ít thay đổi, tên file theo nội dung)
 

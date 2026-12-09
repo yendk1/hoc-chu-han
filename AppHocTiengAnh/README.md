@@ -22,6 +22,7 @@ Chạy trên điện thoại, máy tính bảng, máy tính; cài được như 
 |---|---|
 | `index.html`, `css/style.css`, `js/*.js` | Giao diện & logic (không cần build, không thư viện ngoài) |
 | `content/*.json` | **Nội dung gốc** từng Unit/Review (sửa ở đây) |
+| `content/gloss.json` | Từ điển ~2.300 từ xuất hiện trong bài (ngoài từ mới): `từ: [phiên âm, nghĩa, từ loại, ghi chú dạng từ]` – hiện khi chạm vào từ |
 | `data/` | File JS sinh ra từ `content/` bằng `tools/build.py` (không sửa tay) |
 | `audio/book/` | Băng sách giáo khoa (MP3, chuyển từ file WAV gốc bằng `tools/wav2mp3.py`) |
 | `audio/en/`, `audio/vi/` | Giọng đọc từ & câu (tạo bằng `tools/gen_tts.py`) |

@@ -23,11 +23,28 @@ E.sameAns = (given, accepted) => { const g = E.norm(given); return [].concat(acc
 /* ---------- toast & modal ---------- */
 let toastT;
 E.toast = (msg, ms = 2200) => { const t = E.$('#toast'); t.innerHTML = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), ms); };
+/* ---------- nút Back của điện thoại ----------
+ * Mỗi lớp nổi (hộp thoại, bảng tra từ) thêm 1 bước lịch sử: bấm Back sẽ đóng lớp đó trước,
+ * rồi mới quay về trang trước. Mỗi trang (#/...) là một bước lịch sử riêng nên Back = về trang trước. */
+const OV = []; let skipPop = 0;
+E.histDepth = () => (history.state && history.state.d) || 0;
+E.ovOpen = close => { if (OV.includes(close)) return; OV.push(close); try { history.pushState({ d: E.histDepth(), ov: 1 }, ''); } catch (e) {} };
+// lớp nổi được đóng bằng nút trong app → bỏ bước lịch sử của nó
+E.ovDone = close => { const i = OV.indexOf(close); if (i < 0) return; OV.splice(i, 1); if (history.state && history.state.ov) { skipPop++; history.back(); } };
+E.ovReset = () => { OV.length = 0; };   // chuyển trang: các lớp nổi tự đóng
+window.addEventListener('popstate', () => {
+  if (skipPop) { skipPop--; return; }
+  if (OV.length) { OV.pop()(); return; }
+  if (history.state && history.state.ov) history.back();   // bước thừa của lớp nổi đã đóng → lùi tiếp
+});
+const hideModal = () => { E.$('#modal').hidden = true; document.body.classList.remove('modal-open'); };
 E.modal = (title, html, onOpen) => {
-  const m = E.$('#modal'); E.$('#modalTitle').innerHTML = title; const b = E.$('#modalBody'); b.innerHTML = html; m.hidden = false;
+  const m = E.$('#modal'); E.$('#modalTitle').innerHTML = title; const b = E.$('#modalBody'); b.innerHTML = html;
+  if (m.hidden) { m.hidden = false; E.ovOpen(hideModal); }
   document.body.classList.add('modal-open'); if (onOpen) onOpen(b); return b;
 };
-E.closeModal = () => { E.$('#modal').hidden = true; document.body.classList.remove('modal-open'); };
+// route = true khi đóng do chuyển trang (không lùi lịch sử)
+E.closeModal = route => { if (E.$('#modal').hidden) return; hideModal(); if (route) E.ovReset(); else E.ovDone(hideModal); };
 document.addEventListener('click', e => { if (e.target.closest('[data-close]')) E.closeModal(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !E.$('#modal').hidden) E.closeModal(); });
 
@@ -244,19 +261,70 @@ E.lookup = word => {
   return null;
 };
 // biến câu tiếng Anh thành các từ bấm được để tra nghĩa
-E.tapWords = s => E.rich(s).replace(/(^|[\s(>“;‘/])([A-Za-z][A-Za-z'’-]*)/g, (m, p, w) => `${p}<span class="tw">${w}</span>`);
-document.addEventListener('click', e => {
-  const t = e.target.closest('.tw'); if (!t) return;
-  const w = t.textContent, hit = E.lookup(w);
+E.tapWords = s => E.rich(s).replace(/(^|[\s(>“;‘/])([A-Za-z][A-Za-z'’-]*)(?![A-Za-z'’\u00C0-\u1EF9])/g, (m, p, w) => `${p}<span class="tw">${w}</span>`);
+/* Từ điển mọi từ trong bài (data/gloss.js: từ → [phiên âm, nghĩa, từ loại, ghi chú dạng từ]) – nạp khi cần */
+let glossP = null;
+E.loadGloss = () => glossP || (glossP = window.ENG6_GLOSS ? Promise.resolve(window.ENG6_GLOSS) : new Promise(ok => {
+  const s = document.createElement('script'); s.src = 'data/gloss.js?v=' + (IDX.ver || 1);
+  s.onload = () => ok(window.ENG6_GLOSS || {}); s.onerror = () => { glossP = null; ok({}); };
+  document.head.appendChild(s);
+}));
+E.POS = { n: 'danh từ', v: 'động từ', adj: 'tính từ', adv: 'trạng từ', prep: 'giới từ', pron: 'đại từ', conj: 'liên từ', det: 'từ hạn định', num: 'số từ', int: 'thán từ', modal: 'động từ khuyết thiếu', name: 'tên riêng', abbr: 'viết tắt', phr: 'cụm từ', 'phr v': 'cụm động từ' };
+const posTxt = p => { const k = String(p || '').replace(/[().]/g, '').trim().toLowerCase(); return E.POS[k] || k; };
+const hidePop = () => { const p = E.$('#wpop'); if (p) p.classList.remove('show'); };
+E.closeWordPop = () => { const p = E.$('#wpop'); if (p && p.classList.contains('show')) { hidePop(); E.ovDone(hidePop); } };
+async function wordPop(t) {
+  const raw = t.textContent.replace(/’/g, "'"), key = raw.toLowerCase().replace(/^[-']+|[-']+$/g, '');
   const pop = E.$('#wpop') || (() => { const d = document.createElement('div'); d.id = 'wpop'; d.className = 'wpop'; document.body.appendChild(d); return d; })();
-  pop.innerHTML = hit
-    ? `<b>${E.esc(hit[0])}</b> ${E.spk(hit[0])} <span class="ipa">${E.esc(hit[2] || '')}</span><div>${E.esc(hit[1])}</div><small>Unit ${hit[3]}</small>`
-    : `<b>${E.esc(w)}</b> ${E.spk(w)}<div class="muted">Từ này chưa có trong danh sách từ mới.</div>`;
-  const r = t.getBoundingClientRect(); pop.style.left = Math.min(window.innerWidth - 250, Math.max(8, r.left)) + 'px'; pop.style.top = (r.bottom + window.scrollY + 6) + 'px';
-  pop.classList.add('show'); E.say(hit ? hit[0] : w);
-  e.stopPropagation();
+  const G = await E.loadGloss();
+  const exact = E.wordMap().get(key), g = G[key], base = exact || (g ? null : E.lookup(key)) || (g && g[3] ? E.lookup(key) : null);
+  // ưu tiên: từ mới của bài (có phiên âm chuẩn sách) → từ điển bài đọc → đoán theo từ gốc
+  const ipa = exact ? exact[2] : g ? g[0] : base ? base[2] : '';
+  const vi = exact ? exact[1] : g ? g[1] : base ? base[1] : '';
+  const pos = posTxt(exact ? exact[5] : g ? g[2] : base ? base[5] : '');
+  const note = !exact && g && g[3] ? g[3] : '';
+  const sayW = exact ? exact[0] : key === 'i' ? 'I' : key;
+  const card = base || exact;
+  pop.innerHTML = `<button class="wp-x" aria-label="Đóng">✕</button>
+    <div class="wp-head"><b class="wp-w">${E.esc(exact ? exact[0] : raw)}</b>${pos ? `<span class="wp-pos">${E.esc(pos)}</span>` : ''}</div>
+    ${ipa ? `<div class="wp-ipa" title="Phiên âm (giọng Anh – Anh)">${E.esc(ipa)}</div>` : ''}
+    <div class="wp-btns"><button class="btn sm primary" data-say="${E.esc(sayW)}">🔊 Nghe</button><button class="btn sm" data-say="${E.esc(sayW)}" data-rate="0.6">🐢 Nghe chậm</button>${E.mic(sayW)}</div>
+    ${vi ? `<div class="wp-vi">${E.esc(vi)}</div>` : '<div class="muted">Chưa có nghĩa của từ này – em nghe phát âm nhé.</div>'}
+    ${note ? `<div class="wp-note">📝 ${E.esc(note)}</div>` : ''}
+    ${card ? `<button class="wp-more" data-wu="${E.esc(card[3])}" data-ww="${E.esc(card[0])}">📖 ${exact ? 'Xem thẻ từ đầy đủ' : 'Từ gốc: <b>' + E.esc(card[0]) + '</b>'} · Unit ${E.esc(card[3])} ›</button>` : ''}`;
+  pop.style.left = '0px'; pop.style.top = '0px'; pop.classList.add('show');
+  const r = t.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+  const below = r.bottom + 6 + ph < window.innerHeight - 70 || r.top < ph + 70;
+  pop.style.left = Math.min(window.innerWidth - pw - 8, Math.max(8, r.left + r.width / 2 - pw / 2)) + 'px';
+  pop.style.top = (below ? r.bottom + 6 : r.top - ph - 6) + window.scrollY + 'px';
+  E.ovOpen(hidePop);
+  E.say(sayW);
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('.tw');
+  if (t) { e.stopPropagation(); E.$$('.tw.sel').forEach(x => x.classList.remove('sel')); t.classList.add('sel'); wordPop(t); return; }
+  const more = e.target.closest('.wp-more');
+  if (more) {
+    E.closeWordPop();
+    E.loadUnit(more.dataset.wu).then(u => { const v = (u.vocab || []).find(x => x.w === more.dataset.ww); if (v && E.showWord) E.showWord(E.fromVocab(v, u.id), u.id); }).catch(err => E.toast(err.message));
+    return;
+  }
+  if (e.target.closest('.wp-x') || (!e.target.closest('.wpop') && E.$('#wpop'))) { E.$$('.tw.sel').forEach(x => x.classList.remove('sel')); E.closeWordPop(); }
 });
-document.addEventListener('click', e => { const p = E.$('#wpop'); if (p && !e.target.closest('.wpop') && !e.target.closest('.tw')) p.classList.remove('show'); });
+
+/* ---------- bật / tắt bản dịch tiếng Việt ----------
+ * Khung chứa có lớp .hide-vi = đang tắt dịch toàn bộ. Mỗi câu có nút 🌐 Dịch riêng (lớp vi-on / vi-off). */
+E.viBtn = () => '<button class="vi-tg" data-vitg title="Bật / tắt bản dịch câu này">🌐 Dịch</button>';
+const lineViShown = ln => ln.classList.contains('vi-on') || (!ln.classList.contains('vi-off') && (ln.classList.contains('show-vi') || !ln.closest('.hide-vi')));
+E.setViAll = (scope, on) => {
+  scope.classList.toggle('hide-vi', !on);
+  E.$$('.line', scope).forEach(l => l.classList.remove('vi-on', 'vi-off'));
+};
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-vitg]'); if (!b) return;
+  e.stopPropagation(); const ln = b.closest('.line'); if (!ln) return;
+  const show = !lineViShown(ln); ln.classList.remove('vi-on', 'vi-off'); ln.classList.add(show ? 'vi-on' : 'vi-off');
+});
 
 /* ---------- khởi động ---------- */
 document.addEventListener('DOMContentLoaded', () => { bindPlayer(); E.updateTop(); });

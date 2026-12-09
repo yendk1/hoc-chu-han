@@ -388,3 +388,41 @@ mark{background:#ffe680;border-radius:4px;padding:0 2px}
   .player{left:4px;right:4px}.pl-btn.sm{width:32px;height:32px}
 }
 @media (min-width:1180px){ body{padding-bottom:20px} .bottom-nav{top:0;bottom:auto;left:auto;right:180px;height:var(--top);border:0;background:transparent;width:auto;padding:0} .bottom-nav a{flex-direction:row;gap:4px;font-size:.85rem;padding:0 10px} .bottom-nav a span{font-size:1.05rem} .bottom-nav .badge{position:static} .crumb{max-width:260px} .player{bottom:12px} .toast{bottom:90px} body.has-player{padding-bottom:90px} }
+
+/* ===== v1.1: dịch từng câu, bảng tra từ, cài app, thanh cập nhật ===== */
+.line{cursor:default}
+.line .ln-tools{display:flex;flex-wrap:wrap;align-items:center;gap:6px;float:none;margin:6px 0 0}
+.line .vi{display:block;margin-top:6px;padding:6px 10px;background:#fff7e6;border-radius:10px}
+.line .vi .spk{width:28px;height:28px;font-size:.85rem;margin-left:4px}
+.hide-vi .line:not(.show-vi) .vi{display:none}
+.line.vi-on .vi{display:block!important}
+.line.vi-off .vi{display:none!important}
+.box-vi{display:block}
+.line.bx .vi.box-vi{display:block}
+.hide-vi .line.bx:not(.vi-on) .vi{display:none}
+.line.bx.vi-off .vi{display:none}
+.vi-tg{border:1.5px solid #f0c674;background:#fff7e6;color:#7a4b00;border-radius:99px;padding:3px 10px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;line-height:1.5}
+/* nút đang bật = bản dịch đang hiện */
+.hide-vi .line:not(.vi-on):not(.show-vi) .vi-tg,.line.vi-off .vi-tg{background:#fff;border-color:#d5dbea;color:var(--muted);font-weight:600}
+.btn.vi-all{border:2px solid #f0c674;background:#fff;color:#7a4b00;font-weight:700}
+.btn.vi-all.on{background:#ffe9b8;border-color:#f0b43c}
+.btn.vi-all b{margin-left:2px}
+.bub .ln-tools{justify-content:flex-start}
+/* bảng tra từ */
+.wpop{max-width:min(320px,calc(100vw - 16px));width:max-content;min-width:220px;padding:12px 14px 10px;border:1px solid var(--line)}
+.wp-x{position:absolute;top:4px;right:6px;border:0;background:none;font-size:1rem;color:var(--muted);cursor:pointer;padding:4px}
+.wp-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding-right:20px}
+.wp-w{font-size:1.25rem}
+.wp-pos{font-size:.78rem;background:var(--pri2);color:var(--pri);border-radius:99px;padding:1px 8px;font-weight:600}
+.wp-ipa{font-family:"Segoe UI","Lucida Sans Unicode","DejaVu Sans","Noto Sans",sans-serif;font-size:1.1rem;color:#5b3fb5;margin:2px 0 6px}
+.wp-btns{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.wp-btns .mic{width:32px;height:32px}
+.wp-vi{font-weight:600;color:#7a4b00}
+.wp-note{font-size:.85rem;color:var(--muted);margin-top:4px}
+.wp-more{display:block;width:100%;margin-top:8px;border:0;background:#f1f4ff;color:var(--pri);border-radius:10px;padding:6px 8px;font:inherit;font-size:.85rem;text-align:left;cursor:pointer}
+.tw.sel{background:#ffe680}
+/* cài app */
+.pill.install{border:0;background:var(--pri);color:#fff;cursor:pointer;font:inherit;font-weight:700;font-size:.85rem}
+.upd-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--bot) + 14px + env(safe-area-inset-bottom));z-index:95;display:flex;align-items:center;gap:10px;background:#1d2540;color:#fff;padding:8px 10px 8px 14px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.25);white-space:nowrap}
+@media (max-width:720px){ .pill.xp{display:none} .pill.install{padding:4px 8px} }
+@media (min-width:1180px){ .upd-bar{bottom:20px} }

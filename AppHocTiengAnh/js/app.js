@@ -28,12 +28,15 @@ function unitProgress(meta) {
 }
 const ring = (pct, size = 46) => `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" fill="none" stroke="#e7ebf5" stroke-width="4"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="${pct} 100" stroke-linecap="round" transform="rotate(-90 18 18)"/><text x="18" y="22" text-anchor="middle" font-size="10" font-weight="700" fill="#1d2540">${pct}%</text></svg>`;
 function setCrumb(html) { $('#crumb').innerHTML = html || ''; }
-function setNav(k) { $$('#bottomNav a').forEach(a => a.classList.toggle('active', a.dataset.nav === k)); $('#navBack').hidden = k !== ''; }
+function setNav(k) { $$('#bottomNav a').forEach(a => a.classList.toggle('active', a.dataset.nav === k)); $('#navBack').hidden = k === 'home'; }
 function visit(u, tab) { S.seen[u + ':' + tab] = 1; E.save(); }
 
 /* ---------- router ---------- */
 async function route() {
-  E.stopAudio(); E.closeModal();
+  E.stopAudio(); E.closeModal(true); const wp = $('#wpop'); if (wp) wp.classList.remove('show'); E.ovReset();
+  // đánh số bước lịch sử: trang mới mở = sâu hơn trang trước 1 bước (để nút ‹ biết còn trang trước hay không)
+  if (!history.state || history.state.d == null) { try { history.replaceState({ d: firstRoute ? 0 : replaceNav ? lastDepth : lastDepth + 1 }, ''); } catch (e) {} }
+  lastDepth = E.histDepth(); firstRoute = false; replaceNav = false;
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
   window.scrollTo(0, 0);
   try {
@@ -47,8 +50,17 @@ async function route() {
     home();
   } catch (err) { console.error(err); view.innerHTML = `<div class="empty">⚠️ ${esc(err.message)}<br><a class="btn" href="#/">Về trang chủ</a></div>`; }
 }
+let lastDepth = 0, firstRoute = true, replaceNav = false;
 window.addEventListener('hashchange', route);
-$('#navBack').onclick = () => history.length > 1 ? history.back() : (location.hash = '#/');
+// Nút ‹ trên thanh trên cùng (iPhone không có nút Back): về trang trước; nếu mở thẳng trang này thì về trang cha
+function upLink() {
+  const p = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+  if (p[0] === 'u' && p.length > 3) return `#/u/${p[1]}/${p[2]}`;
+  const m = p[0] === 'u' && E.meta(p[1]), first = m && m.kind === 'review' ? 'learn' : 'map';
+  if (m && p[2] && p[2] !== first) return `#/u/${p[1]}/${first}`;
+  return '#/';
+}
+$('#navBack').onclick = () => E.histDepth() > 0 ? history.back() : (replaceNav = true, location.replace(upLink()));
 
 /* ---------- Trang chủ ---------- */
 function home() {
@@ -71,12 +83,14 @@ function home() {
           <a class="btn primary big" href="#/srs">🃏 Ôn từ hôm nay ${due ? `<b class="badge">${due}</b>` : ''}</a>
           ${lastU ? `<a class="btn big" href="#/u/${lastU.id}/${S.lastTab || 'map'}">▶ Học tiếp ${lastU.kind === 'review' ? esc(lastU.title) : 'Unit ' + lastU.id}</a>` : ''}
           <a class="btn ghost" href="#/guide">💡 Cách học để nhớ lâu</a>
+          ${!isStandalone() && location.protocol.startsWith('http') ? '<button class="btn ghost" id="homeInstall">📲 Cài app lên điện thoại</button>' : ''}
         </div></div>
       <div class="hero-art">🦉📚</div>
     </section>
     ${!IDX.units.length ? '<div class="empty">Chưa có dữ liệu bài học. Chạy <code>python tools/build.py</code>.</div>' : ''}
     <h2 class="vol-h">📗 Tập 1 <small>Our Communities · Our Heritage</small></h2><div class="ugrid">${vol(1)}</div>
     <h2 class="vol-h">📘 Tập 2 <small>Our World · Visions of the Future</small></h2><div class="ugrid">${vol(2)}</div>`;
+  const hi2 = $('#homeInstall'); if (hi2) hi2.onclick = installHelp;
 }
 
 /* ---------- Unit ---------- */
@@ -152,7 +166,7 @@ function paneLearn(pane, u, rest) {
       <div class="learn-tools">
         <button class="btn primary" id="playAll">▶ Nghe cả phần</button>
         <label class="tgl"><input type="checkbox" id="tglBi" ${S.set.bilingual ? 'checked' : ''}> Đọc song ngữ (Anh → Việt)</label>
-        <label class="tgl"><input type="checkbox" id="tglVi" ${S.set.showVi ? 'checked' : ''}> Hiện tiếng Việt</label>
+        <button class="btn vi-all ${S.set.showVi ? 'on' : ''}" id="tglVi" title="Bật / tắt bản dịch tiếng Việt của tất cả các câu">🌐 Dịch tất cả: <b>${S.set.showVi ? 'BẬT' : 'TẮT'}</b></button>
         <label class="tgl rate">🐢<input type="range" id="rate" min="0.6" max="1.2" step="0.1" value="${S.set.rate}">🐇</label>
       </div>
       <div class="sec-head"><h2>${esc(sec.sec)}${sec.title ? ': ' + esc(sec.title) : ''}</h2><span class="muted">${esc(SEC_VI[sec.sec] || '')}${sec.page ? ' · SGK trang ' + sec.page : ''}</span></div>
@@ -160,11 +174,14 @@ function paneLearn(pane, u, rest) {
       <div class="blocks ${S.set.showVi ? '' : 'hide-vi'}" id="blocks">${(sec.blocks || []).map((b, bi) => blockHtml(b, bi, u)).join('')}</div>
       <div class="sec-nav">${si > 0 ? `<a class="btn" href="#/u/${u.id}/learn/${si - 1}">‹ ${esc(L[si - 1].sec)}</a>` : '<span></span>'}${si < L.length - 1 ? `<a class="btn primary" href="#/u/${u.id}/learn/${si + 1}">${esc(L[si + 1].sec)} ›</a>` : `<a class="btn primary" href="#/u/${u.id}/${u.vocab ? 'vocab' : 'ex'}">Tiếp: ${u.vocab ? 'Từ vựng' : 'Bài tập'} ›</a>`}</div>`;
     const blocks = $('#blocks');
-    $('#tglVi').onchange = e => { S.set.showVi = e.target.checked; E.save(); blocks.classList.toggle('hide-vi', !S.set.showVi); };
+    $('#tglVi').onclick = e => {
+      S.set.showVi = !S.set.showVi; E.save(); E.setViAll(blocks, S.set.showVi);
+      const b = e.currentTarget; b.classList.toggle('on', S.set.showVi); b.querySelector('b').textContent = S.set.showVi ? 'BẬT' : 'TẮT';
+      E.toast(S.set.showVi ? '🌐 Đã hiện bản dịch của tất cả các câu' : '🙈 Đã ẩn bản dịch – bấm “🌐 Dịch” dưới câu nào để xem riêng câu đó');
+    };
     $('#tglBi').onchange = e => { S.set.bilingual = e.target.checked; E.save(); };
     $('#rate').oninput = e => { S.set.rate = +e.target.value; E.save(); };
     blocks.onclick = e => {
-      const ln = e.target.closest('.line'); if (ln && !e.target.closest('button,.tw')) ln.classList.toggle('show-vi');
       const pb = e.target.closest('[data-playblock]'); if (pb) playLines($$('.line', pb.closest('.block')));
     };
     $('#playAll').onclick = () => { if ($('#playAll').classList.contains('on')) { E.stopAudio(); return; } playLines($$('.line', blocks)); };
@@ -181,8 +198,8 @@ function lineHtml(en, vi, extra = {}) {
   return `<div class="line ${extra.cls || ''}" data-en="${esc(E.plain(en))}" data-vi="${esc(E.plain(vi || ''))}"${extra.vo ? ` data-vo="${extra.vo}"` : ''}>
     ${extra.sp ? `<div class="sp-name">${esc(extra.sp)}</div>` : ''}
     <div class="en">${E.tapWords(en)}</div>
-    <div class="ln-tools">${E.spk(en, 'en', '', extra.vo || '')}${vi ? E.spk(vi, 'vi') : ''}${E.mic(en)}</div>
-    ${vi ? `<div class="vi">${rich(vi)}</div>` : ''}</div>`;
+    <div class="ln-tools">${E.spk(en, 'en', '', extra.vo || '')}${vi ? E.viBtn() : ''}${E.mic(en)}</div>
+    ${vi ? `<div class="vi">${rich(vi)} ${E.spk(vi, 'vi')}</div>` : ''}</div>`;
 }
 function blockHtml(b, bi, u) {
   const tr = b.track ? E.trackBtn(u.vol, b.track, b.label) : '';
@@ -193,7 +210,7 @@ function blockHtml(b, bi, u) {
   }
   if (b.kind === 'text') return `<div class="block txt">${head}${(b.paras || []).map(p => lineHtml(p.en, p.vi, { cls: 'para' })).join('')}</div>`;
   if (b.kind === 'list') return `<div class="block lst">${head}<div class="lst-grid">${(b.items || []).map(p => lineHtml(p.en, p.vi, { cls: 'li' })).join('')}</div></div>`;
-  if (b.kind === 'box') return `<div class="block box">${head}<div class="box-en">${E.tapWords(b.en || '')}</div>${b.vi ? `<div class="box-vi">${rich(b.vi)}</div>` : ''}</div>`;
+  if (b.kind === 'box') return `<div class="block box">${head}<div class="line bx"><div class="en box-en">${E.tapWords(b.en || '')}</div>${b.vi ? `<div class="ln-tools">${E.viBtn()}</div><div class="vi box-vi">${rich(b.vi)}</div>` : ''}</div></div>`;
   if (b.kind === 'audio') return `<div class="block aud">${head}${b.noteVi ? `<p>🎧 ${rich(b.noteVi)}</p>` : ''}</div>`;
   return '';
 }
@@ -219,7 +236,6 @@ function paneVocab(pane, u) {
   $('#vHide').onchange = e => { hide = e.target.checked; draw(); };
   $('#vTopics').onclick = e => { const b = e.target.closest('[data-t]'); if (!b) return; topic = b.dataset.t; $$('#vTopics .chip').forEach(x => x.classList.toggle('on', x === b)); draw(); };
   grid.onclick = e => { if (e.target.closest('[data-say]')) return; const c = e.target.closest('.vcard'); if (!c) return; if (c.classList.contains('hide')) { c.classList.remove('hide'); E.say(c.dataset.w); return; } const v = V.find(x => x.w === c.dataset.w); E.showWord(E.fromVocab(v, u.id), u.id); };
-  pane.querySelector('.card') && (pane.querySelector('.card').onclick = e => { const ln = e.target.closest('.line'); if (ln && !e.target.closest('button,.tw')) ln.classList.toggle('show-vi'); });
   $('#vPlay').onclick = () => {
     const b = $('#vPlay'); if (b.classList.contains('on')) { E.stopAudio(); return; }
     const list = $$('.vcard', grid).map(c => V.find(x => x.w === c.dataset.w));
@@ -261,7 +277,6 @@ function panePron(pane, u) {
     ${!E.canListen ? '<p class="hint">ℹ️ Mở bằng Chrome hoặc Edge để dùng nút 🎤 (máy chấm phát âm).</p>' : ''}`;
   pane.onclick = e => {
     const b = e.target.closest('[data-seq]'); if (b) E.playSeq(b.dataset.seq.split('|').map(t => ({ text: t, lang: 'en', gap: 500 })));
-    const ln = e.target.closest('.line'); if (ln && !e.target.closest('button,.tw')) ln.classList.toggle('show-vi');
   };
   if ($('#sq')) E.soundQuiz($('#sq'), sounds);
 }
@@ -387,10 +402,11 @@ function meView() {
     <div class="card"><h3>📅 14 ngày gần đây</h3><div class="bars">${days.map(([d, v]) => `<div class="bar" title="${d.toLocaleDateString('vi-VN')}: ${v} điểm"><i style="height:${v / mx * 100}%"></i><small>${d.getDate()}</small></div>`).join('')}</div></div>
     <div class="card"><h3>📚 Từng bài</h3>${IDX.units.filter(m => m.kind !== 'review').map(m => { const p = unitProgress(m); return `<a class="prow" href="#/u/${m.id}/map"><span>${m.emoji} Unit ${m.id}: ${esc(m.title)}</span><span class="pbar"><i style="width:${p.pct}%;background:${m.color}"></i></span><b>${p.pct}%</b></a>`; }).join('')}</div>
     <div class="card"><h3>⚙️ Cài đặt</h3>
-      <label class="set"><input type="checkbox" id="sVi" ${S.set.showVi ? 'checked' : ''}> Luôn hiện bản dịch tiếng Việt trong bài học</label>
+      <label class="set"><input type="checkbox" id="sVi" ${S.set.showVi ? 'checked' : ''}> Mở bài học là hiện sẵn bản dịch tiếng Việt (nút “🌐 Dịch tất cả”)</label>
       <label class="set"><input type="checkbox" id="sAuto" ${S.set.autoPlay ? 'checked' : ''}> Tự phát âm khi mở thẻ từ</label>
       <label class="set"><input type="checkbox" id="sBi" ${S.set.bilingual ? 'checked' : ''}> Khi “Nghe cả phần”: đọc câu tiếng Anh rồi đọc tiếng Việt</label>
       <label class="set">Tốc độ đọc: <input type="range" id="sRate" min="0.6" max="1.2" step="0.1" value="${S.set.rate}"> <b id="sRateV">${S.set.rate}×</b> <button class="btn sm" data-say="Hello! Welcome to English six.">Thử 🔊</button></label>
+      <div class="row"><button class="btn" id="bInst">📲 Cài app lên điện thoại</button></div>
       <div class="row"><button class="btn" id="bExp">⬇ Sao lưu tiến độ</button><button class="btn" id="bImp">⬆ Khôi phục</button><input type="file" id="fImp" accept=".json" hidden><button class="btn bad" id="bReset">🗑 Xoá tiến độ</button></div>
     </div>`;
   $('#sVi').onchange = e => { S.set.showVi = e.target.checked; E.save(); };
@@ -399,6 +415,7 @@ function meView() {
   $('#sRate').oninput = e => { S.set.rate = +e.target.value; $('#sRateV').textContent = S.set.rate + '×'; E.save(); };
   $('#bExp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: 'application/json' })); a.download = 'english6-tien-do-' + E.today() + '.json'; a.click(); };
   $('#bImp').onclick = () => $('#fImp').click();
+  $('#bInst').onclick = installHelp;
   $('#fImp').onchange = e => { const f = e.target.files[0]; if (!f) return; f.text().then(t => { try { const d = JSON.parse(t); if (!d.srs) throw 0; localStorage.setItem('eng6-v1', t); location.reload(); } catch (x) { E.toast('File không hợp lệ'); } }); };
   $('#bReset').onclick = () => { if (confirm('Xoá toàn bộ tiến độ học? Không thể hoàn tác.')) { localStorage.removeItem('eng6-v1'); location.reload(); } };
 }
@@ -423,17 +440,74 @@ function guideView() {
     <div class="card"><h3>👨‍👩‍👧 Dành cho phụ huynh</h3><p>Khuyến khích con học đều mỗi ngày (chuỗi 🔥), cùng con nghe – đọc to các câu hội thoại, xem trang <a href="#/me">Tiến độ</a> để biết con đã nhớ bao nhiêu từ và làm bài tập đến đâu. Tiến độ lưu trên máy; có thể sao lưu ra file.</p></div>`;
 }
 
+/* ---------- cài app lên điện thoại ---------- */
+const isStandalone = () => (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+let installPrompt = null;
+function installHelp() {
+  E.modal('📲 Cài English 6 lên điện thoại', `
+    <p>Cài xong, app có <b>biểu tượng riêng trên màn hình chính</b>, mở toàn màn hình như app thật và <b>học được cả khi không có mạng</b>.</p>
+    ${installPrompt ? '<p><button class="btn primary big" id="doInstall">📲 Cài app ngay</button></p>' : ''}
+    <div class="card"><h3>🤖 Điện thoại Android</h3><ol>
+      <li>Mở trang này bằng <b>Chrome</b>.</li>
+      <li>Bấm nút <b>⋮</b> (góc trên bên phải).</li>
+      <li>Chọn <b>Cài đặt ứng dụng</b> hoặc <b>Thêm vào màn hình chính</b> → <b>Cài đặt</b>.</li></ol></div>
+    <div class="card"><h3>🍎 iPhone / iPad</h3><ol>
+      <li>Mở trang này bằng <b>Safari</b>.</li>
+      <li>Bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên ⬆ ở dưới màn hình).</li>
+      <li>Kéo xuống, chọn <b>Thêm vào MH chính</b> → <b>Thêm</b>.</li></ol></div>
+    <p class="hint">💡 Mở link từ Zalo/Messenger: hãy bấm “Mở bằng trình duyệt” (Chrome hoặc Safari) trước rồi mới cài.<br>💡 Sau khi cài: vào mỗi Unit → <b>📥 Học không cần mạng</b> để tải sẵn âm thanh.</p>`, b => {
+    const d = b.querySelector('#doInstall');
+    if (d) d.onclick = async () => { installPrompt.prompt(); const r = await installPrompt.userChoice; installPrompt = null; E.closeModal(); if (r && r.outcome === 'accepted') E.toast('🎉 Đã cài English 6!'); refreshInstall(); };
+  });
+}
+E.installHelp = installHelp;
+function refreshInstall() {
+  const show = !isStandalone() && location.protocol.startsWith('http');
+  let b = $('#btnInstall');
+  if (show && !b) {
+    b = document.createElement('button'); b.id = 'btnInstall'; b.className = 'pill install'; b.textContent = '📲 Cài app';
+    b.onclick = () => installPrompt && !isIOS ? (async () => { installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; refreshInstall(); })() : installHelp();
+    $('.top-right').prepend(b);
+  }
+  if (!show && b) b.remove();
+}
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installPrompt = e; refreshInstall(); });
+window.addEventListener('appinstalled', () => { installPrompt = null; const b = $('#btnInstall'); if (b) b.remove(); E.toast('🎉 Đã cài English 6 lên máy!'); });
+refreshInstall();
+
 /* ---------- khởi động ---------- */
 route();
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   navigator.serviceWorker.register('sw.js').then(reg => {
-    const ask = w => { E.toast('🆕 Có phiên bản mới! <button class="btn sm primary" id="upd">Cập nhật</button>', 15000); setTimeout(() => { const b = $('#upd'); if (b) b.onclick = () => w.postMessage('skipWaiting'); }, 50); };
-    if (reg.waiting && navigator.serviceWorker.controller) ask(reg.waiting);
-    reg.onupdatefound = () => { const w = reg.installing; w.onstatechange = () => { if (w.state === 'installed' && navigator.serviceWorker.controller) ask(w); }; };
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
-    // tải sẵn dữ liệu mọi bài (để học offline)
-    setTimeout(() => { if (navigator.serviceWorker.controller) IDX.units.forEach(u => fetch('data/' + u.file + '?v=' + IDX.ver).catch(() => {})); }, 4000);
+    // thanh báo có bản mới: ở lại đến khi bấm, không bị thông báo khác che
+    const showUpdate = w => {
+      if (!navigator.serviceWorker.controller) return;
+      let bar = $('#updBar');
+      if (!bar) {
+        bar = document.createElement('div'); bar.id = 'updBar'; bar.className = 'upd-bar';
+        bar.innerHTML = '<span>🎉 Đã có phiên bản mới</span><button class="btn primary sm">Cập nhật ngay</button>';
+        document.body.appendChild(bar);
+      }
+      bar.querySelector('button').onclick = () => {
+        bar.querySelector('button').textContent = 'Đang cập nhật…';
+        const nw = reg.waiting || w;
+        nw.addEventListener('statechange', () => { if (nw.state === 'activated') location.reload(); });
+        nw.postMessage('skipWaiting');
+        setTimeout(() => location.reload(), 3000);
+      };
+    };
+    const onUpdate = w => { if (!w) return; if (w.state === 'installed') return showUpdate(w); w.addEventListener('statechange', () => { if (w.state === 'installed') showUpdate(w); }); };
+    if (reg.waiting) onUpdate(reg.waiting);
+    if (reg.installing) onUpdate(reg.installing);
+    reg.addEventListener('updatefound', () => onUpdate(reg.installing));
+    const check = () => reg.update().catch(() => {});
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
+    setInterval(check, 30 * 60 * 1000);
+    // tải sẵn dữ liệu mọi bài + từ điển (để học offline)
+    setTimeout(() => { if (navigator.serviceWorker.controller) { IDX.units.forEach(u => fetch('data/' + u.file + '?v=' + IDX.ver).catch(() => {})); E.loadGloss(); } }, 4000);
   }).catch(() => {});
-  let reloaded = false; navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded) { reloaded = true; location.reload(); } });
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloaded = false; navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController && !reloaded) { reloaded = true; location.reload(); } });
 }
 })();

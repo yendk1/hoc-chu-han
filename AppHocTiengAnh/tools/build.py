@@ -183,6 +183,8 @@ def process(d, jobs):
 def main():
     files = {}
     for f in glob.glob(os.path.join(CONTENT, '*.json')):
+        if os.path.basename(f) == 'gloss.json':
+            continue
         d = json.load(open(f, encoding='utf-8'))
         files[str(d['id'])] = d
     jobs = Jobs()
@@ -212,10 +214,22 @@ def main():
         if not CHECK_ONLY:
             with open(os.path.join(DATA, fname), 'w', encoding='utf-8') as fo:
                 fo.write('E6.register(' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + ');\n')
+    # Từ điển mọi từ trong bài (bảng tra khi chạm vào từ): content/gloss.json → data/gloss.js
+    gloss = {}
+    gpath = os.path.join(CONTENT, 'gloss.json')
+    if os.path.exists(gpath):
+        gloss = json.load(open(gpath, encoding='utf-8'))
+        for k, v in gloss.items():
+            if not (isinstance(v, list) and len(v) == 4):
+                print('  ⚠ gloss sai định dạng:', k)
+            jobs.add('I' if k == 'i' else k)
     if CHECK_ONLY:
         print('Số câu cần âm thanh:', len(jobs.list)); return
     import hashlib
-    index['ver'] = hashlib.md5(json.dumps(index, ensure_ascii=False).encode()).hexdigest()[:8]
+    gtxt = json.dumps(gloss, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    with open(os.path.join(DATA, 'gloss.js'), 'w', encoding='utf-8') as fo:
+        fo.write('window.ENG6_GLOSS = ' + gtxt + ';\n')
+    index['ver'] = hashlib.md5((json.dumps(index, ensure_ascii=False) + gtxt).encode()).hexdigest()[:8]
     with open(os.path.join(DATA, 'index.js'), 'w', encoding='utf-8') as fo:
         fo.write('window.ENG6_INDEX = ' + json.dumps(index, ensure_ascii=False, separators=(',', ':')) + ';\n')
     with open(os.path.join(DATA, 'tts_jobs.json'), 'w', encoding='utf-8') as fo:
