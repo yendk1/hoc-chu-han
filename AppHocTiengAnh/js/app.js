@@ -199,7 +199,7 @@ function lineHtml(en, vi, extra = {}) {
     ${extra.sp ? `<div class="sp-name">${esc(extra.sp)}</div>` : ''}
     <div class="en">${E.tapWords(en)}</div>
     <div class="ln-tools">${E.spk(en, 'en', '', extra.vo || '')}${vi ? E.viBtn() : ''}${E.mic(en)}</div>
-    ${vi ? `<div class="vi">${rich(vi)} ${E.spk(vi, 'vi')}</div>` : ''}</div>`;
+    ${vi ? `<div class="vi">${rich(vi)} ${E.spk(vi, 'vi')}${extra.note ? `<div class="vi-note">💡 ${rich(extra.note)}</div>` : ''}</div>` : ''}</div>`;
 }
 function blockHtml(b, bi, u) {
   const tr = b.track ? E.trackBtn(u.vol, b.track, b.label) : '';
@@ -223,7 +223,7 @@ function paneVocab(pane, u) {
     <label class="tgl"><input type="checkbox" id="vHide"> 🙈 Che nghĩa để tự kiểm tra</label></div>
     <div class="secs" id="vTopics"><button class="chip on" data-t="">Tất cả (${V.length})</button>${topics.map(t => `<button class="chip" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>
     <div class="vgrid" id="vGrid"></div>
-    ${(u.phrases || []).length ? `<div class="card"><h3>💬 Mẫu câu giao tiếp hay dùng</h3>${u.phrases.map(p => lineHtml(p.en, p.vi + (p.noteVi ? ' <i class="muted">(' + p.noteVi + ')</i>' : ''), { cls: 'para' })).join('')}</div>` : ''}`;
+    ${(u.phrases || []).length ? `<div class="card"><h3>💬 Mẫu câu giao tiếp hay dùng</h3>${u.phrases.map(p => lineHtml(p.en, p.vi, { note: p.noteVi, cls: 'para' })).join('')}</div>` : ''}`;
   const grid = $('#vGrid');
   const draw = () => {
     const list = V.filter(v => (!topic || v.topic === topic) && (!q || (v.w + ' ' + v.vi).toLowerCase().includes(q)));

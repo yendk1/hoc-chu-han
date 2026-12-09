@@ -426,3 +426,4 @@ mark{background:#ffe680;border-radius:4px;padding:0 2px}
 .upd-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--bot) + 14px + env(safe-area-inset-bottom));z-index:95;display:flex;align-items:center;gap:10px;background:#1d2540;color:#fff;padding:8px 10px 8px 14px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.25);white-space:nowrap}
 @media (max-width:720px){ .pill.xp{display:none} .pill.install{padding:4px 8px} }
 @media (min-width:1180px){ .upd-bar{bottom:20px} }
+.vi-note{font-size:.85rem;color:var(--muted);font-style:italic;margin-top:3px}
